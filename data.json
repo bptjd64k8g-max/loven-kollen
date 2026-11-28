@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T20:07:51.614Z",
- "updatedText": "28 november 2026, kl. 21.07",
+ "updated": "2026-11-28T20:11:00.784Z",
+ "updatedText": "28 november 2026, kl. 21.11",
  "results": [
   [
    "2026-09-19",
@@ -457,13 +457,13 @@
   ],
   [
    "Frölunda HC",
-   22,
+   23,
    13,
    2,
-   1,
+   2,
    6,
-   24,
-   44
+   23,
+   45
   ],
   [
    "Skellefteå AIK",
@@ -506,6 +506,16 @@
    30
   ],
   [
+   "Rögle BK",
+   21,
+   8,
+   2,
+   2,
+   9,
+   -3,
+   30
+  ],
+  [
    "Timrå IK",
    20,
    7,
@@ -516,33 +526,23 @@
    29
   ],
   [
+   "Växjö Lakers HC",
+   20,
+   8,
+   2,
+   1,
+   9,
+   -4,
+   29
+  ],
+  [
    "Luleå HF",
-   19,
+   20,
    7,
    1,
    4,
-   7,
-   -1,
-   27
-  ],
-  [
-   "Rögle BK",
-   20,
-   7,
-   2,
-   2,
-   9,
-   -5,
-   27
-  ],
-  [
-   "Växjö Lakers HC",
-   19,
    8,
-   1,
-   1,
-   9,
-   -5,
+   -3,
    27
   ],
   [
@@ -556,13 +556,23 @@
    23
   ],
   [
+   "HV 71",
+   20,
+   4,
+   2,
+   4,
+   10,
+   -18,
+   20
+  ],
+  [
    "IF Björklöven",
-   19,
+   20,
    5,
    2,
    0,
-   12,
-   -26,
+   13,
+   -28,
    19
   ],
   [
@@ -574,16 +584,6 @@
    12,
    -30,
    19
-  ],
-  [
-   "HV 71",
-   19,
-   3,
-   2,
-   4,
-   10,
-   -20,
-   17
   ]
  ],
  "players": [
@@ -1536,7 +1536,7 @@
    ""
   ]
  },
- "statnote": "Efter 19 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 89,6 % i räddningsprocent. Poängbäst i laget är Fredrik Forsberg med 3+7.",
+ "statnote": "Efter 20 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 89,6 % i räddningsprocent. Poängbäst i laget är Fredrik Forsberg med 3+7.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
