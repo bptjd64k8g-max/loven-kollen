@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T17:37:20.736Z",
- "updatedText": "28 november 2026, kl. 18.37",
+ "updated": "2026-11-28T17:40:30.614Z",
+ "updatedText": "28 november 2026, kl. 18.40",
  "results": [
   [
    "2026-09-19",
@@ -892,14 +892,6 @@
   [
    "2026-11-26",
    "skada",
-   "Björklöven-värvningen borta resten av året",
-   "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
-  ],
-  [
-   "2026-11-26",
-   "skada",
    "Ledig onsdag, mot Björklöven ser vi om den fick önskad effekt",
    "",
    "rakapuckar.com",
@@ -1080,6 +1072,14 @@
    "Klubben har förlängt huvudtränarens kontrakt med två säsonger, mitt i förlustsviten.",
    "Hockeysverige",
    "https://hockeysverige.se/nyheter/per-kentta-om-bjorkloven-varvning-skelleftea-nick-shore-ajZb00f06dF6/"
+  ],
+  [
+   "2026-10-19",
+   "skada",
+   "Björklöven-värvningen borta resten av året",
+   "",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
   ],
   [
    "2026-10-19",
@@ -1638,6 +1638,14 @@
    false
   ],
   [
+   "2026-11-28T06:29:05.000Z",
+   "Matchdag, HV71–IF Björklöven",
+   "HV71",
+   "https://www.gp.se/sport/hv71-moter-bjorkloven-pa-hemmaplan-i-kvall.acd69068-d19a-5bd9-b653-99e53120f5ed",
+   "Båda lagen förlorade senast, HV71:s match mot Örebro Hockey slutade 1–2 och Björklövens möte med Frölunda blev 2–5. Förra mötet lagen emellan slutade med seger på hemmaplan för Björklöven, med 4–2. Bj ...",
+   false
+  ],
+  [
    "2026-11-28T06:11:15.000Z",
    "Inför match: Match igen mellan Björklöven och Sundsvall Hockey",
    "Björklöven",
@@ -1740,12 +1748,6 @@
    "Live: Två mål – på 15 sekunder",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCMzRvNEdwamN3WVNDM1N1VGZWOXdBNVkzSTk4SFBFam5sQ190cTJXXzRZTlE0ZjVkWWhkcjJaLXdtYzBzZlU0djlhWkN5UEhkQmxQdUs3VTNhb1YyZ2RwUmNqc1JQaHRvdXc?oc=5"
-  ],
-  [
-   "2026-11-26T21:45:43.000Z",
-   "Snabba återkomsten: ”Förstklassig service”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lWnVsQ0ZkMUJ1UkJWTm5NQWxyNDBFN1BpejRPNVhha0dpdUhvZFpVaHRKTlo5OEJ6UEJpRzZuRlYwSmxFXy1XVS1wZ0tRNFFHNVpJZjF0QVBmT1M4RUE1azFUVzFwQXItcnZaaE1B?oc=5"
   ]
  ],
  "newsBlock": {
