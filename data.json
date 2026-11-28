@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T23:02:02.652Z",
- "updatedText": "29 november 2026, kl. 00.02",
+ "updated": "2026-11-28T23:43:11.054Z",
+ "updatedText": "29 november 2026, kl. 00.43",
  "results": [
   [
    "2026-09-19",
@@ -882,19 +882,19 @@
  "feed": [
   [
    "2026-11-28",
-   "besked",
-   "Magnus Bogren kritisk efter förlusten",
-   "",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
-  ],
-  [
-   "2026-11-28",
    "klart",
    "Beskedet: Förre Löventränaren lämnar SHL-klubben",
    "",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
+  ],
+  [
+   "2026-11-28",
+   "besked",
+   "Magnus Bogren kritisk efter förlusten",
+   "",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-27",
@@ -1557,6 +1557,12 @@
  },
  "news": [
   [
+   "2026-11-28T21:32:34.000Z",
+   "Irritationen efter förlusten",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
+  ],
+  [
    "2026-11-28T20:47:37.000Z",
    "Ett steg fram och två tillbaka",
    "SvenskaFans.com",
@@ -1600,7 +1606,9 @@
    "2026-11-28T19:20:41.000Z",
    "OLAUSSON: Inte ens Wallmark kan rädda Björklöven nu",
    "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1loRzFkMlh5WDJ0Yjl1MzAtd1U4QWl6U3BZVVI3enhIOFRPN3F1cE1yRVFOTGNwZFpQSmNRdUdFckRqUmdtbC1IczlfYW1IX0FIVGNQMW5ZOG1kd1lvT0NLWG9uYmMzMzRydS1OdldHb0V5NDcxSmdBWEU0NU9TS0owSnAwU1JwQnNSNHFpTW9VS1FPWEtiRmI2di1EQkFvTU55T2l6eUh4S3JzbUE?oc=5"
+   "https://hockeysverige.se/nyheter/robin-olausson-inte-ens-lucas-wallmark-kan-radda-bjorkloven-nu-a9Kyd2k5kmOU/",
+   "Björklöven sitter och väntar på Lucas Wallmark samtidigt som laget bara har en vinst på de tolv senaste matcherna. Men inte ens Wallmark kan rädda det här laget just nu. Efter förlusten i bottenmötet ...",
+   true
   ],
   [
    "2026-11-28T18:15:48.000Z",
@@ -1747,14 +1755,6 @@
    "HV71–Björklöven 28 november 2026 – speltips och odds",
    "HurBra.se",
    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aa2NEWUZHWk5QVHdrSDlHT3lhaVJUbktHUlRqLWhvdU0wZDIzY2tGMTZMS3ZCUXB6LWo0WU9jY1ZBNWxjOVg5SVVreGl2a2hSY3h0TUFhMUlZTk42LUI4eG5mXy1VMDVNaUxlRQ?oc=5"
-  ],
-  [
-   "2026-11-28T06:29:05.000Z",
-   "Matchdag, HV71–IF Björklöven",
-   "HV71",
-   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
-   "Oavgjort en bra bit in i den sista perioden i ångestmatchen mellan HV71 och Björklöven. Då gick hemmalaget på knock och säkrade tre blytunga poäng genom att sätta två mål på 17 sekunder. – En stor seg ...",
-   false
   ]
  ],
  "newsBlock": {
