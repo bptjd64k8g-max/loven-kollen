@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T11:50:21.800Z",
- "updatedText": "29 november 2026, kl. 12.50",
+ "updated": "2026-11-29T12:40:38.303Z",
+ "updatedText": "29 november 2026, kl. 13.40",
  "results": [
   [
    "2026-09-19",
@@ -1607,6 +1607,14 @@
    false
   ],
   [
+   "2026-11-28T20:16:59.000Z",
+   "Presskonferens HV71–IF Björklöven",
+   "HV71",
+   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
+   "Oavgjort en bra bit in i den sista perioden i ångestmatchen mellan HV71 och Björklöven. Då gick hemmalaget på knock och säkrade tre blytunga poäng genom att sätta två mål på 17 sekunder. – En stor seg ...",
+   false
+  ],
+  [
    "2026-11-28T20:16:11.000Z",
    "HV71 uppe på säker mark: \"Inget vi fokuserar på\"",
    "Hockeysverige",
@@ -1650,7 +1658,7 @@
   ],
   [
    "2026-11-28T17:43:59.000Z",
-   "Magnus Bogren kritisk efter förlusten",
+   "Irritationen efter förlusten",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
@@ -1662,7 +1670,7 @@
   ],
   [
    "2026-11-28T17:43:59.000Z",
-   "Irritationen efter förlusten",
+   "Magnus Bogren kritisk efter förlusten",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
@@ -1728,31 +1736,19 @@
    "2026-11-28T12:26:56.000Z",
    "Målfest när Brynäs krossade Björklöven",
    "Arbetarbladet",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE55ck5NazFOczJuNGpLaEc0WFFDNlFPSGNxclhqNllmQ2pfR1lPYWZFSFJ6eXdYREZzcHVEMmFidkVvSFQ3ODE2SG1aVjFlLXlFRzNTeHZSZUs2RnRxVWFUQXpoRDFBV2hmMDhyeWpIQWZtbV95ckFFQlNRMUR6V1U?oc=5"
   ],
   [
    "2026-11-28T12:18:55.000Z",
    "Målfest för Brynäs på hemmaplan mot Björklöven",
    "Gefle Dagblad",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KazVDV2FuRFFrREpZbHN1YWp5T0hLTmhJSEJZS2tsbnJ2WFI0aE5QYjd4ZncyaXJjNlFJbXBIbzhfVlMxNE9HbW11S0RZTGh2clVNTkM3QldyQTR0Tkg1VlpQdGk3RjNiZmxnOEFaeW9KNU9mM19BUVVzcw?oc=5"
   ],
   [
    "2026-11-28T11:53:59.000Z",
    "Beskedet: Förre Löventränaren lämnar SHL-klubben",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
-  ],
-  [
-   "2026-11-28T11:41:00.000Z",
-   "Två mål på 17 sekunder avgjorde ångestmötet",
-   "HockeyNews",
-   "https://hockeynews.se/nyheter/tva-mal-pa-17-sekunder-avgjorde-angestmotet",
-   "Det stod och vägde i bottenmötet med Björklöven. Då kom två snabba smällar som förändrade allt och gav HV71 en blytung seger. Jonathan Ang och Pavol ...",
-   false
   ]
  ],
  "newsBlock": {
@@ -1761,7 +1757,8 @@
    "katy mckenna",
    "katy mckennas",
    "oliwer sjostrom",
-   "iris grini"
+   "iris grini",
+   "alex kristiansson"
   ],
   "links": [
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MQ0JUd2NETk5SQ2dDYThSMS0tNTRpQVN2SHcwM3gtLVlsclB6MHRHek02RW5hQzBCeWRJckR3Y0x0RTZVNEU3cUhHZDdVTmQ5U2MxeTJpTE1vVTBfZE1mWHpZVlpNYVVEUTgwRVJ0ODlQajFhVEVVa3lFTQ?oc=5",
@@ -1793,7 +1790,8 @@
    "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSVBHelhNaDBmcDFyRzI3TWZBRUJFVDlZZnhSUHdoYld0VWx0VXIxSWc2ZTFZQ0JRd3N5cnJsSFp6TmxqQVhqLWhyT28xQl9BaVhpaThmZUw2bmkzRDVxSXk5WjhoOWtqU1ZHb3B1RDNFQQ?oc=5",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM29ZUGIxZm1tYnRrWlNUaVRRMkFlVWRZV01kalBaemY0Y2ZwZmtvZjZ0S3pndTc0VlN4OU9vS3ZzeWVpME1wZmFLRkVLUW41WFZRdDJWOWoyYjUwRk9GaGUtZWhod2pCSlRTcUtjaWwxTzdRTVNRa1Y2djVDdV9YbHp1anZWMFEwdmdYSTRkZFBDb0hMSEI2cnZ4TmxiZUZ3?oc=5",
    "https://www.vk.se/2025-11-30/bjorkloven-utklassade-haparandatornio-vann-med-9-2-9b317",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHJEUzRpbEMtdUQ1UHNaakdtVjc0RVdlalVEbUFXZDhndEtzbVd0dE5Oa0hIbHRoU1JTMWNzeFIwMWlrcEItNXlqU01ocHlZSVpGRnJFTTJiRXppOTdXQmhqYU9OS2NEdFU3QnNmMFdNNHRvY1lrQmp1NVdWdVFmNlhkVHB1WWdFWVEwTXpYOHhWSWljS2c?oc=5"
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHJEUzRpbEMtdUQ1UHNaakdtVjc0RVdlalVEbUFXZDhndEtzbVd0dE5Oa0hIbHRoU1JTMWNzeFIwMWlrcEItNXlqU01ocHlZSVpGRnJFTTJiRXppOTdXQmhqYU9OS2NEdFU3QnNmMFdNNHRvY1lrQmp1NVdWdVFmNlhkVHB1WWdFWVEwTXpYOHhWSWljS2c?oc=5",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE56OWVhY01IV3k4NUN1eGlyVEZlRzJnZ3BrVmsxb0pqaEcybUVDOHN6R2pGdHFwY205cVFqeUMwblpTb2dTeEZuSktoM3NKb3VVdlVxUjhzalMyNjUyeVJnMmE1aG1iN2lPVFE5OXFzUjZDMno4OUFaMWx2X2RkUQ?oc=5"
   ]
  }
 }
