@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T10:17:12.051Z",
- "updatedText": "29 november 2026, kl. 11.17",
+ "updated": "2026-11-29T11:04:03.912Z",
+ "updatedText": "29 november 2026, kl. 12.04",
  "results": [
   [
    "2026-09-19",
@@ -882,11 +882,19 @@
  "feed": [
   [
    "2026-11-28",
+   "klart",
+   "Bekräftat: Björklöven värvar AIK-back",
+   "",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qY21qRmpmVFZGUVpZVFZqNG1rNVRsamdacERkUXNQMWJ6TFBMQmJNckVJQ1ExbFdCSEhHN3k5R0QyZmFoajljckg2ZlFqdllpWi1OMlR1NS1TVGxaZHFNdjctc0oyN2NISGd4bWVncGN6QjNN?oc=5"
+  ],
+  [
+   "2026-11-28",
    "besked",
    "Magnus Bogren kritisk efter förlusten",
    "",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-28",
@@ -967,14 +975,6 @@
    "",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa2J6aE5sa090Vm5hSmVWYTN5dW5SY1h3eEtKY194U1lySzlHRE1IcFBDbWlGWUpZZGhFNTRDUDdkRkFqSFFiVXhFMUFLMFR5TEVXYlVIRTdIb0hDcTU3TFJFNE5MekltQkFOdWJlTFRod1pfQ0pROGF4UmlRd3lhY1JBRVhuZTVyb1ZNd2oyRUxnZFk1Z1RYRU5ZS0laeV9qLWFsNlZ1TTI?oc=5"
-  ],
-  [
-   "2026-11-21",
-   "besked",
-   "Phil DiGiuseppe & Magnus Bogren inför Örebro | Youtube",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SQW82SG9QUmpSQ2ZfUjZuS3lnNGRmck1RNS1CNVJyRk9pVThSUnlDa3o0d1FVelJVc0FEOWdfV1ZOaUp4SFVLX19MNXFIdkhtamZaMi1OV3lWNHhoXzR4QVRaWQ?oc=5"
   ],
   [
    "2026-11-20",
@@ -1137,6 +1137,14 @@
    "https://hockeysverige.se/shl/sa-tanker-bjorkloven-efter-stjarnornas-skador-azigQ4j4NXFS/"
   ],
   [
+   "2026-09-23",
+   "besked",
+   "Phil DiGiuseppe & Magnus Bogren inför Örebro | Youtube",
+   "",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SQW82SG9QUmpSQ2ZfUjZuS3lnNGRmck1RNS1CNVJyRk9pVThSUnlDa3o0d1FVelJVc0FEOWdfV1ZOaUp4SFVLX19MNXFIdkhtamZaMi1OV3lWNHhoXzR4QVRaWQ?oc=5"
+  ],
+  [
    "2026-09-18",
    "skada",
    "Nu gör Björklöven comeback i SHL – siktar på slutspel: ”Ska sätta ned foten”",
@@ -1191,14 +1199,6 @@
    "",
    "Björklöven",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tb2ZZMUVCbnNDUV9ibmE4QTNKR3dfenRpV3poaWZ3R2ZtTlV3di1lMDhacVlYOXB0RnRwRWZLM2FPV3dPUDBDZURHZmxHNW9KRTB0emFUNXNOd3lRYW8zRDJkNA?oc=5"
-  ],
-  [
-   "2026-05-23",
-   "klart",
-   "Chris DiDomenico från Ambrì-Piotta",
-   "37-årig kanadensare, ettårskontrakt. Har varit en av Schweiz poängbästa sedan 2018 och gjorde 41 poäng på 47 matcher förra säsongen.",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/bjorkloven-varvar-chris-didomenico-shl/"
   ]
  ],
  "roster": {
@@ -1557,16 +1557,16 @@
  },
  "news": [
   [
+   "2026-11-29T11:01:57.000Z",
+   "Johansson: ”Det är dags att börja chansa nu”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxORU1GRVN0c2FicTlRUGlSV2dZWUhDWlJSb1o3R1Z1eURPeDJlX2V2WEVCOWxScXRnUlF1REFpc3ZpbmFyQzJ3bWlJYXNEdjRXSlJrNG16a0UweUJjSUpUNUNPZ09NWldWMlQwTHYwNzl2ODVKT0pPTUFZenhuZWhPM2NR?oc=5"
+  ],
+  [
    "2026-11-28T23:16:44.000Z",
    "Robin Kovacs svarar experterna i TV4: ”Vet inte allt”",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm8xeW5YUnFwdGpxS3V0WG1ObEJhSFhmX3FISU1zVDUzNl9obG9DVVdEbHBycXZIZHFXd19uNFFKQ0VyLUx2a3VEaDJlNUFyS0JZNjE5NzFTX0ZwVmttRWg1Z0N3T0V1MFkzekpMMjV5QUxBaWlyeG16RjhJclRGdmg0RTdNRHdObVRsYkxBLUFDWUw5aUlEb3prZWI2NlpmcDBYZVJmNFA?oc=5"
-  ],
-  [
-   "2026-11-28T23:05:15.000Z",
-   "Magnus Bogren kritisk efter förlusten",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
   ],
   [
    "2026-11-28T22:24:54.000Z",
@@ -1657,10 +1657,16 @@
    true
   ],
   [
-   "2026-11-28T18:15:48.000Z",
+   "2026-11-28T17:43:59.000Z",
+   "Magnus Bogren kritisk efter förlusten",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
+  ],
+  [
+   "2026-11-28T17:43:59.000Z",
    "Analys: ”Ingjuter inte direkt hopp...”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MajJoeGxOWXdDcUVjb1p3clNkcXczMXFIa3hzVlZ1Ti1tX0drRWFsTTlDWXdaeVJGbjNXMDg4TTNhQXFidWtQdUdiRldtaFMzM3dGXzU5ZUdGWmJ6RGR0TjNDczZ6MnFBWjBkYzV5dkxja3FvWjVtelVOM3Y?oc=5"
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWi1wMlZIeHY5Q1YydUlVRjJsMUFjdHhEVWJrSmwtQXA2MnlLSG1lNjQtYXRSOXVSUHZ0YVNjZXpJdmMyR2xZZWo2M21DbTEwMWkzQ0pyRkd1eWxlZGwyeE1abEtVNlloZ1hhOFJSRHNvUlZFZkhhMmR3VHhGSUFubGhVVkN3TXM?oc=5"
   ],
   [
    "2026-11-28T17:43:59.000Z",
@@ -1743,14 +1749,6 @@
    "Beskedet: Förre Löventränaren lämnar SHL-klubben",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
-  ],
-  [
-   "2026-11-28T11:41:00.000Z",
-   "Två mål på 17 sekunder avgjorde ångestmötet",
-   "HockeyNews",
-   "https://hockeynews.se/nyheter/tva-mal-pa-17-sekunder-avgjorde-angestmotet",
-   "Det stod och vägde i bottenmötet med Björklöven. Då kom två snabba smällar som förändrade allt och gav HV71 en blytung seger. Jonathan Ang och Pavol ...",
-   false
   ]
  ],
  "newsBlock": {
