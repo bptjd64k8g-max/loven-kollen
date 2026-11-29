@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T15:17:29.950Z",
- "updatedText": "29 november 2026, kl. 16.17",
+ "updated": "2026-11-29T15:59:38.001Z",
+ "updatedText": "29 november 2026, kl. 16.59",
  "results": [
   [
    "2026-09-19",
@@ -1581,6 +1581,12 @@
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm8xeW5YUnFwdGpxS3V0WG1ObEJhSFhmX3FISU1zVDUzNl9obG9DVVdEbHBycXZIZHFXd19uNFFKQ0VyLUx2a3VEaDJlNUFyS0JZNjE5NzFTX0ZwVmttRWg1Z0N3T0V1MFkzekpMMjV5QUxBaWlyeG16RjhJclRGdmg0RTdNRHdObVRsYkxBLUFDWUw5aUlEb3prZWI2NlpmcDBYZVJmNFA?oc=5"
   ],
   [
+   "2026-11-28T23:05:15.000Z",
+   "Irritationen efter förlusten",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
+  ],
+  [
    "2026-11-28T22:24:54.000Z",
    "HV71 mår bäst av bottenlagen just nu",
    "Aftonbladet",
@@ -1659,12 +1665,6 @@
    "https://hockeysverige.se/nyheter/robin-olausson-inte-ens-lucas-wallmark-kan-radda-bjorkloven-nu-a9Kyd2k5kmOU/",
    "Björklöven sitter och väntar på Lucas Wallmark samtidigt som laget bara har en vinst på de tolv senaste matcherna. Men inte ens Wallmark kan rädda det här laget just nu. Efter förlusten i bottenmötet ...",
    true
-  ],
-  [
-   "2026-11-28T17:43:59.000Z",
-   "Irritationen efter förlusten",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-28T17:43:59.000Z",
@@ -1793,7 +1793,8 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUdmazJiNzlhUzFiQV9CQTh2MGNYVldISTVzeElVbjdCZWROLVVXUXA1VmVXYUEyenRlSHZpMGx1dklPdWthaW84bW5ieEk1VGtWMmlTZzdSMWZUSnB0NkRvRXJHOVR2cXFkV1RYQjFnNnVVelJOR0NHZW1uWVFtN0dta2dIVzFnNm1JbFBlOC1YVHhmVzVpbg?oc=5",
    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkN1R1hNd2h5dk9VcmE0aUVGWEU3YXhkbkpSN0cwbzA4UmswTE5LSk83UEVYRHRscTR3VHg5bU41cVR5VWkwVjFCZG1VQlNyR0o1X2pleG5PaW9SLWdOd2U4M3ZJNDBpMnVDbU10dF9IS0ZTN25jZHYxY3VmMjljQnhfbkZOM25vSmMw?oc=5",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVAzb1dXcWl3LTRsWFcwTHUwSzZmX2dhUGxtMnJyNWdFaDBLWnZaczlnWDBHS2JfMlpSQkJ5eEVzaEthSzY3RG5IUjlnN2JMQXhiZXdkbGNxYnBzMmh6emRQSVRVT3RPZ2xWbjFaelRHVmsyWHpxZXlTNE1Fd0w0RFRMOUJyWFRLbWt4SE5B?oc=5",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzWkVPd1hSS0ZsY3FrOVNvblNFNDJCYjZiaktjVjBmeDFlN3RVMmtqYU40S0ZPek5lS1NUazRnamJfOC1rdzVFaWhXd01pOXQxSm12eHprNUxxVWhQLUdNaTZB?oc=5"
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzWkVPd1hSS0ZsY3FrOVNvblNFNDJCYjZiaktjVjBmeDFlN3RVMmtqYU40S0ZPek5lS1NUazRnamJfOC1rdzVFaWhXd01pOXQxSm12eHprNUxxVWhQLUdNaTZB?oc=5",
+   "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGxZOXd6MkZodHFQSEdwMnRWRWw5UUpYUTUzTXRxUmFQOW80WHg2ZlQ3WS1lNndvRUVxUXo2T0FNYm1NaGxaTTdNSWNINEtRRXNxeDRuQW1KZktYZWhhekQ0bGpLMEhOMWcyVzVBSTZFUGt5MGJXOUdFTUFQTmNLbmh5UGtaS2I4R1AzSkNOUQ?oc=5"
   ]
  }
 }
