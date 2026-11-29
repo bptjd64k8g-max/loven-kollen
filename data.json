@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T12:40:38.303Z",
- "updatedText": "29 november 2026, kl. 13.40",
+ "updated": "2026-11-29T13:51:02.189Z",
+ "updatedText": "29 november 2026, kl. 14.51",
  "results": [
   [
    "2026-09-19",
@@ -882,14 +882,6 @@
  "feed": [
   [
    "2026-11-28",
-   "klart",
-   "Bekräftat: Björklöven värvar AIK-back",
-   "",
-   "Hockeynews",
-   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qY21qRmpmVFZGUVpZVFZqNG1rNVRsamdacERkUXNQMWJ6TFBMQmJNckVJQ1ExbFdCSEhHN3k5R0QyZmFoajljckg2ZlFqdllpWi1OMlR1NS1TVGxaZHFNdjctc0oyN2NISGd4bWVncGN6QjNN?oc=5"
-  ],
-  [
-   "2026-11-28",
    "besked",
    "Magnus Bogren kritisk efter förlusten",
    "",
@@ -903,6 +895,14 @@
    "",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
+  ],
+  [
+   "2026-11-28",
+   "klart",
+   "Bekräftat: Björklöven värvar AIK-back",
+   "",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qY21qRmpmVFZGUVpZVFZqNG1rNVRsamdacERkUXNQMWJ6TFBMQmJNckVJQ1ExbFdCSEhHN3k5R0QyZmFoajljckg2ZlFqdllpWi1OMlR1NS1TVGxaZHFNdjctc0oyN2NISGd4bWVncGN6QjNN?oc=5"
   ],
   [
    "2026-11-27",
@@ -1658,7 +1658,7 @@
   ],
   [
    "2026-11-28T17:43:59.000Z",
-   "Irritationen efter förlusten",
+   "Magnus Bogren kritisk efter förlusten",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
@@ -1670,7 +1670,7 @@
   ],
   [
    "2026-11-28T17:43:59.000Z",
-   "Magnus Bogren kritisk efter förlusten",
+   "Irritationen efter förlusten",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
@@ -1736,13 +1736,17 @@
    "2026-11-28T12:26:56.000Z",
    "Målfest när Brynäs krossade Björklöven",
    "Arbetarbladet",
-   "https://news.google.com/rss/articles/CBMif0FVX3lxTE55ck5NazFOczJuNGpLaEc0WFFDNlFPSGNxclhqNllmQ2pfR1lPYWZFSFJ6eXdYREZzcHVEMmFidkVvSFQ3ODE2SG1aVjFlLXlFRzNTeHZSZUs2RnRxVWFUQXpoRDFBV2hmMDhyeWpIQWZtbV95ckFFQlNRMUR6V1U?oc=5"
+   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
+   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
+   false
   ],
   [
    "2026-11-28T12:18:55.000Z",
    "Målfest för Brynäs på hemmaplan mot Björklöven",
    "Gefle Dagblad",
-   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KazVDV2FuRFFrREpZbHN1YWp5T0hLTmhJSEJZS2tsbnJ2WFI0aE5QYjd4ZncyaXJjNlFJbXBIbzhfVlMxNE9HbW11S0RZTGh2clVNTkM3QldyQTR0Tkg1VlpQdGk3RjNiZmxnOEFaeW9KNU9mM19BUVVzcw?oc=5"
+   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
+   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
+   false
   ],
   [
    "2026-11-28T11:53:59.000Z",
