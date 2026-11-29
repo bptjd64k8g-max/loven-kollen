@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T14:32:37.215Z",
- "updatedText": "29 november 2026, kl. 15.32",
+ "updated": "2026-11-29T15:17:29.950Z",
+ "updatedText": "29 november 2026, kl. 16.17",
  "results": [
   [
    "2026-09-19",
@@ -1557,6 +1557,12 @@
  },
  "news": [
   [
+   "2026-11-29T12:00:27.000Z",
+   "Fjärde matchen i rad mellan samma lag",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcTUwRXMwSHlWR0lnbnN4V3hDV3RvOG5sUHBTNTFUbnBIOXV6UHRFSkRkcG1lQ1pXb3ZWM3VhektEOTZkTGNXdXdkSF8tai1XZGxzSWxhQ2k3Z25vMnczdktwUzdoWExKdC1IbUZTd2QyODJtNHNCVmdyMF8?oc=5"
+  ],
+  [
    "2026-11-29T11:01:57.000Z",
    "Johansson: ”Det är dags att börja chansa nu”",
    "Västerbottens-Kuriren",
@@ -1613,14 +1619,6 @@
    false
   ],
   [
-   "2026-11-28T20:16:59.000Z",
-   "Presskonferens HV71–IF Björklöven",
-   "HV71",
-   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
-   "Oavgjort en bra bit in i den sista perioden i ångestmatchen mellan HV71 och Björklöven. Då gick hemmalaget på knock och säkrade tre blytunga poäng genom att sätta två mål på 17 sekunder. – En stor seg ...",
-   false
-  ],
-  [
    "2026-11-28T20:16:11.000Z",
    "HV71 uppe på säker mark: \"Inget vi fokuserar på\"",
    "Hockeysverige",
@@ -1639,6 +1637,14 @@
    "Vill ta sig till PWHL – via svensk hockey",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2owVVFjUHNOb1ZjSGFKTm0tRUFwbEdPSC1YNkJaQk1VTkJEMnprMXVZWXhCblR1cExGV2NyU1ZKdFVpVklrWU1aby02QXhFZG5yWFdBY283QTVnREdyWVB1alJFQ1c3MHllLW8xRGNvT3ZWamVJd1RVR2FYem5HSHVmcXQ4VE9H?oc=5"
+  ],
+  [
+   "2026-11-28T19:27:10.000Z",
+   "Sågar laget: \"Korkade beslut\"",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/sagar-laget-korkade-beslut-aTVFR7a7V7t4/",
+   "Björklöven föll i ångestmatchen mot HV71. Då sågade Magnus Bogren sitt egna lag. -- Vi är alldeles för blöta, säger han efter matchen.",
+   false
   ],
   [
    "2026-11-28T19:21:41.000Z",
@@ -1741,14 +1747,6 @@
    "Målfest för Brynäs på hemmaplan mot Björklöven",
    "Gefle Dagblad",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KazVDV2FuRFFrREpZbHN1YWp5T0hLTmhJSEJZS2tsbnJ2WFI0aE5QYjd4ZncyaXJjNlFJbXBIbzhfVlMxNE9HbW11S0RZTGh2clVNTkM3QldyQTR0Tkg1VlpQdGk3RjNiZmxnOEFaeW9KNU9mM19BUVVzcw?oc=5"
-  ],
-  [
-   "2026-11-28T12:15:00.000Z",
-   "Sågar laget: \"Korkade beslut\"",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/sagar-laget-korkade-beslut-aTVFR7a7V7t4/",
-   "Björklöven föll i ångestmatchen mot HV71. Då sågade Magnus Bogren sitt egna lag. -- Vi är alldeles för blöta, säger han efter matchen.",
-   false
   ]
  ],
  "newsBlock": {
@@ -1792,7 +1790,10 @@
    "https://www.vk.se/2025-11-30/bjorkloven-utklassade-haparandatornio-vann-med-9-2-9b317",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHJEUzRpbEMtdUQ1UHNaakdtVjc0RVdlalVEbUFXZDhndEtzbVd0dE5Oa0hIbHRoU1JTMWNzeFIwMWlrcEItNXlqU01ocHlZSVpGRnJFTTJiRXppOTdXQmhqYU9OS2NEdFU3QnNmMFdNNHRvY1lrQmp1NVdWdVFmNlhkVHB1WWdFWVEwTXpYOHhWSWljS2c?oc=5",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE56OWVhY01IV3k4NUN1eGlyVEZlRzJnZ3BrVmsxb0pqaEcybUVDOHN6R2pGdHFwY205cVFqeUMwblpTb2dTeEZuSktoM3NKb3VVdlVxUjhzalMyNjUyeVJnMmE1aG1iN2lPVFE5OXFzUjZDMno4OUFaMWx2X2RkUQ?oc=5",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUdmazJiNzlhUzFiQV9CQTh2MGNYVldISTVzeElVbjdCZWROLVVXUXA1VmVXYUEyenRlSHZpMGx1dklPdWthaW84bW5ieEk1VGtWMmlTZzdSMWZUSnB0NkRvRXJHOVR2cXFkV1RYQjFnNnVVelJOR0NHZW1uWVFtN0dta2dIVzFnNm1JbFBlOC1YVHhmVzVpbg?oc=5"
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUdmazJiNzlhUzFiQV9CQTh2MGNYVldISTVzeElVbjdCZWROLVVXUXA1VmVXYUEyenRlSHZpMGx1dklPdWthaW84bW5ieEk1VGtWMmlTZzdSMWZUSnB0NkRvRXJHOVR2cXFkV1RYQjFnNnVVelJOR0NHZW1uWVFtN0dta2dIVzFnNm1JbFBlOC1YVHhmVzVpbg?oc=5",
+   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkN1R1hNd2h5dk9VcmE0aUVGWEU3YXhkbkpSN0cwbzA4UmswTE5LSk83UEVYRHRscTR3VHg5bU41cVR5VWkwVjFCZG1VQlNyR0o1X2pleG5PaW9SLWdOd2U4M3ZJNDBpMnVDbU10dF9IS0ZTN25jZHYxY3VmMjljQnhfbkZOM25vSmMw?oc=5",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVAzb1dXcWl3LTRsWFcwTHUwSzZmX2dhUGxtMnJyNWdFaDBLWnZaczlnWDBHS2JfMlpSQkJ5eEVzaEthSzY3RG5IUjlnN2JMQXhiZXdkbGNxYnBzMmh6emRQSVRVT3RPZ2xWbjFaelRHVmsyWHpxZXlTNE1Fd0w0RFRMOUJyWFRLbWt4SE5B?oc=5",
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzWkVPd1hSS0ZsY3FrOVNvblNFNDJCYjZiaktjVjBmeDFlN3RVMmtqYU40S0ZPek5lS1NUazRnamJfOC1rdzVFaWhXd01pOXQxSm12eHprNUxxVWhQLUdNaTZB?oc=5"
   ]
  }
 }
