@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T00:23:56.277Z",
- "updatedText": "29 november 2026, kl. 01.23",
+ "updated": "2026-11-29T01:43:41.458Z",
+ "updatedText": "29 november 2026, kl. 02.43",
  "results": [
   [
    "2026-09-19",
@@ -882,19 +882,19 @@
  "feed": [
   [
    "2026-11-28",
-   "besked",
-   "Magnus Bogren kritisk efter förlusten",
-   "",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
-  ],
-  [
-   "2026-11-28",
    "klart",
    "Beskedet: Förre Löventränaren lämnar SHL-klubben",
    "",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
+  ],
+  [
+   "2026-11-28",
+   "besked",
+   "Magnus Bogren kritisk efter förlusten",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
   ],
   [
    "2026-11-27",
@@ -1557,6 +1557,12 @@
  },
  "news": [
   [
+   "2026-11-28T23:16:44.000Z",
+   "Robin Kovacs svarar experterna i TV4: ”Vet inte allt”",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm8xeW5YUnFwdGpxS3V0WG1ObEJhSFhmX3FISU1zVDUzNl9obG9DVVdEbHBycXZIZHFXd19uNFFKQ0VyLUx2a3VEaDJlNUFyS0JZNjE5NzFTX0ZwVmttRWg1Z0N3T0V1MFkzekpMMjV5QUxBaWlyeG16RjhJclRGdmg0RTdNRHdObVRsYkxBLUFDWUw5aUlEb3prZWI2NlpmcDBYZVJmNFA?oc=5"
+  ],
+  [
    "2026-11-28T21:32:34.000Z",
    "Magnus Bogren kritisk efter förlusten",
    "Västerbottens-Kuriren",
@@ -1597,6 +1603,20 @@
    false
   ],
   [
+   "2026-11-28T20:00:43.000Z",
+   "Presskonferens HV71–IF Björklöven",
+   "HV71",
+   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
+   "Oavgjort en bra bit in i den sista perioden i ångestmatchen mellan HV71 och Björklöven. Då gick hemmalaget på knock och säkrade tre blytunga poäng genom att sätta två mål på 17 sekunder. – En stor seg ...",
+   false
+  ],
+  [
+   "2026-11-28T19:40:05.000Z",
+   "Från college till skyttedrottning i Björklöven",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2owVVFjUHNOb1ZjSGFKTm0tRUFwbEdPSC1YNkJaQk1VTkJEMnprMXVZWXhCblR1cExGV2NyU1ZKdFVpVklrWU1aby02QXhFZG5yWFdBY283QTVnREdyWVB1alJFQ1c3MHllLW8xRGNvT3ZWamVJd1RVR2FYem5HSHVmcXQ4VE9H?oc=5"
+  ],
+  [
    "2026-11-28T19:40:05.000Z",
    "Vill ta sig till PWHL – via svensk hockey",
    "Västerbottens-Kuriren",
@@ -1612,21 +1632,13 @@
    "2026-11-28T19:20:41.000Z",
    "OLAUSSON: Inte ens Wallmark kan rädda Björklöven nu",
    "Hockeysverige",
-   "https://hockeysverige.se/nyheter/robin-olausson-inte-ens-lucas-wallmark-kan-radda-bjorkloven-nu-a9Kyd2k5kmOU/",
-   "Björklöven sitter och väntar på Lucas Wallmark samtidigt som laget bara har en vinst på de tolv senaste matcherna. Men inte ens Wallmark kan rädda det här laget just nu. Efter förlusten i bottenmötet ...",
-   true
+   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc1loRzFkMlh5WDJ0Yjl1MzAtd1U4QWl6U3BZVVI3enhIOFRPN3F1cE1yRVFOTGNwZFpQSmNRdUdFckRqUmdtbC1IczlfYW1IX0FIVGNQMW5ZOG1kd1lvT0NLWG9uYmMzMzRydS1OdldHb0V5NDcxSmdBWEU0NU9TS0owSnAwU1JwQnNSNHFpTW9VS1FPWEtiRmI2di1EQkFvTU55T2l6eUh4S3JzbUE?oc=5"
   ],
   [
    "2026-11-28T18:15:48.000Z",
    "Analys: ”Ingjuter inte direkt hopp...”",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5MajJoeGxOWXdDcUVjb1p3clNkcXczMXFIa3hzVlZ1Ti1tX0drRWFsTTlDWXdaeVJGbjNXMDg4TTNhQXFidWtQdUdiRldtaFMzM3dGXzU5ZUdGWmJ6RGR0TjNDczZ6MnFBWjBkYzV5dkxja3FvWjVtelVOM3Y?oc=5"
-  ],
-  [
-   "2026-11-28T17:43:59.000Z",
-   "Från college till skyttedrottning i Björklöven",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmxKWG85d0VvQXlCSEp0bXJCZmFFd1N0WWF6SFk3TVpOTWUzREtYRlpsc012TE5KR3NDRHBRZFo2S0c2LU83Vk5XX0lJRmhyaE5ORzh1Q2w5aFFfa3FQODUzTWd2YUFvdG1tYlU5cnJ4Mk8tckV2YmZMWkJIVWtyOFEtektXZXpWX1hFc3Z0NGRXdHc?oc=5"
   ],
   [
    "2026-11-28T17:39:41.000Z",
@@ -1743,18 +1755,6 @@
    "https://hurbra.se/bjorkloven-orebro-tv-12-november-2026/",
    "Se Björklöven–Örebro på TV den 12 november 2026. Här hittar du kanal, sändningsstart, TV4 Play, matchtid och försnack inför SHL-mötet.",
    false
-  ],
-  [
-   "2026-11-28T07:12:46.000Z",
-   "Björklöven-supporter avstängd i ett år efter pyropjäser i derbyt",
-   "Hockeyresultat.se",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxONnZ3LWJCdkJQdExCX0NuSFlIRnQtQ293VTBveVNmcHhxSDBHeUpNaXlHU20wVjFMRjJsdFJJRTN0TEdBRUFSYlRCd3VpbWliN0xkTUdnQkZkdlBzTXNsWWRPSXZlOC1iNjFIbmdWTFcyOVVEdkJNZHlRLUMzX0hQaGI3bVpTSUV0RGNSWGdSZmVLY2RTU0E?oc=5"
-  ],
-  [
-   "2026-11-28T07:09:25.000Z",
-   "HV71–Björklöven 28 november 2026 – speltips och odds",
-   "HurBra.se",
-   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aa2NEWUZHWk5QVHdrSDlHT3lhaVJUbktHUlRqLWhvdU0wZDIzY2tGMTZMS3ZCUXB6LWo0WU9jY1ZBNWxjOVg5SVVreGl2a2hSY3h0TUFhMUlZTk42LUI4eG5mXy1VMDVNaUxlRQ?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1794,7 +1794,8 @@
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMTXduWGljekd6b0F2T1NVejFPNjNiRXpzd2lCbTlDSHNSVmR4eC1kOS00SklwaE1vMktYY1ZHT05Oc0VnS0RWcm1JWUdVbW10TVEwVF9paHJpNnRXS0htY2Y3V3NYSk5YY19vZEZMU2R3aTVDMUFsWWhrcE1yUQ?oc=5",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSVBHelhNaDBmcDFyRzI3TWZBRUJFVDlZZnhSUHdoYld0VWx0VXIxSWc2ZTFZQ0JRd3N5cnJsSFp6TmxqQVhqLWhyT28xQl9BaVhpaThmZUw2bmkzRDVxSXk5WjhoOWtqU1ZHb3B1RDNFQQ?oc=5",
    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM29ZUGIxZm1tYnRrWlNUaVRRMkFlVWRZV01kalBaemY0Y2ZwZmtvZjZ0S3pndTc0VlN4OU9vS3ZzeWVpME1wZmFLRkVLUW41WFZRdDJWOWoyYjUwRk9GaGUtZWhod2pCSlRTcUtjaWwxTzdRTVNRa1Y2djVDdV9YbHp1anZWMFEwdmdYSTRkZFBDb0hMSEI2cnZ4TmxiZUZ3?oc=5",
-   "https://www.vk.se/2025-11-30/bjorkloven-utklassade-haparandatornio-vann-med-9-2-9b317"
+   "https://www.vk.se/2025-11-30/bjorkloven-utklassade-haparandatornio-vann-med-9-2-9b317",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHJEUzRpbEMtdUQ1UHNaakdtVjc0RVdlalVEbUFXZDhndEtzbVd0dE5Oa0hIbHRoU1JTMWNzeFIwMWlrcEItNXlqU01ocHlZSVpGRnJFTTJiRXppOTdXQmhqYU9OS2NEdFU3QnNmMFdNNHRvY1lrQmp1NVdWdVFmNlhkVHB1WWdFWVEwTXpYOHhWSWljS2c?oc=5"
   ]
  }
 }
