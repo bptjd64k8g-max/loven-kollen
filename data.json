@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-28T23:43:11.054Z",
- "updatedText": "29 november 2026, kl. 00.43",
+ "updated": "2026-11-29T00:23:56.277Z",
+ "updatedText": "29 november 2026, kl. 01.23",
  "results": [
   [
    "2026-09-19",
@@ -882,19 +882,19 @@
  "feed": [
   [
    "2026-11-28",
+   "besked",
+   "Magnus Bogren kritisk efter förlusten",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
+  ],
+  [
+   "2026-11-28",
    "klart",
    "Beskedet: Förre Löventränaren lämnar SHL-klubben",
    "",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDBXVlBhcnBMTjRjVzNWX2RyMks1OVRqaG1yOW45MXdFVTNYRHNoMV9BYklwNmFtQ1RsZDV2VGN3TmxNWW9EY1Nja3hvSUxmbDJnLWxEcW8yMG1wSjVSZXVsVkZnV3JNTWZ1aWtrWkw3WEhISGRXSkdaRzRoUng1T1dWbU1ramRf?oc=5"
-  ],
-  [
-   "2026-11-28",
-   "besked",
-   "Magnus Bogren kritisk efter förlusten",
-   "",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-27",
@@ -1558,6 +1558,12 @@
  "news": [
   [
    "2026-11-28T21:32:34.000Z",
+   "Magnus Bogren kritisk efter förlusten",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
+  ],
+  [
+   "2026-11-28T21:32:34.000Z",
    "Irritationen efter förlusten",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMUtMeTJ6RFlVeGV2a19jVm9jNEJjT0dBVlhrMFlZSERrMmpKSVZyRHJiWEhNZjh4bXVRelVrYkVjNzcwY0R0by05eVpQQkhOY0xtQ0hSdXpEUFRPR09PUFFOdWJSd0xCQjNTZHZfZ0EyV2dKR1NoQ1VJZFk?oc=5"
@@ -1627,12 +1633,6 @@
    "Björklöven fortsätter att vinna – har nu sex raka segrar",
    "Björklöven",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ldFhKRkJWdld1by1lbUJNY2oxRjlsTUNOdDdNRE92ejVhc1YxaHhOR2hCS1ZPOXBNM3lGTHJ6SGo5aW1xTUE1QjR0LVRDcEd0LVlrVGlsMFVsaTlXcjlQbFc2MA?oc=5"
-  ],
-  [
-   "2026-11-28T17:23:33.000Z",
-   "Magnus Bogren kritisk efter förlusten",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-28T16:25:31.000Z",
@@ -1792,7 +1792,9 @@
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWp6ODEtSmNRaFBfTm80RmNSRGUyZU1XektqOW81UjRnUkd0ZnIxdGRiQjBOaU9qMGF5NVQtNmNreDZCR1RWZnZDcVhBVW9LbVVkSUdyTl9CX1FIU1daVlhWclp2Wk9Tcmh1d2VKcVRBT3h4V2htMnhuWFV2T0hURU9Zclk?oc=5",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWRWMTBUOUxQRk1wR3hYaXUzUUhTN3EyNHRpNEdFeGhnX18zMk5XQmFUcXBESXV2OGlJMno5em1xa0ppbGZST3Q4bzZqSy1QU1FLWTlHNk9DdEl4c3ExNGhsUlh0dFVfckpfVHVkMGZyMVpFdEFEVWFBVjVsWFVBaXIxdWhmYjZ2?oc=5",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMTXduWGljekd6b0F2T1NVejFPNjNiRXpzd2lCbTlDSHNSVmR4eC1kOS00SklwaE1vMktYY1ZHT05Oc0VnS0RWcm1JWUdVbW10TVEwVF9paHJpNnRXS0htY2Y3V3NYSk5YY19vZEZMU2R3aTVDMUFsWWhrcE1yUQ?oc=5",
-   "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSVBHelhNaDBmcDFyRzI3TWZBRUJFVDlZZnhSUHdoYld0VWx0VXIxSWc2ZTFZQ0JRd3N5cnJsSFp6TmxqQVhqLWhyT28xQl9BaVhpaThmZUw2bmkzRDVxSXk5WjhoOWtqU1ZHb3B1RDNFQQ?oc=5"
+   "https://news.google.com/rss/articles/CBMickFVX3lxTE5OSVBHelhNaDBmcDFyRzI3TWZBRUJFVDlZZnhSUHdoYld0VWx0VXIxSWc2ZTFZQ0JRd3N5cnJsSFp6TmxqQVhqLWhyT28xQl9BaVhpaThmZUw2bmkzRDVxSXk5WjhoOWtqU1ZHb3B1RDNFQQ?oc=5",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM29ZUGIxZm1tYnRrWlNUaVRRMkFlVWRZV01kalBaemY0Y2ZwZmtvZjZ0S3pndTc0VlN4OU9vS3ZzeWVpME1wZmFLRkVLUW41WFZRdDJWOWoyYjUwRk9GaGUtZWhod2pCSlRTcUtjaWwxTzdRTVNRa1Y2djVDdV9YbHp1anZWMFEwdmdYSTRkZFBDb0hMSEI2cnZ4TmxiZUZ3?oc=5",
+   "https://www.vk.se/2025-11-30/bjorkloven-utklassade-haparandatornio-vann-med-9-2-9b317"
   ]
  }
 }
