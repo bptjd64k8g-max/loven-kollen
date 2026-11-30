@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T01:50:42.709Z",
- "updatedText": "30 november 2026, kl. 02.50",
+ "updated": "2026-11-30T02:49:34.163Z",
+ "updatedText": "30 november 2026, kl. 03.49",
  "results": [
   [
    "2026-09-19",
@@ -1169,6 +1169,14 @@
    "https://sportnet.nu/artiklar/robin-kovacs-klar-for-bjorkloven"
   ],
   [
+   "2026-07-24",
+   "klart",
+   "Josiah Didier klar för Björklöven",
+   "",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhcDMzdWs2blNvcVNRWjdBd3lSak9VR09tZ0ZKUXBSTElrcldPLTV4cDFVWG5ucWJTekdGNDlTUXJxYjlpVHI4WG5RaUpsQVBTbkw5bGF1QlVDQW9ad2RzSG02QQ?oc=5"
+  ],
+  [
    "2026-07-15",
    "klart",
    "Tarmo Reunanen från TPS",
@@ -1191,14 +1199,6 @@
    "Sportbladet rapporterade att forwarden var muntligt klar. Han finns nu i truppen.",
    "Folkbladet",
    "https://www.folkbladet.nu/2026-06-11/uppgifter-forward-klar-for-bjorkloven-89e63"
-  ],
-  [
-   "2026-06-01",
-   "klart",
-   "Tristen Robins klar för Björklöven",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tb2ZZMUVCbnNDUV9ibmE4QTNKR3dfenRpV3poaWZ3R2ZtTlV3di1lMDhacVlYOXB0RnRwRWZLM2FPV3dPUDBDZURHZmxHNW9KRTB0emFUNXNOd3lRYW8zRDJkNA?oc=5"
   ]
  ],
  "roster": {
@@ -1575,10 +1575,10 @@
    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekFNSW9oMUE0T2NaY2R5MTV5V0RVWTR2MS0yR3NtUmpEY1FIbklGbEY3NXJUNGpoMHBBNmZENHRNbl92NkhBU3VJWnU3aDJJRDl0Nkk2VkRaNHNoRXhSUlhCa2RfOXhNRXgyN3JZRTJmTml3SkhOUGZZMzBHdHVnQmdPLVA2eFdWUl9jeFZjdGZ3S3c?oc=5"
   ],
   [
-   "2026-11-29T12:00:27.000Z",
+   "2026-11-29T15:28:09.000Z",
    "Fjärde matchen i rad mellan samma lag",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUcTUwRXMwSHlWR0lnbnN4V3hDV3RvOG5sUHBTNTFUbnBIOXV6UHRFSkRkcG1lQ1pXb3ZWM3VhektEOTZkTGNXdXdkSF8tai1XZGxzSWxhQ2k3Z25vMnczdktwUzdoWExKdC1IbUZTd2QyODJtNHNCVmdyMF8?oc=5"
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaWJ4TXlLNDF0ZU9wYnNrUXR4elVVSnpIZXpubkxQSXF5ckRiX2NBbjVxRWlhVTJONjFXcFVibC1sRmx3NDZteTBvamkwWDE5a0Z0NUFHdXBRN3R1SXZrWWZscVU4YkpYRDJFeEdOOVhXZG00aEQ3RkExZDBFZmdlY1E4LVF4QUE?oc=5"
   ],
   [
    "2026-11-29T11:01:57.000Z",
@@ -1626,7 +1626,9 @@
    "2026-11-28T20:50:05.000Z",
    "Förlorar – i speciella återkomsten: \"Det är mycket känslor\"",
    "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxOejdyS1FkWXlMTEFNdFpFVXNKaVRhRkFGMi15dXZXQVEtWHhNeGlTMWR3R2djaHBMOFJfYjE3VFVuZjc4RzZkLXhtMXM1MzNqSUNoV2RFQ201MHB6aVUtRkZfc0ZVdDJwejFKMnN0ZmpsUFpJT2RPenc4YTAzVTZYXzdfWFotd1ZpaHVrR0NqSDJtakNDeWpsVzQ1Rmp6d0dKMHlwa2QtSF9EOUlLYlJ1RA?oc=5"
+   "https://hockeysverige.se/nyheter/fredrik-forsberg-tillbaka-jonkoping-bjorkloven-forlorar-mot-hv71-afqlG4J5bScA/",
+   "Under lördagskvällen kom en ny tung förlust för SHL-nykomlingen. 3-1-nederlaget borta mot HV71 innebär att \"Löven\" nu är kvar under kvalstrecket. Under delar av matchen i Jönköping stod Umeå-laget ock ...",
+   false
   ],
   [
    "2026-11-28T20:47:37.000Z",
@@ -1650,8 +1652,14 @@
    "2026-11-28T20:17:57.000Z",
    "HV71 uppe på säker mark: \"Ingen vill vara där\"",
    "Hockeysverige",
-   "https://hockeysverige.se/shl/pavol-regenda-hv71-uppe-pa-saker-mark-i-shl-seger-mot-bjorkloven-aUIaC4p1tV5g/",
-   "Efter 3-1 i bottenmötet mot Björklöven klättrar HV71 förbi både \"Löven\" och Linköping för att gå upp på säker mark igen. Pavol Regenda var en av målskyttarna som såg till att skjuta HV71 över strecket ...",
+   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUG9TTDIxTk9rYWZVdWlGbnIxcTFwUklXeWE0NFBSODBjdTdSSDFqa3c0VU12Ukl0THp1MzgxTTFnMEZVcjNVdTItaDlSWmRhWFkwZUlGby1ZS3ZLQnFzS3I0THlNd2VDZ0dxVUl4NmpjVEUwMC1MakE3cG1tbXlsbDVtc2RUMjd6Mll6OXhQTTF1MzJLZllrMGpvYVVGd0Foc1R1anVleDNJWkE?oc=5"
+  ],
+  [
+   "2026-11-28T20:16:59.000Z",
+   "Presskonferens HV71–IF Björklöven",
+   "HV71",
+   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
+   "Oavgjort en bra bit in i den sista perioden i ångestmatchen mellan HV71 och Björklöven. Då gick hemmalaget på knock och säkrade tre blytunga poäng genom att sätta två mål på 17 sekunder. – En stor seg ...",
    false
   ],
   [
@@ -1675,6 +1683,14 @@
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2owVVFjUHNOb1ZjSGFKTm0tRUFwbEdPSC1YNkJaQk1VTkJEMnprMXVZWXhCblR1cExGV2NyU1ZKdFVpVklrWU1aby02QXhFZG5yWFdBY283QTVnREdyWVB1alJFQ1c3MHllLW8xRGNvT3ZWamVJd1RVR2FYem5HSHVmcXQ4VE9H?oc=5"
   ],
   [
+   "2026-11-28T19:27:10.000Z",
+   "Sågar laget: \"Korkade beslut\"",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/sagar-laget-korkade-beslut-aTVFR7a7V7t4/",
+   "Björklöven föll i ångestmatchen mot HV71. Då sågade Magnus Bogren sitt egna lag. -- Vi är alldeles för blöta, säger han efter matchen.",
+   false
+  ],
+  [
    "2026-11-28T19:21:41.000Z",
    "Björklöven utan poäng efter förlust mot HV71",
    "Björklöven",
@@ -1688,15 +1704,15 @@
   ],
   [
    "2026-11-28T17:43:59.000Z",
-   "Irritationen efter förlusten",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
-  ],
-  [
-   "2026-11-28T17:43:59.000Z",
    "Analys: ”Ingjuter inte direkt hopp...”",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWi1wMlZIeHY5Q1YydUlVRjJsMUFjdHhEVWJrSmwtQXA2MnlLSG1lNjQtYXRSOXVSUHZ0YVNjZXpJdmMyR2xZZWo2M21DbTEwMWkzQ0pyRkd1eWxlZGwyeE1abEtVNlloZ1hhOFJSRHNvUlZFZkhhMmR3VHhGSUFubGhVVkN3TXM?oc=5"
+  ],
+  [
+   "2026-11-28T17:43:59.000Z",
+   "Irritationen efter förlusten",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbnF3RmNYam9ZQzd2d1Z0RVA1RkpuRVM1UUZlMEw1V3EwUHZ3NTRSbWhKUmV0NmF6eklJd2FWc1FpanJOWGRnb3llQjVpM2JmUFRhVy1ZcmFMQVA0QjVGWnlQUk5LY2dzMmR0SGJRT2FRbm5VcEtlamQxN2VpZEk3TGpvTzVKbEk?oc=5"
   ],
   [
    "2026-11-28T17:39:41.000Z",
@@ -1727,18 +1743,6 @@
    "Live: Byter position – och kedja",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVmRjdEhDOHVaM0dfa0o4clplbnN1ajdTM2V6alhNaFJiM2pEVERveGJZaGxRdnVrLW1Wd211cmlHZ2t5VVVlTmhGd19HRlJvYUhoaU1MVjFtc3E2RUluckl0eGc?oc=5"
-  ],
-  [
-   "2026-11-28T14:26:53.000Z",
-   "”Då blir det psykiskt jobbigt för grabbarna”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE90YzJMckVzRHd1dU5pbzNPYy1zR201T1JKdVhta2t1Y2htd0RuWkVQSzNOV1lHcTl6cmNZbW96X01ERGR4cWxRTEczVXdjRThsaHNNOEN5b2tDMjNnclg5bHE2YmFsNzFlZ3d1VzZwUmJhZHM?oc=5"
-  ],
-  [
-   "2026-11-28T13:55:10.000Z",
-   "Luleå segrade mot Björklöven",
-   "NSD",
-   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcTA3SDdxdDRQd3JhMkgwZkhwUVZqMmR4eUVEeFlyV0NyMC1lU1dUU2MzeGgwSTVyaE4zR2JzeXZaNFdKdWoxY1FhaGVtZG5ESkMxeWxsMEpnbHJpR3BIMWMwaVJ4RktRTVlnN1pyUHpQRFhmWnBWc2VYZmk5YTJwdnYwSjZWdw?oc=5"
   ]
  ],
  "newsBlock": {
