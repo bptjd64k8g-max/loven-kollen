@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T08:48:45.155Z",
- "updatedText": "30 november 2026, kl. 09.48",
+ "updated": "2026-11-30T10:00:28.656Z",
+ "updatedText": "30 november 2026, kl. 11.00",
  "results": [
   [
    "2026-09-19",
@@ -881,6 +881,22 @@
  ],
  "feed": [
   [
+   "2026-11-30",
+   "klart",
+   "Gjorde mål i helgen – nu lämnar centern Björklöven",
+   "",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXl0OUVUeDVDTkJRaG1oVmE2dmE4WGwxVnBMSERNdzhOVG02WGd0bkdSNy00QkhVWGxkbHVFX042QktTdHh3dDBGVDJLcXByTTlYMTlCZk1XeXFZb2hwWk1GUWVmUE84SF85eEdZQW5ZUkVJQ0ZWXzA2VXhwc2ZEQkx2a2M?oc=5"
+  ],
+  [
+   "2026-11-30",
+   "klart",
+   "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
+   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
+  ],
+  [
    "2026-11-28",
    "besked",
    "Magnus Bogren kritisk efter förlusten",
@@ -1183,22 +1199,6 @@
    "Finsk landslagsback och TPS-kapten, 24 poäng på 45 matcher i Liiga. Ettårskontrakt.",
    "HockeyNews",
    "https://hockeynews.se/nyheter/officiellt-bjorkloven-varvar-finsk-landslagsback"
-  ],
-  [
-   "2026-06-22",
-   "klart",
-   "Alfred Barklund klar för Björklöven",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nSGNFeTV4emZfTU5yX1pLcC11ekV6dExVUHBBTjRQTFFyZXp4STJJRldub25Mazktby1wVXNiVVBPa3p3RDZPdVNScHhrYWozVEQ2MUM3QTZ6dFM0RjdVZ0tBcw?oc=5"
-  ],
-  [
-   "2026-06-11",
-   "rykte",
-   "Emil Alba från Färjestad",
-   "Sportbladet rapporterade att forwarden var muntligt klar. Han finns nu i truppen.",
-   "Folkbladet",
-   "https://www.folkbladet.nu/2026-06-11/uppgifter-forward-klar-for-bjorkloven-89e63"
   ]
  ],
  "roster": {
@@ -1557,6 +1557,36 @@
  },
  "news": [
   [
+   "2026-11-30T09:19:02.000Z",
+   "Björklöven går skilda vägar med Tristen Robins",
+   "Aftonbladet",
+   "https://www.expressen.se/sport/hockey/shl/bjorkloven-och-tristen-robins-gar-skilda-vagar/",
+   "Tristan Robins, 25, fick det inte att lyfta. Nu lämnar han Björklöven – efter bara fem månader. Det var i juni som kanadensaren värvades från den tjeckiska ligan till Björklöven. Men Tristen Robins ...",
+   false
+  ],
+  [
+   "2026-11-30T09:17:28.000Z",
+   "Gjorde mål i helgen – nu lämnar centern Björklöven",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXl0OUVUeDVDTkJRaG1oVmE2dmE4WGwxVnBMSERNdzhOVG02WGd0bkdSNy00QkhVWGxkbHVFX042QktTdHh3dDBGVDJLcXByTTlYMTlCZk1XeXFZb2hwWk1GUWVmUE84SF85eEdZQW5ZUkVJQ0ZWXzA2VXhwc2ZEQkx2a2M?oc=5"
+  ],
+  [
+   "2026-11-30T09:11:24.000Z",
+   "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/tristen-robins-lamnar-bjorkloven-uttryckt-en-onskan-om-att-byta-klubb-acYA41B1GmUx/",
+   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
+   false
+  ],
+  [
+   "2026-11-30T01:19:00.000Z",
+   "Björklöven går skilda vägar med nyförvärvet",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/M53Lam/bjorkloven-gar-skilda-vagar-med-tristen-robins",
+   "Tristen Robins lämnar Björklöven med omedelbar veckan. Enligt klubben har de gemensamt kommit överens om att gå skilda vägar. – Han har uttryckt en önskan om att byta klubb, säger sportchefen Per Kent ...",
+   false
+  ],
+  [
    "2026-11-29T16:16:47.000Z",
    "Björklöven vinnare mot Luleå",
    "Västerbottens-Kuriren",
@@ -1635,14 +1665,6 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvcXhHR3E2UXltYm83WjJBcDNSOVUzZWdIV0I0VkdQY2JGME9UYXdya3lVd2pwVXlIOTVweVRrSmFxazJaS3lBNllTeXQ4NGpycGdWd2lUc3RfMlJoNzFzSjFGSERNb2ZOMkoyY1dZaW9jVnBaNnI2UUFUZw?oc=5"
   ],
   [
-   "2026-11-28T20:50:05.000Z",
-   "Förlorar – i speciella återkomsten: \"Det är mycket känslor\"",
-   "Hockeysverige",
-   "https://hockeysverige.se/nyheter/fredrik-forsberg-tillbaka-jonkoping-bjorkloven-forlorar-mot-hv71-afqlG4J5bScA/",
-   "Under lördagskvällen kom en ny tung förlust för SHL-nykomlingen. 3-1-nederlaget borta mot HV71 innebär att \"Löven\" nu är kvar under kvalstrecket. Under delar av matchen i Jönköping stod Umeå-laget ock ...",
-   false
-  ],
-  [
    "2026-11-28T20:47:37.000Z",
    "Ett steg fram och två tillbaka",
    "SvenskaFans.com",
@@ -1653,14 +1675,6 @@
    "Björk: ”Vi är inte ett sådant lag”",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wd3dXbkMxQUpZZnBFM3Y3NHZQWklMS0VMSXNHenhoU09RNUZuTXZod004UThqQ2cxUE1BYjR2UHpueW9uOUI4Skp5YUpaRVBxNmJQcFBXVzZaVWFvNmRqMV9qWl9xMmw3aGFtWnRBZldSQnotSnhR?oc=5"
-  ],
-  [
-   "2026-11-28T20:17:57.000Z",
-   "HV71 uppe på säker mark: \"Ingen vill vara där\"",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/pavol-regenda-hv71-uppe-pa-saker-mark-i-shl-seger-mot-bjorkloven-aUIaC4p1tV5g/",
-   "Efter 3-1 i bottenmötet mot Björklöven klättrar HV71 förbi både \"Löven\" och Linköping för att gå upp på säker mark igen. Pavol Regenda var en av målskyttarna som såg till att skjuta HV71 över strecket ...",
-   false
   ],
   [
    "2026-11-28T20:16:11.000Z",
@@ -1729,20 +1743,6 @@
    "Live: Byter position – och kedja",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIVmRjdEhDOHVaM0dfa0o4clplbnN1ajdTM2V6alhNaFJiM2pEVERveGJZaGxRdnVrLW1Wd211cmlHZ2t5VVVlTmhGd19HRlJvYUhoaU1MVjFtc3E2RUluckl0eGc?oc=5"
-  ],
-  [
-   "2026-11-28T14:26:53.000Z",
-   "”Då blir det psykiskt jobbigt för grabbarna”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE90YzJMckVzRHd1dU5pbzNPYy1zR201T1JKdVhta2t1Y2htd0RuWkVQSzNOV1lHcTl6cmNZbW96X01ERGR4cWxRTEczVXdjRThsaHNNOEN5b2tDMjNnclg5bHE2YmFsNzFlZ3d1VzZwUmJhZHM?oc=5"
-  ],
-  [
-   "2026-11-28T13:16:00.000Z",
-   "HV71–Björklöven 3–1 – två mål på 17 sekunder avgjorde",
-   "hurbra",
-   "https://hurbra.se/hv71-bjorkloven-resultat-28-november-2026/",
-   "HV71–Björklöven 3–1 den 28 november 2026. Två mål på 17 sekunder avgjorde bottenmötet. Se målskyttarna, tabelläget och kommande matcher.",
-   false
   ]
  ],
  "newsBlock": {
