@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T21:27:06.762Z",
- "updatedText": "2 december 2026, kl. 22.27",
+ "updated": "2026-12-02T23:15:56.639Z",
+ "updatedText": "3 december 2026, kl. 00.15",
  "results": [
   [
    "2026-09-19",
@@ -881,6 +881,14 @@
  ],
  "feed": [
   [
+   "2026-12-02",
+   "besked",
+   "Får återse gamla tränaren: ”Bra kille”",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sZ3ZsOGlwZFNxQnd4S0l1LXVNOGhrcW5iOFo3V2FHZS1MQUJWd0h5cHI1TVI5bHBxQXlaSzZOMXUyemVXclZHRXZEeFd4WVpjZWhPaW0wTjktOHBWN3FUa3ZuUW9nU213RVZFTktXbmVEdFlhbTdNZ1B3?oc=5"
+  ],
+  [
    "2026-12-01",
    "besked",
    "Det måste Kenttä värva nu",
@@ -1191,14 +1199,6 @@
    "",
    "Björklöven",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNR3R6dmxfcWRCalVwQWxsNDBkaTFKOUhWd2pCTXdudUdwaGh6TmhubXZTWjFnY0EtMkhiQUpSSFZUbXRBLTZxN2FUQ2xzZUliZDY5MTFBZXhHSzNWTmV0cGc4VQ?oc=5"
-  ],
-  [
-   "2026-10-19",
-   "klart",
-   "Anton Malmström tillbaka från lån",
-   "Backen kallades hem från Oskarshamn när Alfred Barklund skadades. Barklund väntas bli borta åtta till tolv veckor.",
-   "Hurbra",
-   "https://hurbra.se/?p=37320"
   ]
  ],
  "roster": {
@@ -1557,6 +1557,12 @@
  },
  "news": [
   [
+   "2026-12-02T21:06:19.000Z",
+   "Får återse gamla tränaren: ”Bra kille”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sZ3ZsOGlwZFNxQnd4S0l1LXVNOGhrcW5iOFo3V2FHZS1MQUJWd0h5cHI1TVI5bHBxQXlaSzZOMXUyemVXclZHRXZEeFd4WVpjZWhPaW0wTjktOHBWN3FUa3ZuUW9nU213RVZFTktXbmVEdFlhbTdNZ1B3?oc=5"
+  ],
+  [
    "2026-12-02T20:30:00.000Z",
    "Så ser du Björklöven–Djurgården i SHL – tv-kanal, tider och stream",
    "Hockeyresultat.se",
@@ -1750,12 +1756,6 @@
    "Björklöven-forwarden lämnar laget - november 2026",
    "Sportbloggare.com",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2ZLdVJWTi1ZT3dzRjU0bUVjRHlOR1VUMXhxdHFDd1laVnlhN19oVFhFcWwxVFlEWlNrd3NLY1QyZDV1dlYtMHltdUI1ZHBTTG1Sdzl1emR6Q0JNdzltYTYzeDRURzNvUTVlWGItNW9BS0xkbURiR1htSXpGRlc3eFY0SlpLYUhE?oc=5"
-  ],
-  [
-   "2026-11-30T09:58:58.000Z",
-   "Inför match: Match igen mellan Björklöven och Sundsvall Hockey",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1na004NW8td1k5dXh2V2JkU3FxY2xSOEVTSUFjVWpUeHV4TU0ta09hN3lUSGNhZTRLYm1XampPRmUtZFhiSFItUDdsQlUyX2hpRkZ5Wk16a19OVVhmcE1wb3k5TQ?oc=5"
   ]
  ],
  "newsBlock": {
