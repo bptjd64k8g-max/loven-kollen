@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T00:18:33.489Z",
- "updatedText": "2 december 2026, kl. 01.18",
+ "updated": "2026-12-02T02:34:51.616Z",
+ "updatedText": "2 december 2026, kl. 03.34",
  "results": [
   [
    "2026-09-19",
@@ -890,6 +890,14 @@
   ],
   [
    "2026-11-30",
+   "klart",
+   "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
+   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
+  ],
+  [
+   "2026-11-30",
    "rykte",
    "Uppgifter: Närmar sig en återkomst till Björklöven",
    "Tristen Robins lämnar – då ser Björklöven ut att plocka tillbaka en publikfavorit. Enligt Expressen är Maxime Fortier i slutförhandlingar med klubben och ...",
@@ -903,14 +911,6 @@
    "Tristen Robins lämnar – då ser Björklöven ut att plocka tillbaka en publikfavorit. Enligt Expressen är Maxime Fortier i slutförhandlingar med klubben och ...",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZlJoTURSanp1ODY1d09SRFZnRGJGVE4yUEYxaGU3ZzhJemtOVktQYnVOZWFqVUl4bmM0eGV4djlna0dQS2MxWmtiZTZKSmxINVk0alF4NmhYVE15d3VCc3RjZDhJOC1SVVRHa01nVXRSVEZTMmZLeXpwdllVeVJOYlBsWnZScEtrYUNmcFlTR2xxeFh6TUE?oc=5"
-  ],
-  [
-   "2026-11-30",
-   "klart",
-   "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
-   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
-   "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
   ],
   [
    "2026-11-30",
@@ -1594,9 +1594,8 @@
    "2026-12-01T08:13:43.000Z",
    "Lämnade Björklöven – här är nya klubben",
    "Hockeysverige",
-   "https://hockeysverige.se/europeisk-hockey/lamnade-bjorkloven-har-ar-tristen-robins-nya-klubb-asmzE4i3jWll/",
-   "Via sin hemsida meddelar Rytiri Kladno att den tidigare Björklöven -forwarden Tristen Robins återvänder till klubben. Den 25-årige kanadensaren värvades till SHL -nykomlingen inför den här säsongen, ...",
-   false
+   "https://www.vk.se/2026-04-01/lamnade-bjorkloven-kliver-in-i-umea-fc-c9b59",
+   "Umeå FC har genomfört sitt årsmöte där styrelsens framtida sammansättning fastställdes. Håkan Bäckström valdes om som ordförande för Umeå FC. Stina Levisson avsade sig sitt uppdrag som styrelseledamot ..."
   ],
   [
    "2026-12-01T03:03:06.000Z",
@@ -1816,7 +1815,8 @@
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jT0VNN2g3SkZPU19ZeDBUSE5kdVlJeWRyakhzMTJzMVpFWEhFYjV5MXYya0UwcTdtalN1ejhoNzRsT2M1NWlGU1NMVEVJR1k1cU0zcS1hb0U3bmlkTVNPLVpGRQ?oc=5",
    "https://www.nsd.se/sport/ishockey/artikel/lulea-segrade-mot-bjorkloven/jp98g3kl",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUEZLSnJpdjJXMU5yR0NJVWVvWkVHTzNQZ0tQVmI5TE1zdGFHVFY3enZzTW1HZUZfVHdDNGwyQTBsSm1sUnI0Mll0bVpPRWFMOGp4QTNIT1RaZkxxV0Q3NnNGUkI4Ny10bW1uOEFYUlhjcTlBMmlFd2k3Sk1LdkkycUt2cy1jejl3TXNZbG1yOXVrN0xHY1VuYnJ0MA?oc=5",
-   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder"
+   "https://www.svt.se/sport/ishockey/hv71-vann-bottenmotet-mot-bjorkloven-efter-tva-mal-pa-17-sekunder",
+   "https://www.norran.se/sport/ishockey/artikel/bjorkloven-segrade-mot-skelleftea-aik-u16/jp98yq0l"
   ]
  }
 }
