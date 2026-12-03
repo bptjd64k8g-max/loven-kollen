@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T21:10:21.965Z",
- "updatedText": "3 december 2026, kl. 22.10",
+ "updated": "2026-12-03T21:14:05.727Z",
+ "updatedText": "3 december 2026, kl. 22.14",
  "results": [
   [
    "2026-09-19",
@@ -451,102 +451,102 @@
  "table": [
   [
    "Färjestad BK",
-   20,
+   21,
    15,
    3,
    1,
-   1,
-   47,
+   2,
+   44,
    52
   ],
   [
    "Frölunda HC",
-   23,
-   13,
-   2,
-   2,
-   6,
-   23,
-   45
-  ],
-  [
-   "Skellefteå AIK",
-   20,
-   11,
-   1,
-   2,
-   6,
+   24,
    14,
-   37
+   2,
+   2,
+   6,
+   26,
+   48
   ],
   [
    "Örebro HK",
-   21,
-   11,
+   22,
+   12,
    1,
    2,
    7,
-   -7,
-   37
+   -4,
+   40
+  ],
+  [
+   "Skellefteå AIK",
+   21,
+   11,
+   2,
+   2,
+   6,
+   15,
+   39
   ],
   [
    "IF Malmö Redhawks",
-   20,
+   21,
    7,
    4,
-   3,
+   4,
    6,
-   12,
-   32
+   11,
+   33
   ],
   [
    "Brynäs IF",
-   20,
+   21,
    9,
-   1,
+   2,
    1,
    9,
-   16,
-   30
+   17,
+   32
+  ],
+  [
+   "Växjö Lakers HC",
+   21,
+   9,
+   2,
+   1,
+   9,
+   -2,
+   32
   ],
   [
    "Rögle BK",
-   21,
+   22,
    8,
    2,
    2,
-   9,
-   -3,
+   10,
+   -5,
    30
   ],
   [
    "Timrå IK",
-   20,
+   21,
    7,
    3,
    2,
-   8,
-   2,
-   29
-  ],
-  [
-   "Växjö Lakers HC",
-   20,
-   8,
-   2,
-   1,
    9,
-   -4,
+   -1,
    29
   ],
   [
    "Luleå HF",
-   20,
+   21,
    7,
    1,
    4,
-   8,
-   -3,
+   9,
+   -6,
    27
   ],
   [
@@ -560,14 +560,24 @@
    23
   ],
   [
+   "Linköping HC",
+   21,
+   6,
+   1,
+   2,
+   12,
+   -27,
+   22
+  ],
+  [
    "HV 71",
-   20,
+   21,
    4,
    2,
-   4,
+   5,
    10,
-   -18,
-   20
+   -19,
+   21
   ],
   [
    "IF Björklöven",
@@ -577,16 +587,6 @@
    0,
    13,
    -28,
-   19
-  ],
-  [
-   "Linköping HC",
-   20,
-   5,
-   1,
-   2,
-   12,
-   -30,
    19
   ]
  ],
@@ -928,7 +928,7 @@
    "2026-11-30",
    "rykte",
    "Uppgifter: Närmar sig en återkomst till Björklöven",
-   "Tristen Robins lämnar – då ser Björklöven ut att plocka tillbaka en publikfavorit. Enligt Expressen är Maxime Fortier i slutförhandlingar med klubben och ...",
+   "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUdlaF8zN0V2R3ZrWEZTQmZrM0YyWHp3RHlCbjFtVVBaVGtFa05HNU9ZTDdOOXJCOThHVl9XbUJ4dmN4dndVRUpKeGhoZDJwQ0Uxd2trZW1xWHk5Zl9PLTNqbjlSWUpMSkktelRkaUFOamNROWNId1NXbm10UEViNjZqZDlqeXdxNXhsdw?oc=5"
   ],
@@ -936,7 +936,7 @@
    "2026-11-30",
    "rykte",
    "Uppgifter: Maxime Fortier nära återkomst till Björklöven",
-   "Tristen Robins lämnar – då ser Björklöven ut att plocka tillbaka en publikfavorit. Enligt Expressen är Maxime Fortier i slutförhandlingar med klubben och ...",
+   "",
    "Hockeyresultat.se",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWG51d1JpQWlJTTVVWHM5Xzl3VnczcTh2bDI5WWpDbjZ4WVlaMmtTQU1nYjRqN0FvaDRHalFFUl93TlRST3lkaW1xU2RVZVVWRjBwd2hocFVEbmV1Z1hoUjE5ZWZ4R3BYd0ZtdW5XamRVQjktZ3o3alU5b1Y2MEJZTnhLNGRuOVdWWUE?oc=5"
   ],
@@ -1660,7 +1660,9 @@
    "2026-12-03T16:12:31.000Z",
    "Ishockey: Glädjebesked för Björklöven – stjärnan spelklar – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnNPZC1UeFl3bTNtbkttNXZMN0NxdG81dU5MNkxOam9IcDFnZDJDckh0UW5UMGNsU3k0NGtkVmg2aGlYRlRHQnhSQ0RhTHVoOWZGdUdibXVESnU2SmFOalJHb1JqTXN6bWFuQy1rVkJTbUtTX0hiQVVhMkVQam1GRVl1ZlFyVEowTmc2WkVudTk?oc=5"
+   "https://www.expressen.se/sport/hockey/shl/folj-shl-sasongen-2627--direktrapport-och-chatt/?post=00f9ed22-44ea-4b08-9c72-f46a36903866",
+   "Äntligen får Björklöven se Lucas Wallmark spela hockey. Stjärnvärvningen är spelklar efter varit skadad de 20 inledande omgångarna. Lagkaptenen kliver in i förstakedjan i mötet med Djurgården. Även ...",
+   false
   ],
   [
    "2026-12-03T15:24:12.000Z",
