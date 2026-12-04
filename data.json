@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T19:51:52.548Z",
- "updatedText": "4 december 2026, kl. 20.51",
+ "updated": "2026-12-04T20:38:21.697Z",
+ "updatedText": "4 december 2026, kl. 21.38",
  "results": [
   [
    "2026-09-19",
@@ -906,6 +906,14 @@
   ],
   [
    "2026-12-03",
+   "klart",
+   "Fabian Merkle Rohdin lämnar HV71 för Björklöven",
+   "",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4MFVJXzQyTk9tLWd6TFozT0l6VlhCVVg2SXg0OGNoaXkwdGN0M2xXX1JzSnVBb1NWMUNBV1dPMTRSQ0dFNFVIbGVKSnVzc0NOd2NpZTFmWVJjemU1b292U1FENmRxYXlEYVE?oc=5"
+  ],
+  [
+   "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
    "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
@@ -1205,14 +1213,6 @@
    "rykte",
    "Nick Shore fri från Lugano",
    "Centerns kontrakt i Lugano gick ut. Kenttä fick frågan om Björklöven är intresserade men ville inte kommentera. Inga uppgifter om kontakt eller bud.",
-   "Hockeysverige",
-   "https://hockeysverige.se/nyheter/per-kentta-om-bjorkloven-varvning-skelleftea-nick-shore-ajZb00f06dF6/"
-  ],
-  [
-   "2026-10-26",
-   "besked",
-   "Kenttä: inget nyförvärv i sikte",
-   "Efter 1–8 mot Skellefteå säger sportchefen att marknaden är begränsad och att man håller ögonen öppna men inte har något på gång. Han räknar med att Wallmark och Nilsson snart är tillbaka.",
    "Hockeysverige",
    "https://hockeysverige.se/nyheter/per-kentta-om-bjorkloven-varvning-skelleftea-nick-shore-ajZb00f06dF6/"
   ]
@@ -1573,6 +1573,12 @@
  },
  "news": [
   [
+   "2026-12-04T20:10:00.000Z",
+   "Så ser du Björklöven–Luleå i SHL – tv-kanal, tider och stream",
+   "Hockeyresultat.se",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVdHV01QZWhJY0g0Q2d3S3AzZURPdjktSG43ZnN2dGlFckl3dDZodHgxbmpqT05SZzJicTczNFVnMDJKTWs5WWJVUWlaX3BCZzFZcHVxZnAxVWNuQWh5TWExYy1ZUkZUcTVTZXBuZUxFNlhyRTV0a3VsQjJWR2xHdmwzTzcwazZWT0xYdG1n?oc=5"
+  ],
+  [
    "2026-12-04T15:34:02.000Z",
    "Dagen efter händelserika Lövenkvällen",
    "Västerbottens-Kuriren",
@@ -1646,6 +1652,12 @@
   ],
   [
    "2026-12-04T07:54:03.000Z",
+   "Otäcka minnet kom tillbaka: ”Nej, inte igen”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGh3LTlqRlVqRTg2WkpKZExWVXp4SVRYU3pQTGR5V2I1cDkxelNVSGtNWHlaRXZ1RTNDLVB1TmxOSjFQa3Z6T3p1Y1JGMVFQQklKcnNuTU1OSzVMWktQcGIwRHRfTXJzYXJyelV1NVFGNldralpnWjZDWDJCZUp5NnYzekg?oc=5"
+  ],
+  [
+   "2026-12-04T07:54:03.000Z",
    "Stjärnan om otäcka minnet: ”Nej, inte igen”",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGh3LTlqRlVqRTg2WkpKZExWVXp4SVRYU3pQTGR5V2I1cDkxelNVSGtNWHlaRXZ1RTNDLVB1TmxOSjFQa3Z6T3p1Y1JGMVFQQklKcnNuTU1OSzVMWktQcGIwRHRfTXJzYXJyelV1NVFGNldralpnWjZDWDJCZUp5NnYzekg?oc=5"
@@ -1664,14 +1676,6 @@
   ],
   [
    "2026-12-04T07:34:37.000Z",
-   "Matchen avbröts – efter sjukdomsfall på läktaren",
-   "Hockeynews",
-   "https://www.tv4.se/artikel/tt-261203-shl1-c4c91ae1/shl-matchen-avbrots-sjukdomsfall-pa-laktaren",
-   "Björklövens SHL-match med Djurgården avbröts i den tredje perioden. Anledningen var ett sjukdomsfall på läktaren. Spelarna lämnade isen och delar av publiken gick hem, enligt Aftonbladet. En stund ...",
-   false
-  ],
-  [
-   "2026-12-04T07:34:37.000Z",
    "Matchen avbruten i Umeå - sjukdomsfall på läktaren",
    "Hockeynews",
    "https://www.aftonbladet.se/sportbladet/hockey/a/8P6j9E/spelarna-lamnade-efter-sjukdomsfall",
@@ -1679,16 +1683,18 @@
    false
   ],
   [
+   "2026-12-04T07:34:37.000Z",
+   "Matchen avbröts – efter sjukdomsfall på läktaren",
+   "Hockeynews",
+   "https://www.tv4.se/artikel/tt-261203-shl1-c4c91ae1/shl-matchen-avbrots-sjukdomsfall-pa-laktaren",
+   "Björklövens SHL-match med Djurgården avbröts i den tredje perioden. Anledningen var ett sjukdomsfall på läktaren. Spelarna lämnade isen och delar av publiken gick hem, enligt Aftonbladet. En stund ...",
+   false
+  ],
+  [
    "2026-12-04T04:44:41.000Z",
    "Just nu Stjärnan redo för debut mot Djurgården",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OeHYzb0paVWRNZWpMRzJXeG1rUlRNcE9idXVJVXdzekJMVjdsdTl3STVBWHM1ZHMyNlRyODNQXzkyd00xclpXUVI5U2x3ZDQ2VkE1TTQ4X1NGZG0zMmxXOWc1VlNnY2dWb25weF81eWtFSkxGOFM4?oc=5"
-  ],
-  [
-   "2026-12-04T01:27:58.000Z",
-   "Otäcka minnet kom tillbaka: ”Nej, inte igen”",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVkUzc2lQUG0yZFdaOERlcy1NalRZSUxxdVUxdGN6RE4yaU85WHpOZURYUVFJaXlRRnV3ejFSdFhNSDhtOHg2c2lKNGp0UmQtb2x2N0dieEpoZDBKODdyTlktSXhCWVdoSFA0REkyaUpVaEhfcFJaWmZyRHpHSFlSbTdIWmdxaFozekxINURzcw?oc=5"
   ],
   [
    "2026-12-04T00:38:00.000Z",
@@ -1761,12 +1767,6 @@
    "https://www.expressen.se/sport/hockey/shl/umea-djurgarden-bryts--sjukdomsfall-pa-laktaren/",
    "Matchen i Umeå har avbrutits. Spelarna i Björklöven och Djurgården lämnade isen efter ett sjukdomsfall på läktaren.",
    false
-  ],
-  [
-   "2026-12-03T21:47:38.000Z",
-   "Ishockey: Experternas kritik efter bortdömda drömmålet: ”En sådan stöld”",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT01lWUpaanpUR2RKTm92ZmdKSDNJOXVncmtSMHgtU1JXUDVMU2RWMGRSMF8wNWMzUkcwY2RMdmNZbFc3MVhLSnowblZUMVJ6NDRTcncxdmJZSFAyUDFsb1FEdFM2RXNqOW1OVlF6UXpkVUQ5SGt0eWNDaFMzX3RHemtKdXJZU0REc012LVBPQWR0Mzhpa1Z6OA?oc=5"
   ]
  ],
  "newsBlock": {
