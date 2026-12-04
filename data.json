@@ -219,7 +219,10 @@
    "15:15",
    "H",
    "Luleå HF",
-   ""
+   "",
+   {
+    "biljetter": "Slutsålt"
+   }
   ],
   [
    "2026-12-17",
@@ -1272,7 +1275,7 @@
    [
     32,
     "Lucas Wallmark",
-    "skadad, siktar på spel 3/12",
+    "",
     "C"
    ],
    [
