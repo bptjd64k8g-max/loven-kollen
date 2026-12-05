@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T16:24:16.109Z",
- "updatedText": "5 december 2026, kl. 17.24",
+ "updated": "2026-12-05T17:14:50.500Z",
+ "updatedText": "5 december 2026, kl. 18.14",
  "results": [
   [
    "2026-09-19",
@@ -211,21 +211,19 @@
    true,
    5223,
    "19:00"
+  ],
+  [
+   "2026-12-05",
+   "H",
+   "Luleå HF",
+   2,
+   1,
+   true,
+   5400,
+   "15:15"
   ]
  ],
  "upcoming": [
-  [
-   "2026-12-05",
-   "15:15",
-   "H",
-   "Luleå HF",
-   "Lehtinen sjuk i torsdags – startmålvakt ej klar. Emil Alba osäker.",
-   {
-    "biljetter": "Slutsålt",
-    "kanal": "TV4 Sport Live 3",
-    "start": "15:00"
-   }
-  ],
   [
    "2026-12-17",
    "19:00",
@@ -465,43 +463,43 @@
   ],
   [
    "Frölunda HC",
-   24,
+   25,
    14,
    2,
    2,
-   6,
-   26,
+   7,
+   25,
    48
   ],
   [
-   "Örebro HK",
+   "Skellefteå AIK",
    22,
    12,
-   1,
-   2,
-   7,
-   -4,
-   40
-  ],
-  [
-   "Skellefteå AIK",
-   21,
-   11,
    2,
    2,
    6,
-   15,
-   39
+   16,
+   42
+  ],
+  [
+   "Örebro HK",
+   23,
+   12,
+   1,
+   3,
+   7,
+   -5,
+   41
   ],
   [
    "IF Malmö Redhawks",
-   21,
+   22,
    7,
-   4,
+   5,
    4,
    6,
-   11,
-   33
+   12,
+   35
   ],
   [
    "Brynäs IF",
@@ -535,33 +533,43 @@
   ],
   [
    "Timrå IK",
-   21,
+   22,
    7,
    3,
    2,
-   9,
-   -1,
+   10,
+   -2,
    29
   ],
   [
    "Luleå HF",
-   21,
+   22,
    7,
    1,
-   4,
+   5,
    9,
-   -6,
-   27
+   -7,
+   28
   ],
   [
    "Djurgårdens IF",
-   22,
-   5,
+   23,
+   6,
    3,
    3,
    11,
-   -22,
-   24
+   -21,
+   27
+  ],
+  [
+   "IF Björklöven",
+   22,
+   5,
+   4,
+   0,
+   13,
+   -26,
+   23
   ],
   [
    "Linköping HC",
@@ -582,98 +590,98 @@
    10,
    -19,
    21
-  ],
-  [
-   "IF Björklöven",
-   21,
-   5,
-   3,
-   0,
-   13,
-   -27,
-   21
   ]
  ],
  "players": [
   [
    "Robin Kovács",
    "RW",
-   21,
-   8,
+   22,
+   9,
    3,
-   10,
-   -22,
-   54
+   12,
+   -21,
+   56
   ],
   [
    "Fredrik Forsberg",
    "RW",
-   21,
-   4,
+   22,
+   5,
    7,
    4,
    1,
-   47
+   50
   ],
   [
    "Lukas Ekeståhl-Jonsson",
    "B",
-   21,
+   22,
    3,
    7,
-   10,
-   -15,
-   44
-  ],
-  [
-   "Oscar Tellström",
-   "RW",
-   21,
-   4,
-   4,
-   0,
-   -7,
-   29
-  ],
-  [
-   "Phil Di Giuseppe",
-   "LW",
-   21,
-   4,
-   3,
-   31,
-   -5,
-   48
-  ],
-  [
-   "Axel Ottosson",
-   "C",
-   21,
-   3,
-   4,
-   6,
-   -4,
-   16
+   12,
+   -16,
+   49
   ],
   [
    "Chris DiDomenico",
    "RW",
-   21,
+   22,
    3,
-   4,
+   6,
    18,
-   -17,
-   20
+   -16,
+   21
+  ],
+  [
+   "Oscar Tellström",
+   "RW",
+   22,
+   4,
+   4,
+   2,
+   -7,
+   32
   ],
   [
    "Marcus Nilsson",
    "LW",
-   15,
+   16,
+   1,
+   7,
+   0,
+   -3,
+   8
+  ],
+  [
+   "Phil Di Giuseppe",
+   "LW",
+   22,
+   4,
+   3,
+   31,
+   -5,
+   51
+  ],
+  [
+   "Axel Ottosson",
+   "C",
+   22,
+   3,
+   4,
+   6,
+   -5,
+   19
+  ],
+  [
+   "Topi Niemelä",
+   "B",
+   22,
    1,
    6,
-   0,
-   -2,
-   6
+   10,
+   -13,
+   35
   ],
   [
    "Tristen Robins",
@@ -686,19 +694,9 @@
    26
   ],
   [
-   "Topi Niemelä",
-   "B",
-   21,
-   1,
-   5,
-   10,
-   -13,
-   33
-  ],
-  [
    "Tarmo Reunanen",
    "B",
-   21,
+   22,
    0,
    6,
    0,
@@ -708,57 +706,57 @@
   [
    "Gustav Possler",
    "LW",
-   21,
+   22,
    1,
    3,
    0,
-   -13,
-   14
+   -14,
+   16
   ],
   [
    "Albin Lundin",
    "C",
-   21,
+   22,
    2,
    1,
    6,
    -12,
-   12
+   13
   ],
   [
    "Lenni Killinen",
    "LW",
-   21,
+   22,
    0,
    3,
    6,
    -4,
-   7
+   8
   ],
   [
    "Lucas Wallmark",
    "C",
-   1,
+   2,
    1,
    1,
    0,
-   0,
+   1,
    5
   ],
   [
    "Emil Alba",
    "LW",
-   14,
+   15,
    1,
    1,
    2,
    -4,
-   8
+   9
   ],
   [
    "Joel Mustonen",
    "LW",
-   21,
+   22,
    1,
    1,
    6,
@@ -788,12 +786,12 @@
   [
    "Marcus Björk",
    "B",
-   21,
+   22,
    0,
    1,
    14,
    -9,
-   30
+   31
   ],
   [
    "Douglas Flygt",
@@ -808,7 +806,7 @@
   [
    "Alfred Barklund",
    "B",
-   10,
+   11,
    0,
    0,
    4,
@@ -818,17 +816,17 @@
   [
    "Linus Cronholm",
    "B",
-   21,
+   22,
    0,
    0,
-   10,
+   12,
    -8,
    18
   ],
   [
    "Josiah Didier",
    "B",
-   21,
+   22,
    0,
    0,
    16,
@@ -839,9 +837,9 @@
  "goalies": [
   [
    "Frans Tuohimaa",
-   11,
-   "90,62",
-   "2,80"
+   12,
+   "91,36",
+   "2,63"
   ],
   [
    "Lassi Lehtinen",
@@ -857,37 +855,37 @@
    14
   ],
   [
-   "3,24",
+   "3,14",
    "insläppta per match",
    12
   ],
   [
-   "20,7 %",
+   "20,3 %",
    "powerplay",
    11
   ],
   [
-   "78,3 %",
+   "79,4 %",
    "boxplay",
    8
   ],
   [
-   "89,8 %",
+   "90,3 %",
    "räddningsprocent",
-   7
+   6
   ],
   [
-   "22,9",
+   "23,2",
    "skott på mål per match",
    13
   ],
   [
-   "31,9",
+   "32,2",
    "skott emot per match",
    14
   ],
   [
-   "8,5 %",
+   "8,4 %",
    "skotteffektivitet",
    12
   ],
@@ -902,7 +900,7 @@
    "2026-12-05",
    "klart",
    "Oroande bilderna - landslagsbacken lämnar",
-   "",
+   "Luleå har haft en tung höst med skador på backsidan. Idag klav dessutom landslagsuttagne Isac Hedqvist av med en befarad armskada. -- Det där ser inte bra ut, säger Lars Lindberg i TV4.",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
   ],
@@ -974,7 +972,7 @@
    "2026-11-30",
    "klart",
    "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
-   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
+   "",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
   ],
@@ -1555,7 +1553,7 @@
    ""
   ]
  },
- "statnote": "Efter 21 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 89,8 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 8+3.",
+ "statnote": "Efter 22 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1567,19 +1565,49 @@
   "uppställning": "ok"
  },
  "attendance": {
-  "avg": 5276,
-  "games": 11,
+  "avg": 5287,
+  "games": 12,
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7049
+  "league": 7052
  },
  "news": [
   [
-   "2026-12-05T16:22:10.000Z",
+   "2026-12-05T17:09:04.000Z",
+   "Björklöven vann på övertid – firade mot Luleå-fansen",
+   "Aftonbladet TV",
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
+  ],
+  [
+   "2026-12-05T16:58:08.000Z",
+   "”Lite väl onödigt och provocerande”",
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlIZWNKRm1GMkRjS0pQcFB3VC1HQnlzcG40TlpvSlpPVWpfNGJVNWl5VTMxY0J0aXBDMkN4Zm55dzNYQzdySGlUbzA2X3FNQU4xbHptZC01QTZHTVh4cVhoNE1TUGk4WTNzdzdJY0ZBSGNFa3AyeVNnVExDTjZHS1VB?oc=5"
+  ],
+  [
+   "2026-12-05T16:56:14.000Z",
+   "Analys: ”Satte tonen direkt”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXcVNvcUh3TXdDbVE2bHZFTDN6UDA5M1NTQmxpbEVBZzBPV04tLUo5RzhteUZ4MTFUcUtoaS05NWszNzNuR2NVX01Lc2E5RnBvVlhmaXdJbXlnSXBwMll1YTI2b0N1dlFGM1FfUmFrMlhYeXM?oc=5"
+  ],
+  [
+   "2026-12-05T16:54:33.000Z",
+   "Björklöven är obesegrat med Lucas Wallmark",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/VxqLxW/bjorkloven-vann-mot-lulea-efter-forlangning-shl",
+   "UMEÅ. Björklöven tog tredje raka segern på hemmaplan. I alla de matcherna har de lyckats vända underläge. Det blev seger med 2–1 sedan Robin Kovacs avgjort i förlängningen.",
+   false
+  ],
+  [
+   "2026-12-05T16:22:32.000Z",
    "Oroande bilderna - landslagsbacken lämnar",
    "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
+   "https://hockeysverige.se/shl/oroande-bilderna-landslagsbacken-lamnar-aLJIW1B12a3x/",
+   "Luleå har haft en tung höst med skador på backsidan. Idag klav dessutom landslagsuttagne Isac Hedqvist av med en befarad armskada. -- Det där ser inte bra ut, säger Lars Lindberg i TV4.",
+   false
   ],
   [
    "2026-12-05T16:12:10.000Z",
@@ -1598,7 +1626,7 @@
    false
   ],
   [
-   "2026-12-05T14:15:00.000Z",
+   "2026-12-05T14:17:11.000Z",
    "Just nu: Löven jagar ny seger",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uc0dYWWszRkFiNVZqTDg3Yjg1TDNfQmFGb3NDSEVfMHBHRU1QRDYwb21SVXhmNTFsalFnWV9sQlRRU3U5elVwQmZYYjQzUE9wVVV0enZnV2FsbkpzbFhWaTNSQ0R4VmRvVUV0TEZGbw?oc=5"
@@ -1689,9 +1717,7 @@
    "2026-12-04T12:58:00.000Z",
    "Dottern efter otäcka dramat under \"Löven\"-matchen: ”Ovärderligt”",
    "Norran",
-   "https://www.msn.com/sv-se/nyheter/other/dottern-efter-ot%C3%A4cka-dramat-ov%C3%A4rderligt-f%C3%B6r-oss/ar-AA2iRgXi",
-   "En åskådare föll ihop under SHL-matchen mellan Björklöven och Djurgården. Nu kommer lugnande besked från sjukhuset. ”Jag vill rikta ett ENORMT stort och innerligt tack till alla er som hjälpte min pap ...",
-   false
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFlMRV9GQjdlZUJtMVJCLTZrNHVwVE5FTTc2bWptSUJLUWlpelhUSDAtMDhVcUZNU0F2Z3VhMjQtWU9lazJLR2FqMjlGUGRjdkYxOVU3Ti1YOFplazBxYXBEQVByZEdBT2xMLTh5ZmNRbHRqRVA4dzR0aWZZMk9pR0syakUtVkx5YmE5ZU5PbnVOakR1N0FBMFByYmd4T0hxY1k3bnp4OEt6Sk5OVDhoekU1cw?oc=5"
   ],
   [
    "2026-12-04T12:48:39.000Z",
@@ -1748,34 +1774,6 @@
    "Ger glädjande besked efter sjukdomsfallet på läktaren",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRHllNzlzZEdOU2hxTG84WU9MMGJEd3NhUnRDUTh3dlRYLVB1VlQxMzNFYk10Y0ZiT1hSOE00c3RySFVzRVYwbW9sYU1wSjZQenlON0RpWFZGTkdCd3NpTkdwblkwOWVDUzNROUU0ZTdyWHR0c1lpeTdRRWZ2Smt4UUM1SHZEeHI4cllkOG93STM5dEp0RVBOZEh4Qm8?oc=5"
-  ],
-  [
-   "2026-12-04T07:34:37.000Z",
-   "Matchen avbröts – efter sjukdomsfall på läktaren",
-   "Hockeynews",
-   "https://www.tv4.se/artikel/tt-261203-shl1-c4c91ae1/shl-matchen-avbrots-sjukdomsfall-pa-laktaren",
-   "Björklövens SHL-match med Djurgården avbröts i den tredje perioden. Anledningen var ett sjukdomsfall på läktaren. Spelarna lämnade isen och delar av publiken gick hem, enligt Aftonbladet. En stund ...",
-   false
-  ],
-  [
-   "2026-12-04T04:44:41.000Z",
-   "Just nu Stjärnan redo för debut mot Djurgården",
-   "Hockeynews",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OeHYzb0paVWRNZWpMRzJXeG1rUlRNcE9idXVJVXdzekJMVjdsdTl3STVBWHM1ZHMyNlRyODNQXzkyd00xclpXUVI5U2x3ZDQ2VkE1TTQ4X1NGZG0zMmxXOWc1VlNnY2dWb25weF81eWtFSkxGOFM4?oc=5"
-  ],
-  [
-   "2026-12-04T00:38:00.000Z",
-   "Fem punkter: Wallmark gör Björklöven till nytt lag",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/9BOXWp/fem-punkter-lucas-wallmark-gor-bjorkloven-till-ett-nytt-lag",
-   "UMEÅ. Mikael ”Musse” Håkanson ska frälsa Djurgården. Lucas Wallmark ska frälsa Björklöven. Den sistnämnde blev hjälten.",
-   true
-  ],
-  [
-   "2026-12-03T23:10:50.000Z",
-   "Klackledarna hjälpte till rädda liv på supportern",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5WeFBRWlFxS2JUZHhxT3lfOHdvMF93VFFyeEp1VmpYVkJDSGVDV09hR1dodkItVS1ZdDZTR2hnLVFtV3FKekI2SUFUZEhUY09QMWNSZXdjdnV1YXdHOFJUY1FEVEFwNzVHTFdiODdNQ3hiWEFGT3ZNbTVmc0xvaFBRc19BTlBOclVET0QxblhYNURpQU5mMGFCblNqZkJWVHJ5QjdRb3BBNEU?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1835,7 +1833,9 @@
    "https://www.aftonbladet.se/sportbladet/hockey/a/JOQOlR/bjorkloven-vann-borta-mot-sodertalje-i-hockeyallsvenskan",
    "https://www.vk.se/2026-11-10/modo-hockey-for-tuffa-for-bjorkloven-forlust-med-0-4-3109a",
    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXcySmMyaXRnTnRGQl9WM25JNUJkc3M0aDYzTzZZSkpiZ0tvZmp3Q0tDODZYWUJqY0ZTR19XdlczejFKaEFwZEtEUl9vcnVrUHF3b2duM2hneW53SjVrX2Vyckx0TU16aDB0ckQ3WnQtd0tlRFhfX1FNbVp3MGpGTGFn?oc=5",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUxSbmhVWWd1cDBnaEVtMG1QSHNVMklKQ3M2WWdOZnFxYzBoQTdpb0l1VzBYNTJGTDhIcWNKZmxkbkM3MHl2UmRuV19GdEdQOENGcTJtV1hLSzB2d1Vkem9BQmJjNnU3bkVOS1ZhZENBYUlUSXpBWVQzbzg1YVd1NUJOTjY4bnpZUEVQMA?oc=5"
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTUxSbmhVWWd1cDBnaEVtMG1QSHNVMklKQ3M2WWdOZnFxYzBoQTdpb0l1VzBYNTJGTDhIcWNKZmxkbkM3MHl2UmRuV19GdEdQOENGcTJtV1hLSzB2d1Vkem9BQmJjNnU3bkVOS1ZhZENBYUlUSXpBWVQzbzg1YVd1NUJOTjY4bnpZUEVQMA?oc=5",
+   "https://www.nsd.se/sport/ishockey/artikel/lulea-forlorade-hemma-mot-bjorkloven/jdqgn0vr",
+   "https://www.kuriren.nu/sport/ishockey/artikel/lulea-klarade-inte-av-att-besegra-bjorkloven/lqp214kr"
   ]
  },
  "lineup": {
