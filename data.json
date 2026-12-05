@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:26:15.246Z",
- "updatedText": "5 december 2026, kl. 15.26",
+ "updated": "2026-12-05T14:29:56.584Z",
+ "updatedText": "5 december 2026, kl. 15.29",
  "results": [
   [
    "2026-09-19",
@@ -981,18 +981,18 @@
   [
    "2026-11-30",
    "rykte",
-   "Uppgifter: Närmar sig en återkomst till Björklöven",
-   "",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUdlaF8zN0V2R3ZrWEZTQmZrM0YyWHp3RHlCbjFtVVBaVGtFa05HNU9ZTDdOOXJCOThHVl9XbUJ4dmN4dndVRUpKeGhoZDJwQ0Uxd2trZW1xWHk5Zl9PLTNqbjlSWUpMSkktelRkaUFOamNROWNId1NXbm10UEViNjZqZDlqeXdxNXhsdw?oc=5"
-  ],
-  [
-   "2026-11-30",
-   "rykte",
    "Uppgifter: Forward nära återkomst till Björklöven",
    "",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHVoQ1JGc0duMGROcjVjd2lURFdKRDlEck1vajcxX1IwVy1kMnFMVFRfNnZRelBLQ0xLM3dnMXY1NHhLOUs0SjBUNzVsdGhnSVhwZWo1VlczY0V4aC1VOHNKX0RLNG5pVW83RVo3bUdkSGtqcXRKc2lRcGN1d1kyMlZnYjI?oc=5"
+  ],
+  [
+   "2026-11-30",
+   "rykte",
+   "Uppgifter: Närmar sig en återkomst till Björklöven",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUdlaF8zN0V2R3ZrWEZTQmZrM0YyWHp3RHlCbjFtVVBaVGtFa05HNU9ZTDdOOXJCOThHVl9XbUJ4dmN4dndVRUpKeGhoZDJwQ0Uxd2trZW1xWHk5Zl9PLTNqbjlSWUpMSkktelRkaUFOamNROWNId1NXbm10UEViNjZqZDlqeXdxNXhsdw?oc=5"
   ],
   [
    "2026-11-30",
@@ -1576,6 +1576,14 @@
  },
  "news": [
   [
+   "2026-12-05T14:20:26.000Z",
+   "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
+  ],
+  [
    "2026-12-05T14:15:00.000Z",
    "Just nu: Löven jagar ny seger",
    "Västerbottens-Kuriren",
@@ -1667,9 +1675,9 @@
    "2026-12-04T12:58:00.000Z",
    "Dottern efter otäcka dramat under \"Löven\"-matchen: ”Ovärderligt”",
    "Norran",
-   "https://www.gp.se/sport/dottern-efter-otacka-dramat-ovarderligt-for-oss.6b8d40d3-2002-5df0-81db-023eff3d9f3a",
-   "En åskådare föll ihop under SHL-matchen mellan Björklöven och Djurgården. Nu kommer lugnande besked från sjukhuset. ”Jag vill rikta ett ENORMT stort och innerligt tack till alla er som hjälpte min pap ...",
-   false
+   "https://www.vimmerbytidning.se/sport/ishockey/artikel/dottern-efter-otacka-dramat-ovarderligt-for-oss/r23nnz3l",
+   "En åskådare föll ihop under SHL-matchen mellan Björklöven och Djurgården. Nu kommer lugnande besked från sjukhuset. ”Jag vill rikta ett ENORMT stort ...",
+   true
   ],
   [
    "2026-12-04T12:48:39.000Z",
@@ -1772,12 +1780,6 @@
    "https://www.aftonbladet.se/sportbladet/hockey/a/9BOXWp/fem-punkter-lucas-wallmark-gor-bjorkloven-till-ett-nytt-lag",
    "UMEÅ. Mikael ”Musse” Håkanson ska frälsa Djurgården. Lucas Wallmark ska frälsa Björklöven. Den sistnämnde blev hjälten.",
    true
-  ],
-  [
-   "2026-12-03T23:59:08.000Z",
-   "Alla höll andan – han agerade blixtsnabbt",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdnBfX01OZHRrUlNTZFpHMU5fNjR5SmdOTWdadkw4MmZKWGRWMWJ1MGpYTi1FbmtSNGFORGZxY1JjOWdxZE1GTVNETmo3VUZSc1RSYzQ1a1JobmxQLUNrejZabkxma2JjMk9URFNza3lNZmh5dnRDSENkNWo0YVU2TTQtWEc?oc=5"
   ]
  ],
  "newsBlock": {
