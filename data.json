@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T23:18:56.469Z",
- "updatedText": "6 december 2026, kl. 00.18",
+ "updated": "2026-12-05T23:58:16.412Z",
+ "updatedText": "6 december 2026, kl. 00.58",
  "results": [
   [
    "2026-09-19",
@@ -1574,6 +1574,20 @@
  },
  "news": [
   [
+   "2026-12-05T19:29:01.000Z",
+   "Just nu: Löven jagar ny seger",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uc0dYWWszRkFiNVZqTDg3Yjg1TDNfQmFGb3NDSEVfMHBHRU1QRDYwb21SVXhmNTFsalFnWV9sQlRRU3U5elVwQmZYYjQzUE9wVVV0enZnV2FsbkpzbFhWaTNSQ0R4VmRvVUV0TEZGbw?oc=5"
+  ],
+  [
+   "2026-12-05T19:03:48.000Z",
+   "Fem punkter: Björklöven fick allt på önskelistan",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8P6z5w/fem-punkter-bjorklovenlulea-fick-allt-pa-onskelistan",
+   "UMEÅ. ✓ Tre raka hemmasegrar. ✓ Alla efter att ha vänt underläge. ✓ Robin Kovacs blev matchhjälte igen. ✓ Obesegrat med Lucas Wallmark. Björklöven har redan fått alla klapparna de önskat sig av tomten ...",
+   true
+  ],
+  [
    "2026-12-05T18:34:54.000Z",
    "Seger mot Luleå",
    "SvenskaFans.com",
@@ -1627,7 +1641,9 @@
    "2026-12-05T16:12:10.000Z",
    "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkkyYVhydE1fN1ZvSDNWMWNwbkl5OXFJbzFJZG1USDhIXzdQNEoxbktJUDROLTZWalpmb1BqUHRXMlkzc1NEd2kwY0FOakNHZTZSVVRmOHFRazdDZEdCeDZybWk0S1htcTRoUlgzcDJfOElUZnp1R3BTNkpnd3hMcXFGMVFpODNKYlhQc1NuX3k?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T15:29:35.000Z",
@@ -1642,26 +1658,12 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHpOQ3hmdjkxU1ZvZ2xDYk8wcEYzR3c3NGM3cU1lcXhUd190MTBnSE1MQnZqYnFqVEpCZjBzYm1yOFB5UDBqLXRjcHFQWEdoLU85d2h1aXZva2ItMnFQVXl2cUpaTnozNHJ4VkF0WkhnWk5oZUhUb3N2R0gwN2h1cy1DNEIxaHM5YWR6dmJSc0o?oc=5"
   ],
   [
-   "2026-12-05T14:17:11.000Z",
-   "Just nu: Löven jagar ny seger",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uc0dYWWszRkFiNVZqTDg3Yjg1TDNfQmFGb3NDSEVfMHBHRU1QRDYwb21SVXhmNTFsalFnWV9sQlRRU3U5elVwQmZYYjQzUE9wVVV0enZnV2FsbkpzbFhWaTNSQ0R4VmRvVUV0TEZGbw?oc=5"
-  ],
-  [
    "2026-12-05T13:57:34.000Z",
    "Följ det heta Norrlandsmötet mellan Luleå och Björklöven här",
    "NSD",
    "https://www.tv4.se/klipp/va/ac94c005e129041690c6/extended-lulea-hf-if-bjorkloven",
    "Har hittat ett nytt recept • Kopplar Trump till väljarnas plånbok Latinorösten förde Trump till Vita huset – nu sviktar stödet Stora oron inför valet: ”Det här är första gången någonsin” ...",
    false
-  ],
-  [
-   "2026-12-05T11:03:00.000Z",
-   "Fem punkter: Björklöven fick allt på önskelistan",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/8P6z5w/fem-punkter-bjorklovenlulea-fick-allt-pa-onskelistan",
-   "UMEÅ. ✓ Tre raka hemmasegrar. ✓ Alla efter att ha vänt underläge. ✓ Robin Kovacs blev matchhjälte igen. ✓ Obesegrat med Lucas Wallmark. Björklöven har redan fått alla klapparna de önskat sig av tomten ...",
-   true
   ],
   [
    "2026-12-05T10:14:00.000Z",
@@ -1705,15 +1707,17 @@
    "2026-12-04T20:10:00.000Z",
    "Så ser du Björklöven–Luleå i SHL – tv-kanal, tider och stream",
    "Hockeyresultat.se",
-   "https://hurbra.se/bjorkloven-lulea-pa-tv-5-december-2026/",
-   "Se Björklöven–Luleå på TV den 5 december 2026. Här hittar du TV-kanal, nedsläpp, laguppställningar, tabelläge och tidigare möten.",
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
    false
   ],
   [
    "2026-12-04T17:09:04.000Z",
    "Björklöven vann på övertid – firade mot Luleå-fansen",
    "Aftonbladet TV",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTl93QVVBMXlSNVZ3X1l1dzBweGtZUGswZmlldE8wbmR6bzZ5YVFORnpob3BEeTZ5TTlZMlhfRTZaWWRLV0FUbHFtdVIzWE90b0dKeFp5X3JkdzZxTUM0UFNyZTNmS0gtT0FIV0NhbzhjYlhoVkZYY0xjU1Q5RUp6eVoxMjE2MFJkbzl1bXVfQWM1ODdwcWc?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-04T16:44:04.000Z",
@@ -1734,6 +1738,12 @@
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE04UlhvOHBneUl2VDg2N09BRFpxMmg0V0RVbkt1NnI5Xy1jLVktZ3BkU2QwcWRhMDd3Sjk1aGxVX2dQakRueFdmMEU1aFdydC1pOFpyYlJSOWhYSDRoVkZDbnVCY0xhTURwbDBRRXYzOA?oc=5"
   ],
   [
+   "2026-12-04T15:23:37.000Z",
+   "IF Björklöven - Skellefteå AIK",
+   "TV4 Play",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNzZWa0hHelpTWnp3ZHFORjBVaUR5b2Y0UDBYSWV5TFVwMWpndW1ic1V6dHBFVDNFcm1VNmNZZWN2TXNRRFloVHRBZ3k3cUUyUXFLTURQc3hpLU5sVmJfSkdxVzlSNXJHOFpOM1g0UDdNa19Fc19LeXZiNGxKVDd5ZzZLZ3Rna1k?oc=5"
+  ],
+  [
    "2026-12-04T14:49:29.000Z",
    "Konungens återkomst",
    "SvenskaFans.com",
@@ -1749,8 +1759,8 @@
    "2026-12-04T13:32:56.000Z",
    "Var kan man se IF Björklöven – Luleå Hockey? TV-kanal, streaming och tid",
    "news.bet365.com",
-   "https://hurbra.se/bjorkloven-lulea-pa-tv-5-december-2026/",
-   "Se Björklöven–Luleå på TV den 5 december 2026. Här hittar du TV-kanal, nedsläpp, laguppställningar, tabelläge och tidigare möten.",
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
    false
   ],
   [
@@ -1764,12 +1774,6 @@
    "Dottern efter otäcka dramat under \"Löven\"-matchen: ”Ovärderligt”",
    "Norran",
    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFlMRV9GQjdlZUJtMVJCLTZrNHVwVE5FTTc2bWptSUJLUWlpelhUSDAtMDhVcUZNU0F2Z3VhMjQtWU9lazJLR2FqMjlGUGRjdkYxOVU3Ti1YOFplazBxYXBEQVByZEdBT2xMLTh5ZmNRbHRqRVA4dzR0aWZZMk9pR0syakUtVkx5YmE5ZU5PbnVOakR1N0FBMFByYmd4T0hxY1k3bnp4OEt6Sk5OVDhoekU1cw?oc=5"
-  ],
-  [
-   "2026-12-04T12:48:39.000Z",
-   "Här är första beskedet om Josefons skada",
-   "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUhXN0FLc19YWkM2WGpEaWw4Rm9MamhTN0xkOTFVdV91bzVBX3lFcGUtbWtNZkJ5MmpEUkdJSkViUUR2ZVNBOHBNM3JEbW9hYzZ5LXZ0SVl2MURGdW5fSmI2dEdUbjNrQ1ZyY1RrRTRxRkJ5NnZJQmVaYnpQZGoyeWl6RmZ5ZW9wVmFF?oc=5"
   ]
  ],
  "newsBlock": {
