@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T16:20:58.652Z",
- "updatedText": "5 december 2026, kl. 17.20",
+ "updated": "2026-12-05T16:24:16.109Z",
+ "updatedText": "5 december 2026, kl. 17.24",
  "results": [
   [
    "2026-09-19",
@@ -889,7 +889,7 @@
   [
    "8,5 %",
    "skotteffektivitet",
-   13
+   12
   ],
   [
    "46,1 %",
@@ -898,6 +898,14 @@
   ]
  ],
  "feed": [
+  [
+   "2026-12-05",
+   "klart",
+   "Oroande bilderna - landslagsbacken lämnar",
+   "",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
+  ],
   [
    "2026-12-04",
    "skada",
@@ -1209,14 +1217,6 @@
    "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PVVlMRHl0YUdhQVBYellnYmRrbERiQkRLcV9MYk10Q1pYbmNaYU9rM0psMTAzNHNaR2cwUU9oeF9wSkdJTVFJZC1fRDVWMWtKTHd5ampQWW1XXzc4UldOYXAtYVUyWkUwSm9NeENfbC1lVVlyTm9VRG5aa2RnZw?oc=5"
-  ],
-  [
-   "2026-10-30",
-   "klart",
-   "Målvaktslöftet Tim Jurander väljer Löven",
-   "Lidingötalangen, född 2011 och lyft som en av årskullens bästa målvakter, flyttar till Umeå och Björn Bjurlings målvaktsskola. Samma väg som Fabian Salasca Nääs tog.",
-   "Hockeysverige",
-   "https://hockeysverige.se/tv-pucken/tim-jurander-bjorkloven-lamna-stockholm-bjurling-salasca-naas-adpfQ5d6UcIo/"
   ]
  ],
  "roster": {
@@ -1572,9 +1572,15 @@
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7058
+  "league": 7049
  },
  "news": [
+  [
+   "2026-12-05T16:22:10.000Z",
+   "Oroande bilderna - landslagsbacken lämnar",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
+  ],
   [
    "2026-12-05T16:12:10.000Z",
    "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
@@ -1683,7 +1689,7 @@
    "2026-12-04T12:58:00.000Z",
    "Dottern efter otäcka dramat under \"Löven\"-matchen: ”Ovärderligt”",
    "Norran",
-   "https://www.gp.se/sport/dottern-efter-otacka-dramat-ovarderligt-for-oss.6b8d40d3-2002-5df0-81db-023eff3d9f3a",
+   "https://www.msn.com/sv-se/nyheter/other/dottern-efter-ot%C3%A4cka-dramat-ov%C3%A4rderligt-f%C3%B6r-oss/ar-AA2iRgXi",
    "En åskådare föll ihop under SHL-matchen mellan Björklöven och Djurgården. Nu kommer lugnande besked från sjukhuset. ”Jag vill rikta ett ENORMT stort och innerligt tack till alla er som hjälpte min pap ...",
    false
   ],
@@ -1770,12 +1776,6 @@
    "Klackledarna hjälpte till rädda liv på supportern",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNE5WeFBRWlFxS2JUZHhxT3lfOHdvMF93VFFyeEp1VmpYVkJDSGVDV09hR1dodkItVS1ZdDZTR2hnLVFtV3FKekI2SUFUZEhUY09QMWNSZXdjdnV1YXdHOFJUY1FEVEFwNzVHTFdiODdNQ3hiWEFGT3ZNbTVmc0xvaFBRc19BTlBOclVET0QxblhYNURpQU5mMGFCblNqZkJWVHJ5QjdRb3BBNEU?oc=5"
-  ],
-  [
-   "2026-12-03T23:10:50.000Z",
-   "Han gör Björklöven till ett helt nytt lag",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDBoLWZQQjBjdFJrcklBNmkwT0J6UlRXbjhWdkR4TzJzRGZ1Tm96NHdRbGRkUTVVOFlwRDM4akpKeDQxaTRobHF3dGdDNmZfcVhHY2lhQXRpbXpYWWdqS24yazBJMXg0X3I1LWczUXYxNklxX293MDRScGZaTmY1UmJ4NHN6ZG03dGtDRTRpTk1TTWNqOE1vWk9PWFJRNU9DRHJxOTZXUjV4dkpwNmtlZTRNUUQ?oc=5"
   ]
  ],
  "newsBlock": {
