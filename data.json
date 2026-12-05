@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T18:38:39.523Z",
- "updatedText": "5 december 2026, kl. 19.38",
+ "updated": "2026-12-05T19:35:57.781Z",
+ "updatedText": "5 december 2026, kl. 20.35",
  "results": [
   [
    "2026-09-19",
@@ -877,7 +877,7 @@
   [
    "23,2",
    "skott på mål per match",
-   13
+   12
   ],
   [
    "32,2",
@@ -972,7 +972,7 @@
    "2026-11-30",
    "klart",
    "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
-   "",
+   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
   ],
@@ -987,18 +987,18 @@
   [
    "2026-11-30",
    "rykte",
-   "Uppgifter: Närmar sig en återkomst till Björklöven",
-   "",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUdlaF8zN0V2R3ZrWEZTQmZrM0YyWHp3RHlCbjFtVVBaVGtFa05HNU9ZTDdOOXJCOThHVl9XbUJ4dmN4dndVRUpKeGhoZDJwQ0Uxd2trZW1xWHk5Zl9PLTNqbjlSWUpMSkktelRkaUFOamNROWNId1NXbm10UEViNjZqZDlqeXdxNXhsdw?oc=5"
-  ],
-  [
-   "2026-11-30",
-   "rykte",
    "Uppgifter: Forward nära återkomst till Björklöven",
    "",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHVoQ1JGc0duMGROcjVjd2lURFdKRDlEck1vajcxX1IwVy1kMnFMVFRfNnZRelBLQ0xLM3dnMXY1NHhLOUs0SjBUNzVsdGhnSVhwZWo1VlczY0V4aC1VOHNKX0RLNG5pVW83RVo3bUdkSGtqcXRKc2lRcGN1d1kyMlZnYjI?oc=5"
+  ],
+  [
+   "2026-11-30",
+   "rykte",
+   "Uppgifter: Närmar sig en återkomst till Björklöven",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRUdlaF8zN0V2R3ZrWEZTQmZrM0YyWHp3RHlCbjFtVVBaVGtFa05HNU9ZTDdOOXJCOThHVl9XbUJ4dmN4dndVRUpKeGhoZDJwQ0Uxd2trZW1xWHk5Zl9PLTNqbjlSWUpMSkktelRkaUFOamNROWNId1NXbm10UEViNjZqZDlqeXdxNXhsdw?oc=5"
   ],
   [
    "2026-11-30",
@@ -1574,13 +1574,21 @@
  },
  "news": [
   [
-   "2026-12-05T18:35:51.000Z",
-   "Seger mot Luleå",
-   "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjc2FoVmFCalVXM0sybG1CWG1VM1VfR2NCTGFFekluVnRvbmVNZF94WlJNS2xtaS15dlc0UUotdFJiTE9YMElzaG9EclVuU21sNmExZjRyUndjRnZ2c05OMTFBc09oUWZJeHZuMnFR?oc=5"
+   "2026-12-05T19:03:48.000Z",
+   "Fem punkter: Björklöven fick allt på önskelistan",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8P6z5w/fem-punkter-bjorklovenlulea-fick-allt-pa-onskelistan",
+   "UMEÅ. ✓ Tre raka hemmasegrar. ✓ Alla efter att ha vänt underläge. ✓ Robin Kovacs blev matchhjälte igen. ✓ Obesegrat med Lucas Wallmark. Björklöven har redan fått alla klapparna de önskat sig av tomten ...",
+   true
   ],
   [
-   "2026-12-05T18:27:51.000Z",
+   "2026-12-05T18:34:54.000Z",
+   "Seger mot Luleå",
+   "SvenskaFans.com",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE81TlQxR1VZTHJmUWE5ajREZzRPa21oNko5YkU2XzUtLU5VT1ZFZk15eGJiZm0zT1lOdU40a2EySkE5MkgxVnFKbThTalBNRTR0NDNFSThGVlRmc0YxZTUwQVR5bFZBQ2NoZkNz?oc=5"
+  ],
+  [
+   "2026-12-05T18:29:05.000Z",
    "Markerade: \"De ska ge fan i honom\"",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXVqcVF2UmMzQVBibklCdXBLNHRud1lYQmFvOUZsRGR3ZjJaamYxZEtzc3BkcEJ2WmROckowZVhsZlhyR0RPMDRhZFRDM1ZHQjdCRzlvY2M3dTNEZ01QbnJRNWFfZ1Q1VHlFYlcxblU5bkxfdnpEZEtSQkpZbXVUanVvcw?oc=5"
@@ -1768,12 +1776,6 @@
    "https://www.aftonbladet.se/sportbladet/hockey/a/Xo8pwg/dottern-om-sjukdomsfallet-pa-laktaren-mar-bra-i-dag-bjorkloven",
    "UMEÅ. Björklöven-supportern ramlade ihop mitt under SHL-matchen. Nu kommer lugnande besked från honom själv från sjukhuset genom dottern. ”Jag vill rikta ett ENORMT stort och innerligt tack till alla ...",
    false
-  ],
-  [
-   "2026-12-04T08:39:37.000Z",
-   "Han gör Björklöven till ett helt nytt lag",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDBoLWZQQjBjdFJrcklBNmkwT0J6UlRXbjhWdkR4TzJzRGZ1Tm96NHdRbGRkUTVVOFlwRDM4akpKeDQxaTRobHF3dGdDNmZfcVhHY2lhQXRpbXpYWWdqS24yazBJMXg0X3I1LWczUXYxNklxX293MDRScGZaTmY1UmJ4NHN6ZG03dGtDRTRpTk1TTWNqOE1vWk9PWFJRNU9DRHJxOTZXUjV4dkpwNmtlZTRNUUQ?oc=5"
   ]
  ],
  "newsBlock": {
