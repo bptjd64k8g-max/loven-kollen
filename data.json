@@ -219,9 +219,11 @@
    "15:15",
    "H",
    "Luleå HF",
-   "",
+   "Lehtinen sjuk i torsdags – startmålvakt ej klar. Emil Alba osäker.",
    {
-    "biljetter": "Slutsålt"
+    "biljetter": "Slutsålt",
+    "kanal": "TV4 Sport Live 3",
+    "start": "15:00"
    }
   ],
   [
@@ -1291,7 +1293,8 @@
    ],
    [
     93,
-    "Tristen Robins"
+    "Tristen Robins",
+    "lämnat klubben"
    ]
   ],
   "Forwards": [
