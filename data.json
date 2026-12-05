@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T11:18:34.856Z",
- "updatedText": "5 december 2026, kl. 12.18",
+ "updated": "2026-12-05T12:08:05.644Z",
+ "updatedText": "5 december 2026, kl. 13.08",
  "results": [
   [
    "2026-09-19",
@@ -899,6 +899,14 @@
   [
    "2026-12-04",
    "skada",
+   "Här är första beskedet om Josefsons skada",
+   "",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVBKYVpvd05vV0dnNDBDVWtoa0FBd25HZDZTMnhxVmd5c2NPdXBSUGtsNjN3OEgxS1dSSFB4TDMyMWllLTE1MEJ6enZ1cHNLOE5YSVA2NnN2X1JqeWlDMkFNTklpSmU3OVJ6X083dUtpMS1oREUzRGRrLW9QdV9DS3diSmNBdVRpUjllUA?oc=5"
+  ],
+  [
+   "2026-12-04",
+   "skada",
    "Här är första beskedet om Josefons skada",
    "",
    "Hockeysverige",
@@ -908,7 +916,7 @@
    "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
-   "",
+   "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRCX0VhTGpldC1NUUhBNjEzN3FkTFdQc0dLUkkxcWxRSmwxRDRuTWVVWVJ4VW9LTGswelR1OXppdDd6T2g3ZjdoSkpYYWFYQ01aODRFSS1VNzNTaHVoRE9YSnE4REpGU2s2MC1IZURCU3NkX19QMTRGTHpJUFR1OGM4LTFfQ1k5S2xhUnQzSUtVRWpXSzJvVGRn?oc=5"
   ],
@@ -1207,14 +1215,6 @@
    "Lidingötalangen, född 2011 och lyft som en av årskullens bästa målvakter, flyttar till Umeå och Björn Bjurlings målvaktsskola. Samma väg som Fabian Salasca Nääs tog.",
    "Hockeysverige",
    "https://hockeysverige.se/tv-pucken/tim-jurander-bjorkloven-lamna-stockholm-bjurling-salasca-naas-adpfQ5d6UcIo/"
-  ],
-  [
-   "2026-10-26",
-   "rykte",
-   "Nick Shore fri från Lugano",
-   "Centerns kontrakt i Lugano gick ut. Kenttä fick frågan om Björklöven är intresserade men ville inte kommentera. Inga uppgifter om kontakt eller bud.",
-   "Hockeysverige",
-   "https://hockeysverige.se/nyheter/per-kentta-om-bjorkloven-varvning-skelleftea-nick-shore-ajZb00f06dF6/"
   ]
  ],
  "roster": {
@@ -1579,22 +1579,24 @@
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkdLSlZIa3JfZFZTVTdYTC1fRi1kSkh3OGNFQ2QzcWlJOEdTR1J5R3N4R0s4c1ZuM1lSZ3J5TzByaUVwRnNQbGY4ckdrdldHTUxYMFFzTkg1Q29rWWFuNko1SVlETWxOUnFWZ2dqLXBDR1V6bEJKNjFGRzBmVHhjNzE0MFVsVkZiOWx3X09VRHp3d1FoRTRZU2xsTW5jVkQ5SjlZRA?oc=5"
   ],
   [
+   "2026-12-05T03:53:33.000Z",
+   "Stjärnduon inte med på träningen",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kekx6YVpjRUxUNkpMeVg5SkFxVVlyLWkxT0h5QVJSZXdzUlRzWlZySFZjZG0wekhXelRmNjZKcEV3b1F3Z2VwcTRYRlF3R1ZEWkhGNUxVeDQ0cC1EdHEwV0YzZ2c2elN2MnhtLXBBS3gyalRteFFuckdn?oc=5"
+  ],
+  [
    "2026-12-04T20:10:00.000Z",
    "Så ser du Björklöven–Luleå i SHL – tv-kanal, tider och stream",
    "Hockeyresultat.se",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVdHV01QZWhJY0g0Q2d3S3AzZURPdjktSG43ZnN2dGlFckl3dDZodHgxbmpqT05SZzJicTczNFVnMDJKTWs5WWJVUWlaX3BCZzFZcHVxZnAxVWNuQWh5TWExYy1ZUkZUcTVTZXBuZUxFNlhyRTV0a3VsQjJWR2xHdmwzTzcwazZWT0xYdG1n?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-04T16:44:04.000Z",
    "Polisen tar höjd – inför lördagens match i Umeå",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTG9MNXhzRlRRTHhoeGRjaXJuUmFjRGRKQkdueGpmaERvQWxFbThISko3RWs0bVhiZVo2MHBCVFI3Yk1MWTRZNTV4ZlBseDJGUmVjV0xjc3FpbzJFUWZqNnExalBZSVhsb0Fxam1SZWJnRzktSkVaSTA5Qnl0WHdTaTZkT3NPb2M?oc=5"
-  ],
-  [
-   "2026-12-04T15:34:02.000Z",
-   "Stjärnduon inte med på träningen",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE04UlhvOHBneUl2VDg2N09BRFpxMmg0V0RVbkt1NnI5Xy1jLVktZ3BkU2QwcWRhMDd3Sjk1aGxVX2dQakRueFdmMEU1aFdydC1pOFpyYlJSOWhYSDRoVkZDbnVCY0xhTURwbDBRRXYzOA?oc=5"
   ],
   [
    "2026-12-04T15:34:02.000Z",
@@ -1609,10 +1611,18 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KOHUzcG10eWRZLWRSb2hOX05tRkZ6NDZQUnhOM0k4b2JaeGZ0LTNBWmJlZGVvNkhOMUhoN0ZvNHQzYXJlcWRLV3pBZjRFTTlsSGtEcDZVRXpvSHpPampNV3ktZ2kzR2I3V2NBWFVtMng?oc=5"
   ],
   [
+   "2026-12-04T14:03:46.000Z",
+   "Här är första beskedet om Josefsons skada",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVBKYVpvd05vV0dnNDBDVWtoa0FBd25HZDZTMnhxVmd5c2NPdXBSUGtsNjN3OEgxS1dSSFB4TDMyMWllLTE1MEJ6enZ1cHNLOE5YSVA2NnN2X1JqeWlDMkFNTklpSmU3OVJ6X083dUtpMS1oREUzRGRrLW9QdV9DS3diSmNBdVRpUjllUA?oc=5"
+  ],
+  [
    "2026-12-04T13:32:56.000Z",
    "Var kan man se IF Björklöven – Luleå Hockey? TV-kanal, streaming och tid",
    "news.bet365.com",
-   "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1FnTzFHRDRldXd0Zm9ya1J0SmtyTDM3N0swZVBpLVl1RGxTTUFUSmdQalVBTkRRVHVkMGw3b0FaVTROb1ZZdlAxWkN3WHZSNVlzUDhLZ2FEYVlZS3VqRXN4UEJ6X0ZIU3BXM2F5aTg0cVNpM2puNGk1c0VQNTloVzdCcjZ6WGM0X3VOSFY1OXh4bzJrZ3U2TDE3SHJjVC04UkJuaHdlMjBmX2VtN3oyMlVoeGdRTDU1dWprV2dnSDZWdXJm?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-04T13:02:26.000Z",
@@ -1642,13 +1652,17 @@
    "2026-12-04T12:07:40.000Z",
    "Dottern skriver om otäcka händelsen: ”Enormt tack”",
    "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM0hiOVlzYmo0VUl2d0tjZm0yazhEOFlPZnlpZWIzT0VUU2diZ3phaHNZaGl1bzdjY05lQ3l6ajZPcUl4UmhZQndFeVQyUTEzU1RoeU9DU01mWVZlb1gwanVrNjdKVVZjWXdmQVNNd3BpbWFHVFRzVFFqT0JKWkc5Wkt1SXJzU25PbktNN2NSUkRBM1EzV3V1RXEyUWpWamVLNjhHbV9JdHpGS3BfVmk2Yk5XYVEtTWE5?oc=5"
+   "https://www.aftonbladet.se/sportbladet/hockey/a/Xo8pwg/dottern-om-sjukdomsfallet-pa-laktaren-mar-bra-i-dag-bjorkloven",
+   "UMEÅ. Björklöven-supportern ramlade ihop mitt under SHL-matchen. Nu kommer lugnande besked från honom själv från sjukhuset genom dottern. ”Jag vill rikta ett ENORMT stort och innerligt tack till alla ...",
+   false
   ],
   [
    "2026-12-04T08:39:37.000Z",
    "Han gör Björklöven till ett helt nytt lag",
    "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDBoLWZQQjBjdFJrcklBNmkwT0J6UlRXbjhWdkR4TzJzRGZ1Tm96NHdRbGRkUTVVOFlwRDM4akpKeDQxaTRobHF3dGdDNmZfcVhHY2lhQXRpbXpYWWdqS24yazBJMXg0X3I1LWczUXYxNklxX293MDRScGZaTmY1UmJ4NHN6ZG03dGtDRTRpTk1TTWNqOE1vWk9PWFJRNU9DRHJxOTZXUjV4dkpwNmtlZTRNUUQ?oc=5"
+   "https://www.aftonbladet.se/sportbladet/hockey/a/9BOXWp/fem-punkter-lucas-wallmark-gor-bjorkloven-till-ett-nytt-lag",
+   "UMEÅ. Mikael ”Musse” Håkanson ska frälsa Djurgården. Lucas Wallmark ska frälsa Björklöven. Den sistnämnde blev hjälten.",
+   true
   ],
   [
    "2026-12-04T07:54:26.000Z",
@@ -1690,7 +1704,9 @@
    "2026-12-04T07:34:37.000Z",
    "Matchen avbruten i Umeå - sjukdomsfall på läktaren",
    "Hockeynews",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnFYeDNSdExqUzlLUFNHUG5mXzRORlIwODRPbV9xVGpEMjVyYkw5Unc2RHJXMjRIaVBoZExiWV83OXF4M0ZqRFZGdmJDNkxUUmQxU2lxSUVuY2ZRY1B4SDltczh6Ykptd0VpRHlsSU9QU2xheUk2VUJCR1lhV01PRUw5UGY?oc=5"
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8P6j9E/spelarna-lamnade-efter-sjukdomsfall",
+   "UMEÅ. Björklöven–Djurgården bröts efter ett sjukdomsfall. Efter en dryg kvart utbröt applåder när personen visade tummen upp. Efter ytterligare en kvart var spelet i gång igen.",
+   false
   ],
   [
    "2026-12-04T07:34:37.000Z",
@@ -1751,12 +1767,6 @@
    "Berättar om mardrömsstarten",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE04eV9MSTNfVGpRRU9tYTdHRHRBMnBjVU5haDhlMTlkN1pObDRrektvRmJONHpHblphVkhENklOS3FqSmFTWUE1ejFtQTdCT3hOaVhGcTlBSkwxN0dCOEJuOW0xTnlqNG9WSUE4bF9abWFrZnVtZEZuTC11NA?oc=5"
-  ],
-  [
-   "2026-12-03T22:32:58.000Z",
-   "Tvingades lämna efter otäck smäll",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS1UxTFBtbnExMVl2Y2R6M05Fek1kWjhsbzNQM0dyaTBXNlBJRUVORllCa21VcWxSOXNKZzhXQ2FOZHVzWmVzSFExVURITjdfQkQzWFQ4XzZudjd3d1Q2ZDBoQTFrMUZMbUdXMDctTkwyMkYxNjUxWnplRThpZHZFa0x1ZUkySWZYUlBlTVNPTVAyZw?oc=5"
   ]
  ],
  "newsBlock": {
