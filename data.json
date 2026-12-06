@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T16:59:19.738Z",
- "updatedText": "6 december 2026, kl. 17.59",
+ "updated": "2026-12-06T17:38:59.214Z",
+ "updatedText": "6 december 2026, kl. 18.38",
  "results": [
   [
    "2026-09-19",
@@ -1574,6 +1574,12 @@
  },
  "news": [
   [
+   "2026-12-06T16:46:16.000Z",
+   "”Lite väl onödigt och provocerande”",
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlIZWNKRm1GMkRjS0pQcFB3VC1HQnlzcG40TlpvSlpPVWpfNGJVNWl5VTMxY0J0aXBDMkN4Zm55dzNYQzdySGlUbzA2X3FNQU4xbHptZC01QTZHTVh4cVhoNE1TUGk4WTNzdzdJY0ZBSGNFa3AyeVNnVExDTjZHS1VB?oc=5"
+  ],
+  [
    "2026-12-06T11:47:45.000Z",
    "SHL: Höjdpunkter – Björklöven – Djurgården 03/12",
    "SVT Play",
@@ -1629,19 +1635,17 @@
    "2026-12-05T17:29:57.000Z",
    "PRESSKONFERENS: BJÖRKLÖVEN - LULEÅ | 5 DECEMBER",
    "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lUmdxc3Q3OWpub01ocm9mNkdSeHUydEZfVWxVYUtVUUppM1dGQjNaRFkyQ1FfS3FCQWhDUDZrRVVaMHpTa0RWV1pNYllFTG9ySFQ5ZkJfYm9DLVY5OU5LbkZBbw?oc=5"
-  ],
-  [
-   "2026-12-05T17:14:52.000Z",
-   "”Lite väl onödigt och provocerande”",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlIZWNKRm1GMkRjS0pQcFB3VC1HQnlzcG40TlpvSlpPVWpfNGJVNWl5VTMxY0J0aXBDMkN4Zm55dzNYQzdySGlUbzA2X3FNQU4xbHptZC01QTZHTVh4cVhoNE1TUGk4WTNzdzdJY0ZBSGNFa3AyeVNnVExDTjZHS1VB?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T17:09:04.000Z",
    "Björklöven vann på övertid – firade mot Luleå-fansen",
    "Aftonbladet TV",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTl93QVVBMXlSNVZ3X1l1dzBweGtZUGswZmlldE8wbmR6bzZ5YVFORnpob3BEeTZ5TTlZMlhfRTZaWWRLV0FUbHFtdVIzWE90b0dKeFp5X3JkdzZxTUM0UFNyZTNmS0gtT0FIV0NhbzhjYlhoVkZYY0xjU1Q5RUp6eVoxMjE2MFJkbzl1bXVfQWM1ODdwcWc?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T17:03:09.000Z",
@@ -1659,7 +1663,9 @@
    "2026-12-05T16:54:41.000Z",
    "Luleå klarade inte av att besegra Björklöven",
    "Kuriren",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbkc5azdEVUtvVUdOZC1ETWN4SWxHR2ZIc3k5TWNCSE41aG84b2tJQ0gxa19wdHFVZ1JheHBUdE83ZjgwaDlxQ1VWRkExa1lwdUQ4QWNkOUQ5bE13RG94aDQwNE1XWTRtVzRDd3gtY3BFd1EyN2tZdXVPVG1BRHI1U0ktaGdMRWtLY3lUXzhLcTRKRjFEVXpaTGZ5N0RSSXJG?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T16:54:33.000Z",
@@ -1695,13 +1701,17 @@
    "2026-12-05T14:22:40.000Z",
    "Ishockey: Björklöven – Luleå 0 – 1 – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHpOQ3hmdjkxU1ZvZ2xDYk8wcEYzR3c3NGM3cU1lcXhUd190MTBnSE1MQnZqYnFqVEpCZjBzYm1yOFB5UDBqLXRjcHFQWEdoLU85d2h1aXZva2ItMnFQVXl2cUpaTnozNHJ4VkF0WkhnWk5oZUhUb3N2R0gwN2h1cy1DNEIxaHM5YWR6dmJSc0o?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T14:20:26.000Z",
    "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdyWlpTc2JEV0VwRE5LWHJHR1Ixd1dLTXdiRFhZbkVidWhmdnFVQmkzWk4zZXpOaUVlQXY3ZVFNWEZ0VHRPd0lnY0xyY2xPUllPbTVHYU5lYkYwaE15SHJrVjExakxMWVRRc0g1dXRITTZzRFltNFBDZ0dvajdtZUozN3VZU0tlVGROd1ZYSmw?oc=5"
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
+   false
   ],
   [
    "2026-12-05T13:57:34.000Z",
@@ -1765,8 +1775,8 @@
    "2026-12-04T20:10:00.000Z",
    "Så ser du Björklöven–Luleå i SHL – tv-kanal, tider och stream",
    "Hockeyresultat.se",
-   "https://hurbra.se/bjorkloven-lulea-pa-tv-5-december-2026/",
-   "Se Björklöven–Luleå på TV den 5 december 2026. Här hittar du TV-kanal, nedsläpp, laguppställningar, tabelläge och tidigare möten.",
+   "https://hurbra.se/speltips-bjorkloven-lulea-5-december-2026/",
+   "Speltips Björklöven–Luleå 5 december 2026. Aktuella odds, form, lagnyheter, målvaktsstatistik och analys av spelvärdet inför SHL-mötet.",
    false
   ]
  ],
