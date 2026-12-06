@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T13:50:41.995Z",
- "updatedText": "6 december 2026, kl. 14.50",
+ "updated": "2026-12-06T14:35:11.825Z",
+ "updatedText": "6 december 2026, kl. 15.35",
  "results": [
   [
    "2026-09-19",
@@ -1574,6 +1574,20 @@
  },
  "news": [
   [
+   "2026-12-06T11:47:45.000Z",
+   "SHL: Höjdpunkter – Björklöven – Djurgården 03/12",
+   "SVT Play",
+   "https://www.expressen.se/sport/hockey/shl/umea-djurgarden-bryts--sjukdomsfall-pa-laktaren/",
+   "Matchen i Umeå har avbrutits. Spelarna i Björklöven och Djurgården lämnade isen efter ett sjukdomsfall på läktaren.",
+   false
+  ],
+  [
+   "2026-12-06T07:57:47.000Z",
+   "Anmäls efter slag mot ansikte – tre riskerar avstängning",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1pnUHhudVNsOHlXbTlBaUh2WUh2ZFFIeURyZDZwZnR4MVFfcVhqMjJIZDRxMlRLQlZXLXZMR0Q1Zk1OOXZSRkRhcHZyWjZxclI3dzRNdkxmYjNzTkxDWFRmcTZQZVllYWQyT3dUVnNla2hldnpCZEdnYTdYNmt0NlR3UjloQmZ3OXlMWQ?oc=5"
+  ],
+  [
    "2026-12-05T19:29:01.000Z",
    "Just nu: Löven jagar ny seger",
    "Västerbottens-Kuriren",
@@ -1622,6 +1636,12 @@
    "Suddenförlust borta mot Björklöven.",
    "Luleå Hockey",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XMWVUaVNqWXJoSG5BQXVDLW0yRHktTWthcUtPQnJGQ0xqaWZPSTdXLTQ0UVBic1VQamM1S1ZJWFU2MWNGRjNhQUYwMkpkOWVSMFl3NW9JUUVPRTJLOTNQUTdCTQ?oc=5"
+  ],
+  [
+   "2026-12-05T17:01:22.000Z",
+   "Björklöven vinnare mot Luleå – avgjorde i förlängningen",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jX2tCQU5LVTVlazdMT0ktbF9obEJfQUNuX1hCVTZLT3VBcXlVb0RaS01vcWZ4dHBNUEFqVU5nUEdKR21MRlBpLVBPSC1oRnRsU2xDQUhlN0VjX2RjaGJCb3pMdw?oc=5"
   ],
   [
    "2026-12-05T16:56:14.000Z",
@@ -1750,24 +1770,6 @@
    "Dagen efter händelserika Lövenkvällen",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE04UlhvOHBneUl2VDg2N09BRFpxMmg0V0RVbkt1NnI5Xy1jLVktZ3BkU2QwcWRhMDd3Sjk1aGxVX2dQakRueFdmMEU1aFdydC1pOFpyYlJSOWhYSDRoVkZDbnVCY0xhTURwbDBRRXYzOA?oc=5"
-  ],
-  [
-   "2026-12-04T15:23:37.000Z",
-   "IF Björklöven - Skellefteå AIK",
-   "TV4 Play",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNzZWa0hHelpTWnp3ZHFORjBVaUR5b2Y0UDBYSWV5TFVwMWpndW1ic1V6dHBFVDNFcm1VNmNZZWN2TXNRRFloVHRBZ3k3cUUyUXFLTURQc3hpLU5sVmJfSkdxVzlSNXJHOFpOM1g0UDdNa19Fc19LeXZiNGxKVDd5ZzZLZ3Rna1k?oc=5"
-  ],
-  [
-   "2026-12-04T15:09:10.000Z",
-   "Fördes ut på bår – frågade direkt hur matchen slutade",
-   "Hockeynews",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaWlfb2RYUEc3TUJqaWt2WUR1UUFjd1VabjduX0RfejdfWm9WVmlYWHFKTGVvT3FydDBMWUZ0d0VNSUJkRVNfdkNsQ01HSk5FY192ZlNiTTZkSlphVUdfWjBZZGRqNGpiNXRsdHAyVEVRWnlnb19ScE5QVWluM2Vlbm1ZdDFaRmFh?oc=5"
-  ],
-  [
-   "2026-12-04T14:39:25.000Z",
-   "Löven lånar ut duo till Modo",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aZy1GanpFUFluQ0RWMmRhdnROaElzQkZ5WmV1QzlsczdWa05ORm5HNldVeUZlS1hqam92TWJCUVQ3TnRpSmJ3VUQ5Q21vcGFoU0Y3a0ZpalVZUWV1cERCZGNMVFNyS2pWRTdmSmF2S3BlUjdTX2Jz?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1831,7 +1833,8 @@
    "https://www.nsd.se/sport/ishockey/artikel/lulea-forlorade-hemma-mot-bjorkloven/jdqgn0vr",
    "https://www.kuriren.nu/sport/ishockey/artikel/lulea-klarade-inte-av-att-besegra-bjorkloven/lqp214kr",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0dQbDFOcll6VHFqZ3hRMkhNZkp3T1BfSG5wVlk5YVB4eS1vT1o0NDE1X3RSZ2VsUmt4SHNNQ0FFX0NSenFNbmVhR2NJcFlDaFR1ZXItemVoa3JENlpUVjd0UHJfMWlDU2ZDcE4xUFl1NnJvak5fNWtpbE84UjVwcnRCRQ?oc=5",
-   "https://www.norran.se/sport/ishockey/artikel/skelleftea-aik-u20-ny-serieledare-efter-seger/jn3p0x4r"
+   "https://www.norran.se/sport/ishockey/artikel/skelleftea-aik-u20-ny-serieledare-efter-seger/jn3p0x4r",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMjFuZEtDTFhocFFoTFlka0hTTGdRZngwcGV1cTVfZHNzdXlvVldUWlRncE9vNlU3UmNhMk5PWVYtNGZNZGJ0TFUxd1RWMTBqRDZ5VHctVk5vbmN1LWkyd2dMQ01DZERVR29TeTV1RHFDN0JKVUxIcHQ3Q09RZW5aYmdaQkVyRnV2YWY4eGJR?oc=5"
   ]
  }
 }
