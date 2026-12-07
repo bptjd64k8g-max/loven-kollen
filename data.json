@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T17:33:36.699Z",
- "updatedText": "7 december 2026, kl. 18.33",
+ "updated": "2026-12-07T19:56:49.999Z",
+ "updatedText": "7 december 2026, kl. 20.56",
  "results": [
   [
    "2026-09-19",
@@ -898,19 +898,19 @@
  "feed": [
   [
    "2026-12-05",
-   "skada",
-   "Skadehelvetet fortsätter i Luleå: ”Orolig”",
-   "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1ZFaVViUlFCRFhmZURkQU1TYmw0aE0wQ0c3ck94dzZKZkQ1alQ0QVhvekVXaHBPTzVyVlE5MzdydElDXzZCa2hrV3pEXzV3aGJSdnFpbDR6Qld0aWVfbjJXYVRUd1EwaDROUlhQY0I0dDVsNzRkcFB1ejVXN21wY3BJeVY1Sy1aazdQZ1FkZnQ1UnlnVDl6TnRmSlk2MklDVVg4RDVicHVadw?oc=5"
-  ],
-  [
-   "2026-12-05",
    "klart",
    "Oroande bilderna - landslagsforwarden lämnar",
    "",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBEdVpYLTYwREdWdFA2UlYtOEtPRmhScjl6VUR0em1EclBFYW1aeEZOUGJLRDVkanR6YS0tV0lMNTZCMFQzcXdhS1RyZDhpTnRYTkxHZ2xJbFhuUmEzU0lMVXJIYS1TRHl6SWwxQ0pHdWFreFhlT0dfMFh2QklFaUF5ckFnMzFJWEYxWTRR?oc=5"
+  ],
+  [
+   "2026-12-05",
+   "skada",
+   "Skadehelvetet fortsätter i Luleå: ”Orolig”",
+   "",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1ZFaVViUlFCRFhmZURkQU1TYmw0aE0wQ0c3ck94dzZKZkQ1alQ0QVhvekVXaHBPTzVyVlE5MzdydElDXzZCa2hrV3pEXzV3aGJSdnFpbDR6Qld0aWVfbjJXYVRUd1EwaDROUlhQY0I0dDVsNzRkcFB1ejVXN21wY3BJeVY1Sy1aazdQZ1FkZnQ1UnlnVDl6TnRmSlk2MklDVVg4RDVicHVadw?oc=5"
   ],
   [
    "2026-12-05",
@@ -1588,6 +1588,14 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKb0x1cHh1dWExeDAtVHVET1BhdzBVMDRhVmZ0YW9meDlXWk8tdjZfOWZGNFhGMXV5N21aRVV1STQ5ekdkUXktcGdtaFZ3RGF1V3NDWTczYWlxUlQ4bTNORUI0WFRwcVBkNEREWVEySDlpOXphak9wR2NpOA?oc=5"
   ],
   [
+   "2026-12-07T11:21:00.000Z",
+   "Megagenomgång: Sanny synar alla 14 SHL-klubbar",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/BrlEwg/megagenomgang-sanny-synar-alla-14-shl-klubbar",
+   "Efter att ha gjort sitt första, och ofta tuffa, år i SHL med Malmö i fjol trodde jag att den finske landslagsbacken Topi Niemelä skulle lyfta i Björklöven. Hittills har Niemelä varit medioker. Det ...",
+   true
+  ],
+  [
    "2026-12-07T11:14:47.000Z",
    "Senaste nytt från SHL",
    "SVT Nyheter",
@@ -1730,6 +1738,12 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
   ],
   [
+   "2026-12-05T16:12:10.000Z",
+   "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkkyYVhydE1fN1ZvSDNWMWNwbkl5OXFJbzFJZG1USDhIXzdQNEoxbktJUDROLTZWalpmb1BqUHRXMlkzc1NEd2kwY0FOakNHZTZSVVRmOHFRazdDZEdCeDZybWk0S1htcTRoUlgzcDJfOElUZnp1R3BTNkpnd3hMcXFGMVFpODNKYlhQc1NuX3k?oc=5"
+  ],
+  [
    "2026-12-05T15:29:35.000Z",
    "Live: Löven jagar ledning",
    "Västerbotten | Folkbladet",
@@ -1742,24 +1756,10 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1RhSFRZVk1LNm9fNkhUd3NqZHR2THFVX3h6QmN4Q1pHTldIVHpfVWJJVnlxc1lYLVFzSjk3ekQyRlBYbU1MVnhkc1pMYVZfbHFtQkJDX01QbURDVDVLTjYzU1pIZkxNQ1k1ZWxGZ2RVSExOR05ET1Fpa21WNGx4NG5TSk93cHhoUUhLcEdGcDg?oc=5"
   ],
   [
-   "2026-12-05T14:38:24.000Z",
-   "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNTB3bU1yOXNxZVNQMGRvdEdEVHRnOFJJdmxVN3pmMm9DNnpxVGZjc0M4R29QNkY1OWZvVnJwNG9EMWhGVUI0Z1A3XzFxbDQxRnRLWXg1RjlmakVkNE1HeDBrMFJuSHgyVldlVlNEYjVPWWxPZUhaeU0tWE5MT2N1ZXhRZkdpMjA5ak9oUk5QOTA?oc=5"
-  ],
-  [
    "2026-12-05T14:22:40.000Z",
    "Ishockey: Björklöven – Luleå 0 – 1 – Senaste nytt från SHL",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHpOQ3hmdjkxU1ZvZ2xDYk8wcEYzR3c3NGM3cU1lcXhUd190MTBnSE1MQnZqYnFqVEpCZjBzYm1yOFB5UDBqLXRjcHFQWEdoLU85d2h1aXZva2ItMnFQVXl2cUpaTnozNHJ4VkF0WkhnWk5oZUhUb3N2R0gwN2h1cy1DNEIxaHM5YWR6dmJSc0o?oc=5"
-  ],
-  [
-   "2026-12-05T13:57:34.000Z",
-   "Följ det heta Norrlandsmötet mellan Luleå och Björklöven här",
-   "NSD",
-   "https://www.tv4.se/klipp/va/ac94c005e129041690c6/extended-lulea-hf-if-bjorkloven",
-   "Har hittat ett nytt recept • Kopplar Trump till väljarnas plånbok Latinorösten förde Trump till Vita huset – nu sviktar stödet Stora oron inför valet: ”Det här är första gången någonsin” ...",
-   false
   ]
  ],
  "newsBlock": {
