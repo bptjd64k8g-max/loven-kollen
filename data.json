@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T21:42:39.209Z",
- "updatedText": "7 december 2026, kl. 22.42",
+ "updated": "2026-12-07T22:42:38.127Z",
+ "updatedText": "7 december 2026, kl. 23.42",
  "results": [
   [
    "2026-09-19",
@@ -898,19 +898,19 @@
  "feed": [
   [
    "2026-12-05",
-   "skada",
-   "Skadehelvetet fortsätter i Luleå: ”Orolig”",
-   "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1ZFaVViUlFCRFhmZURkQU1TYmw0aE0wQ0c3ck94dzZKZkQ1alQ0QVhvekVXaHBPTzVyVlE5MzdydElDXzZCa2hrV3pEXzV3aGJSdnFpbDR6Qld0aWVfbjJXYVRUd1EwaDROUlhQY0I0dDVsNzRkcFB1ejVXN21wY3BJeVY1Sy1aazdQZ1FkZnQ1UnlnVDl6TnRmSlk2MklDVVg4RDVicHVadw?oc=5"
-  ],
-  [
-   "2026-12-05",
    "klart",
    "Oroande bilderna - landslagsforwarden lämnar",
    "",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBEdVpYLTYwREdWdFA2UlYtOEtPRmhScjl6VUR0em1EclBFYW1aeEZOUGJLRDVkanR6YS0tV0lMNTZCMFQzcXdhS1RyZDhpTnRYTkxHZ2xJbFhuUmEzU0lMVXJIYS1TRHl6SWwxQ0pHdWFreFhlT0dfMFh2QklFaUF5ckFnMzFJWEYxWTRR?oc=5"
+  ],
+  [
+   "2026-12-05",
+   "skada",
+   "Skadehelvetet fortsätter i Luleå: ”Orolig”",
+   "",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR1ZFaVViUlFCRFhmZURkQU1TYmw0aE0wQ0c3ck94dzZKZkQ1alQ0QVhvekVXaHBPTzVyVlE5MzdydElDXzZCa2hrV3pEXzV3aGJSdnFpbDR6Qld0aWVfbjJXYVRUd1EwaDROUlhQY0I0dDVsNzRkcFB1ejVXN21wY3BJeVY1Sy1aazdQZ1FkZnQ1UnlnVDl6TnRmSlk2MklDVVg4RDVicHVadw?oc=5"
   ],
   [
    "2026-12-05",
@@ -1574,7 +1574,7 @@
  },
  "news": [
   [
-   "2026-12-07T18:52:30.000Z",
+   "2026-12-07T19:22:37.000Z",
    "SHL-klubben lånar från Nordamerika",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GQWdOTE9uS1BDX29HbUI0T3VlWFROYkVlQkdjaHIxd21iR1ROeWFYdDBzTF9scm5qRlRuOW1RQmpJMy1RMEp6OEV4d1dwdTlXODJ1aTdpZlJPMjFEYk1NeDFTX05uSm1PenVqTE10QQ?oc=5"
@@ -1738,12 +1738,6 @@
    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
   ],
   [
-   "2026-12-05T16:12:10.000Z",
-   "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkkyYVhydE1fN1ZvSDNWMWNwbkl5OXFJbzFJZG1USDhIXzdQNEoxbktJUDROLTZWalpmb1BqUHRXMlkzc1NEd2kwY0FOakNHZTZSVVRmOHFRazdDZEdCeDZybWk0S1htcTRoUlgzcDJfOElUZnp1R3BTNkpnd3hMcXFGMVFpODNKYlhQc1NuX3k?oc=5"
-  ],
-  [
    "2026-12-05T15:29:35.000Z",
    "Live: Löven jagar ledning",
    "Västerbotten | Folkbladet",
@@ -1760,6 +1754,12 @@
    "Ishockey: Björklöven – Luleå 0 – 1 – Senaste nytt från SHL",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcHpOQ3hmdjkxU1ZvZ2xDYk8wcEYzR3c3NGM3cU1lcXhUd190MTBnSE1MQnZqYnFqVEpCZjBzYm1yOFB5UDBqLXRjcHFQWEdoLU85d2h1aXZva2ItMnFQVXl2cUpaTnozNHJ4VkF0WkhnWk5oZUhUb3N2R0gwN2h1cy1DNEIxaHM5YWR6dmJSc0o?oc=5"
+  ],
+  [
+   "2026-12-05T14:20:26.000Z",
+   "Ishockey: Björklöven – Luleå – Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzdyWlpTc2JEV0VwRE5LWHJHR1Ixd1dLTXdiRFhZbkVidWhmdnFVQmkzWk4zZXpOaUVlQXY3ZVFNWEZ0VHRPd0lnY0xyY2xPUllPbTVHYU5lYkYwaE15SHJrVjExakxMWVRRc0g1dXRITTZzRFltNFBDZ0dvajdtZUozN3VZU0tlVGROd1ZYSmw?oc=5"
   ]
  ],
  "newsBlock": {
