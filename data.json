@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T11:59:02.756Z",
- "updatedText": "7 december 2026, kl. 12.59",
+ "updated": "2026-12-07T12:59:15.278Z",
+ "updatedText": "7 december 2026, kl. 13.59",
  "results": [
   [
    "2026-09-19",
@@ -940,7 +940,7 @@
    "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
-   "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
+   "",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRCX0VhTGpldC1NUUhBNjEzN3FkTFdQc0dLUkkxcWxRSmwxRDRuTWVVWVJ4VW9LTGswelR1OXppdDd6T2g3ZjdoSkpYYWFYQ01aODRFSS1VNzNTaHVoRE9YSnE4REpGU2s2MC1IZURCU3NkX19QMTRGTHpJUFR1OGM4LTFfQ1k5S2xhUnQzSUtVRWpXSzJvVGRn?oc=5"
   ],
@@ -1574,16 +1574,24 @@
  },
  "news": [
   [
+   "2026-12-07T12:11:35.000Z",
+   "SHL-stjärnan har hittat kärleken i en annan sport",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/ARlxGM/sportprofilerna-oscar-tellstrom-och-nina-dano-ar-ett-par",
+   "UMEÅ. SHL-stjärnan Oscar Tellström och EM-stjärnan Nina Dano är ett superpar. Ishockeyforwarden från Lycksele har fått upptäcka och lära sig en ny sport. – Jag hade aldrig sett en handbollsmatch innan ...",
+   false
+  ],
+  [
+   "2026-12-07T11:14:47.000Z",
+   "Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
+  ],
+  [
    "2026-12-06T18:22:12.000Z",
    "Avgjorde efter stor dramatik",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QN19mNHNDTm9UeEVSb3ZuZDJBdXUyQnZZVDhYekthU0ZsdUI3d1hlei1HaEVpSVRGM0o2UkRkejFtU1UzbTVBVl9hcVFFOEQyWl9zZjZlcGR5TTY1T3ZQMDdkVEM5Um9zcEttaTBRVlBrbFN1bWNj?oc=5"
-  ],
-  [
-   "2026-12-06T16:46:16.000Z",
-   "”Lite väl onödigt och provocerande”",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlIZWNKRm1GMkRjS0pQcFB3VC1HQnlzcG40TlpvSlpPVWpfNGJVNWl5VTMxY0J0aXBDMkN4Zm55dzNYQzdySGlUbzA2X3FNQU4xbHptZC01QTZHTVh4cVhoNE1TUGk4WTNzdzdJY0ZBSGNFa3AyeVNnVExDTjZHS1VB?oc=5"
   ],
   [
    "2026-12-06T16:44:57.000Z",
@@ -1686,6 +1694,12 @@
    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXcVNvcUh3TXdDbVE2bHZFTDN6UDA5M1NTQmxpbEVBZzBPV04tLUo5RzhteUZ4MTFUcUtoaS05NWszNzNuR2NVX01Lc2E5RnBvVlhmaXdJbXlnSXBwMll1YTI2b0N1dlFGM1FfUmFrMlhYeXM?oc=5"
   ],
   [
+   "2026-12-05T16:55:55.000Z",
+   "”Lite väl onödigt och provocerande”",
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWHlIZWNKRm1GMkRjS0pQcFB3VC1HQnlzcG40TlpvSlpPVWpfNGJVNWl5VTMxY0J0aXBDMkN4Zm55dzNYQzdySGlUbzA2X3FNQU4xbHptZC01QTZHTVh4cVhoNE1TUGk4WTNzdzdJY0ZBSGNFa3AyeVNnVExDTjZHS1VB?oc=5"
+  ],
+  [
    "2026-12-05T16:54:41.000Z",
    "Luleå klarade inte av att besegra Björklöven",
    "Kuriren",
@@ -1748,20 +1762,6 @@
    "https://www.expressen.se/sport/hockey/shl/bjorkloven-vinner-norrlandsderbyt/",
    "Derby i norr. Då klev Robin Kovacs fram och blev matchhjälte. Det firade målskytten framför Luleåföljet. – Lite väl onödigt och provocerande, säger Lars Lindberg i TV4.",
    false
-  ],
-  [
-   "2026-12-05T08:55:00.000Z",
-   "Björklöven är obesegrat med Lucas Wallmark",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/VxqLxW/bjorkloven-vann-mot-lulea-efter-forlangning-shl",
-   "UMEÅ. Björklöven tog tredje raka segern på hemmaplan. I alla de matcherna har de lyckats vända underläge. Det blev seger med 2–1 sedan Robin Kovacs avgjort i förlängningen.",
-   false
-  ],
-  [
-   "2026-12-05T03:53:33.000Z",
-   "Stjärnduon inte med på träningen",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kekx6YVpjRUxUNkpMeVg5SkFxVVlyLWkxT0h5QVJSZXdzUlRzWlZySFZjZG0wekhXelRmNjZKcEV3b1F3Z2VwcTRYRlF3R1ZEWkhGNUxVeDQ0cC1EdHEwV0YzZ2c2elN2MnhtLXBBS3gyalRteFFuckdn?oc=5"
   ]
  ],
  "newsBlock": {
