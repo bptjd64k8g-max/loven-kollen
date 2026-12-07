@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T04:45:12.206Z",
- "updatedText": "7 december 2026, kl. 05.45",
+ "updated": "2026-12-07T11:00:39.916Z",
+ "updatedText": "7 december 2026, kl. 12.00",
  "results": [
   [
    "2026-09-19",
@@ -907,6 +907,14 @@
   [
    "2026-12-05",
    "klart",
+   "Oroande bilderna - landslagsforwarden lämnar",
+   "",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBEdVpYLTYwREdWdFA2UlYtOEtPRmhScjl6VUR0em1EclBFYW1aeEZOUGJLRDVkanR6YS0tV0lMNTZCMFQzcXdhS1RyZDhpTnRYTkxHZ2xJbFhuUmEzU0lMVXJIYS1TRHl6SWwxQ0pHdWFreFhlT0dfMFh2QklFaUF5ckFnMzFJWEYxWTRR?oc=5"
+  ],
+  [
+   "2026-12-05",
+   "klart",
    "Oroande bilderna - landslagsbacken lämnar",
    "",
    "Hockeysverige",
@@ -1207,14 +1215,6 @@
    "",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelZRRGVTSVVLb01TWTAzOUNhQUoxS3ZHTElPSmZwWE1qbGViTW1iVGdvUHFEalpOZWRzYUQ0bHdDSmw0b2pnZVEycTlJNkRzMVpqZjVPZDJNV3VXTWtENVEyR2VVdkNwblNuSFduOGl5UDZFVEg5RU04eW9Ib294VGxwbnhHSzVzdWlSMGJ2aVk5dGp6X1lZcFlRanJoRENmV2hmenJrMHp6dw?oc=5"
-  ],
-  [
-   "2026-11-13",
-   "besked",
-   "Magnus Bogren: ”Våga skita ner oss” | YouTube",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwTjlSTU83NVR6ZVNBQ3MydHhEbXl6UWMxTlhpQTBDZUo2UkZDTVpDR0RkWjVheE9GMWdVdkVmWTdIY2JZZ18xY29idkpPcjd2d3BOZTk2a19lQ0JSbmZ5MjFRYw?oc=5"
   ]
  ],
  "roster": {
@@ -1630,6 +1630,12 @@
    true
   ],
   [
+   "2026-12-05T18:38:52.000Z",
+   "Oroande bilderna - landslagsforwarden lämnar",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBEdVpYLTYwREdWdFA2UlYtOEtPRmhScjl6VUR0em1EclBFYW1aeEZOUGJLRDVkanR6YS0tV0lMNTZCMFQzcXdhS1RyZDhpTnRYTkxHZ2xJbFhuUmEzU0lMVXJIYS1TRHl6SWwxQ0pHdWFreFhlT0dfMFh2QklFaUF5ckFnMzFJWEYxWTRR?oc=5"
+  ],
+  [
    "2026-12-05T18:34:54.000Z",
    "Seger mot Luleå",
    "SvenskaFans.com",
@@ -1754,14 +1760,6 @@
    "Så bra är Björklöven 26/27 – betyg på alla spelare",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzdoTnNWYmNFQzd4TnFpQXlDYmlzTjdjSkNTS1BaejNlcjA4UWlsRi0xcWljY1RDT2pMQndYbVJ5X3hMbXRlajZCa1J4Yml1UnEzM0RQeEZCV3hVcXJ1dGg1R1JEbTJ2RGhxTjVmZ3FLRmlZQ0lXdE5pSC0wQnkwZzlEVQ?oc=5"
-  ],
-  [
-   "2026-12-04T20:10:00.000Z",
-   "Så ser du Björklöven–Luleå i SHL – tv-kanal, tider och stream",
-   "Hockeyresultat.se",
-   "https://hurbra.se/bjorkloven-lulea-pa-tv-5-december-2026/",
-   "Se Björklöven–Luleå på TV den 5 december 2026. Här hittar du TV-kanal, nedsläpp, laguppställningar, tabelläge och tidigare möten.",
-   false
   ]
  ],
  "newsBlock": {
