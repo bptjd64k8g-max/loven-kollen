@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T14:47:12.925Z",
- "updatedText": "8 december 2026, kl. 15.47",
+ "updated": "2026-12-08T15:43:51.266Z",
+ "updatedText": "8 december 2026, kl. 16.43",
  "results": [
   [
    "2026-09-19",
@@ -897,6 +897,14 @@
  ],
  "feed": [
   [
+   "2026-12-08",
+   "besked",
+   "Kenttäs intresse för backen: ”Chansa?”",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nMjM1S3RWZHlXbDdOM09kOGNZVUFlazY5U21VRjNBbjBJYmtVZWt3SVc0NXVmdmJGNTAxelRyZWtuU0VXZ1Y5Sk1YQWJjQld1UkE1ZlhvaUhPRzM0NjVIcmZCNVNJS05KdkRjdkhyOU13MEVIcUpPcQ?oc=5"
+  ],
+  [
    "2026-12-05",
    "klart",
    "Oroande bilderna - landslagsforwarden lämnar",
@@ -1207,14 +1215,6 @@
    "",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQR3pESW9XTlMtM3dLS19SNnRkMHM4c0I2alktaVdYWnNJNmFZQmVDcy1jaDdDcGhCXzQtMFhZWUZjdV92Z2xGOVl4M09fdEdOU040NHJ5NTBYcWctYlJmVEszU3R3VnMxd1BmMFpfTjRwZUR5T0NRN2xPMWxLbnRmaGdQYldUc3RsYkJ1c3NCSTJjcnBNLUFZ?oc=5"
-  ],
-  [
-   "2026-11-16",
-   "skada",
-   "Björklövens glädjebesked - Wallmark öppnar för comeback i veckan",
-   "",
-   "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelZRRGVTSVVLb01TWTAzOUNhQUoxS3ZHTElPSmZwWE1qbGViTW1iVGdvUHFEalpOZWRzYUQ0bHdDSmw0b2pnZVEycTlJNkRzMVpqZjVPZDJNV3VXTWtENVEyR2VVdkNwblNuSFduOGl5UDZFVEg5RU04eW9Ib294VGxwbnhHSzVzdWlSMGJ2aVk5dGp6X1lZcFlRanJoRENmV2hmenJrMHp6dw?oc=5"
   ]
  ],
  "roster": {
@@ -1574,6 +1574,12 @@
  },
  "news": [
   [
+   "2026-12-08T13:14:51.000Z",
+   "Kenttäs intresse för backen: ”Chansa?”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nMjM1S3RWZHlXbDdOM09kOGNZVUFlazY5U21VRjNBbjBJYmtVZWt3SVc0NXVmdmJGNTAxelRyZWtuU0VXZ1Y5Sk1YQWJjQld1UkE1ZlhvaUhPRzM0NjVIcmZCNVNJS05KdkRjdkhyOU13MEVIcUpPcQ?oc=5"
+  ],
+  [
    "2026-12-08T10:19:12.000Z",
    "Backen tränade själv – och stjärnan saknades",
    "Västerbottens-Kuriren",
@@ -1636,6 +1642,12 @@
    "Lustiga namnmissen i TV4: ”Salsiccia?”",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbkdLSlZIa3JfZFZTVTdYTC1fRi1kSkh3OGNFQ2QzcWlJOEdTR1J5R3N4R0s4c1ZuM1lSZ3J5TzByaUVwRnNQbGY4ckdrdldHTUxYMFFzTkg1Q29rWWFuNko1SVlETWxOUnFWZ2dqLXBDR1V6bEJKNjFGRzBmVHhjNzE0MFVsVkZiOWx3X09VRHp3d1FoRTRZU2xsTW5jVkQ5SjlZRA?oc=5"
+  ],
+  [
+   "2026-12-06T14:13:44.000Z",
+   "PRESSKONFERENS: BJÖRKLÖVEN - DJURGÅRDENS IF | 3 DECEMBER",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yTDRGV1FwekpJWDFVQkp4anQ1cHJoSl9hY1BFX0ktb0FEalE5U3VGd3hpTXdMMDFreHpNVW1EWmhJWFU2bW0wNlJYYmJfel9aeDJuMVdTcnQtdFpvczRFMHgyVQ?oc=5"
   ],
   [
    "2026-12-06T13:30:04.000Z",
@@ -1750,18 +1762,6 @@
    "Skellefteå vände – efter matchstraff och utbrott",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHlZRFN2NEdKRGE3eFhLLXBNR3NXZnF6dms3bDQtZk1pQnhTVmQtZXFlOXNtOXJKRlRMcW5rZzBYaWpKNWllVW5mX2E1QnJ4blpITk1xZy1ZOXk5bDI0cjVENkEyRENpRzMzVEs5MTZQWEZ1V19iRWpabnBJUHc3TmFDSzJXQTFxN1hkSHlqZG5rZ29sNkRwQVBuSlExNUE2enVN?oc=5"
-  ],
-  [
-   "2026-12-05T16:22:32.000Z",
-   "Oroande bilderna - landslagsbacken lämnar",
-   "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU3M0WHhmZlgzNThpRlIwMVFrZmdxS2Z0cVVnazZXeGl4OUs5RG1DNWlld1NFSXBYUW1XSTNSWDhDZzlJVkhrNGJqQ05UU0xZRDF3VTBXMTlFS2dCbk5vVFBnODVTbWFxRTZuODdKREtrNktheDBsMkdSS0Q1VHM3ZkFTX1dQQ0VCYWc?oc=5"
-  ],
-  [
-   "2026-12-05T15:29:35.000Z",
-   "Live: Löven jagar ledning",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5VRmdXTnFXLVVyN2lQWGpvRDJrUk1HdEtlZzZmMV9lbE5KQjA2aldUUVp3eVlveTFveU1RTUdkZGRTMkMtb05EdHZmV1RxZkxpeThQdWRSWmozNEQ0d3V1Z2RsVVAwbmEyam1EMnZDT0NRTVoxQmc1NmNn?oc=5"
   ]
  ],
  "newsBlock": {
