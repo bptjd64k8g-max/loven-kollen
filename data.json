@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T11:47:21.896Z",
- "updatedText": "12 december 2026, kl. 12.47",
+ "updated": "2026-12-12T12:40:10.415Z",
+ "updatedText": "12 december 2026, kl. 13.40",
  "results": [
   [
    "2026-09-19",
@@ -1574,19 +1574,13 @@
  },
  "news": [
   [
-   "2026-12-12T11:08:18.000Z",
-   "Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
-  ],
-  [
    "2026-12-12T08:08:10.000Z",
    "Inför AIK - Södertälje",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObzdkbVRTMjg0aHRMcl91cmNhaHN3R1BncE1Cd0E2d1B0UEpjN0JGYzFFZHpKM0dyaGQxM2dJUDFWUUdPbTMwam82a1FkWWFJMzFkVlljQWkzb3pUVUprWGx6eGIxVDVlYVl2VHZ1Z181NDBD?oc=5"
   ],
   [
-   "2026-12-12T06:40:12.000Z",
+   "2026-12-12T06:19:00.000Z",
    "Inför match: Björklöven jagar revansch i mötet med Timrå IK",
    "Björklöven",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUUNnR1gyOUx3MzYwVFg4M3RJQVVldkJUMDBsVlhjOGxMUWw2VHJUcFR4WTB2V3lVaHJ1WEdqcno4SGNYVzBpd2pSbENZQnZMYlBITm1jaGNfNl92a1hGWjc0MA?oc=5"
@@ -1629,6 +1623,12 @@
    "https://hockeysverige.se/shl/jacob-josefson-djurgarden-ingen-hjarnskakning-aSEyF5t3PUtP/",
    "Jacob Josefson fick en smäll mot huvudet mot Björklöven och klev av. Nu kommer Djurgården med ett positivt besked kring veteranen. – Han har gjort undersökningar och det ser positivt ut, säger sportch ...",
    false
+  ],
+  [
+   "2026-12-11T12:08:17.000Z",
+   "Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
   ],
   [
    "2026-12-10T21:18:47.000Z",
@@ -1727,6 +1727,14 @@
    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdG94bnNnRWtOYzctektsQnZCTEstWVRGLXJvaDdEYmFKbUVjcjk5RHlSbEk3TE5qcFM4Y3F0RXMydXp2WE85SkEtTVF1WkRkSlJCX0pObExlak9QQnRlN3RRTXV2QWRfWlVJQnJiSEU2ZU05RDF4TUF2amZpUDFkMDh6bkRqWFVEbmpVTUN1NTBadndVdGt0NmkyRlR4bzhHUmc?oc=5"
   ],
   [
+   "2026-12-07T15:20:00.000Z",
+   "Megagenomgång: Sanny synar alla 14 SHL-klubbar",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/BrlEwg/megagenomgang-sanny-synar-alla-14-shl-klubbar",
+   "Efter att ha gjort sitt första, och ofta tuffa, år i SHL med Malmö i fjol trodde jag att den finske landslagsbacken Topi Niemelä skulle lyfta i Björklöven. Hittills har Niemelä varit medioker. Det ...",
+   true
+  ],
+  [
    "2026-12-07T14:34:44.000Z",
    "Presskonferens LHC - Björklöven",
    "Linköping HC",
@@ -1745,14 +1753,6 @@
    "Skulle göra upp – stoppades av polisen",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKb0x1cHh1dWExeDAtVHVET1BhdzBVMDRhVmZ0YW9meDlXWk8tdjZfOWZGNFhGMXV5N21aRVV1STQ5ekdkUXktcGdtaFZ3RGF1V3NDWTczYWlxUlQ4bTNORUI0WFRwcVBkNEREWVEySDlpOXphak9wR2NpOA?oc=5"
-  ],
-  [
-   "2026-12-07T11:21:00.000Z",
-   "Megagenomgång: Sanny synar alla 14 SHL-klubbar",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/BrlEwg/megagenomgang-sanny-synar-alla-14-shl-klubbar",
-   "Efter att ha gjort sitt första, och ofta tuffa, år i SHL med Malmö i fjol trodde jag att den finske landslagsbacken Topi Niemelä skulle lyfta i Björklöven. Hittills har Niemelä varit medioker. Det ...",
-   true
   ],
   [
    "2026-12-06T16:46:16.000Z",
