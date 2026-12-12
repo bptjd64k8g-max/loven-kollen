@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T21:50:14.262Z",
- "updatedText": "12 december 2026, kl. 22.50",
+ "updated": "2026-12-12T22:44:10.301Z",
+ "updatedText": "12 december 2026, kl. 23.44",
  "results": [
   [
    "2026-09-19",
@@ -906,14 +906,6 @@
   ],
   [
    "2026-12-10",
-   "skada",
-   "Björklöven-värvningen borta resten av året",
-   "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
-  ],
-  [
-   "2026-12-10",
    "klart",
    "Umeåsonen lämnar SHL-klubben",
    "",
@@ -1215,6 +1207,14 @@
    "Kovács reducerade i powerplay sju minuter från slutet, men Växjö svarade direkt. Löven sköt 30 skott mot 23. Bogren kallade starten usel men tyckte laget gjorde en okej match. Löven är nu 13:e, på kvalplats.",
    "Hockeysverige",
    "https://hockeysverige.se/shl/bjorkloven-vaxjo-nionde-raka-forlust-skitstart-bogren-aWIMQ8Y8vASi/"
+  ],
+  [
+   "2026-10-19",
+   "skada",
+   "Björklöven-värvningen borta resten av året",
+   "",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
   ]
  ],
  "roster": {
@@ -1606,16 +1606,16 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbE1RNllfajUxMDFFeWt6NHNPbzF3Xy1LeWRyVTM4bC1XQXlrZmNlNmgzRnhjczAxOEp5WmZHT0VyVC1hOGxlZWp6WU11ZXpxb3NfMWpZOHJRdWsxVUFUdHBEZzZkQk5MN3R6MGQybUxNb0RKUmRvNWdYYzVERTB3NGRzcjFjYWE1ZjkxdGtjQTNzYTVVMXR1SQ?oc=5"
   ],
   [
-   "2026-12-11T21:02:24.000Z",
-   "Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
-  ],
-  [
    "2026-12-11T20:17:34.000Z",
    "Björklövens önskelista till Hockeytomten",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDNTa21sOGVHaWtONkhCM245LUdleXNGeVE3WmNudFI1RlZPcklhcFVBbUJKRVNFdTVmelNtUUR4bnJQS0M0WGtkTGRRcE5zZkF2Z2hrQTNzTkVNaC1GUGtnbG5iWWxwNGtwWWZnNzE4NUpFTWZQT0RUdVNaZ2xzZldZU1lJUnRqTzVSXw?oc=5"
+  ],
+  [
+   "2026-12-11T18:05:57.000Z",
+   "Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
   ],
   [
    "2026-12-11T16:33:33.000Z",
@@ -1667,12 +1667,6 @@
    "Här kliver backen av – Löven ger besked",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcl9YcmxxSTVxRldNLVFqVHVYT0doMDJGQnQwSEIybVBZLVdvaW1qUkJFak5aUTJ4eld6REsycUtUUlNHcFlpeEhMNU94bmRnWnBVRWx4UElNTk53a3pESjg0enNQWE83R0lYUlgtTW1sc2k2UzRwN1ZUempMbjBQNlZFRFdQUXItbDFGNG81akRpenhQ?oc=5"
-  ],
-  [
-   "2026-12-10T08:00:00.000Z",
-   "Björklöven-värvningen borta resten av året",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
   ],
   [
    "2026-12-10T06:09:35.000Z",
@@ -1758,6 +1752,14 @@
    "Aftonbladet",
    "https://www.aftonbladet.se/sportbladet/hockey/a/BrlEwg/megagenomgang-sanny-synar-alla-14-shl-klubbar",
    "Efter att ha gjort sitt första, och ofta tuffa, år i SHL med Malmö i fjol trodde jag att den finske landslagsbacken Topi Niemelä skulle lyfta i Björklöven. Hittills har Niemelä varit medioker. Det ...",
+   true
+  ],
+  [
+   "2026-12-07T12:11:35.000Z",
+   "SHL-stjärnan har hittat kärleken i en annan sport",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/ARlxGM/sportprofilerna-oscar-tellstrom-och-nina-dano-ar-ett-par",
+   "UMEÅ. SHL-stjärnan Oscar Tellström och EM-stjärnan Nina Dano är ett superpar. Ishockeyforwarden från Lycksele har fått upptäcka och lära sig en ny sport. – Jag hade aldrig sett en handbollsmatch innan ...",
    true
   ]
  ],
