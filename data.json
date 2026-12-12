@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T17:45:53.550Z",
- "updatedText": "12 december 2026, kl. 18.45",
+ "updated": "2026-12-12T18:36:34.858Z",
+ "updatedText": "12 december 2026, kl. 19.36",
  "results": [
   [
    "2026-09-19",
@@ -1574,6 +1574,14 @@
  },
  "news": [
   [
+   "2026-12-12T16:30:28.000Z",
+   "”Spel mot ett mål”",
+   "Västerbottens-Kuriren",
+   "https://hockeysverige.se/shl/lucas-wallmark-redo-for-comeback-bjorkloven-shl-aaBbD8c1NxDd/",
+   "Lucas Wallmark har missat hela säsongen hittills med Björklöven. Nu kommer stjärnan med ett efterlängtat besked. – Jag siktar på spel på torsdag. Det är planen just nu, säger Wallmark till Västerbotte ...",
+   false
+  ],
+  [
    "2026-12-12T08:08:10.000Z",
    "Inför AIK - Södertälje",
    "SvenskaFans.com",
@@ -1598,6 +1606,12 @@
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDNTa21sOGVHaWtONkhCM245LUdleXNGeVE3WmNudFI1RlZPcklhcFVBbUJKRVNFdTVmelNtUUR4bnJQS0M0WGtkTGRRcE5zZkF2Z2hrQTNzTkVNaC1GUGtnbG5iWWxwNGtwWWZnNzE4NUpFTWZQT0RUdVNaZ2xzZldZU1lJUnRqTzVSXw?oc=5"
   ],
   [
+   "2026-12-11T18:05:57.000Z",
+   "Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
+  ],
+  [
    "2026-12-11T16:33:33.000Z",
    "Studio: IF Björklöven - Djurgårdens IF",
    "TV4 Play",
@@ -1615,12 +1629,6 @@
    "IF Björklöven - Skellefteå AIK",
    "TV4 Play",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNzZWa0hHelpTWnp3ZHFORjBVaUR5b2Y0UDBYSWV5TFVwMWpndW1ic1V6dHBFVDNFcm1VNmNZZWN2TXNRRFloVHRBZ3k3cUUyUXFLTURQc3hpLU5sVmJfSkdxVzlSNXJHOFpOM1g0UDdNa19Fc19LeXZiNGxKVDd5ZzZLZ3Rna1k?oc=5"
-  ],
-  [
-   "2026-12-11T15:05:51.000Z",
-   "Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
   ],
   [
    "2026-12-11T14:58:35.000Z",
@@ -1751,14 +1759,6 @@
    "Presskonferens LHC - Björklöven",
    "Linköping HC",
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tUjdDM1AxMnpqYXBRelh4Sm1leVQ0dUt0QkJhZS1MZkczTkk2cTdRVXlPblF5QVVwTkJZWjI2VDNRX29wc1NBbjQ5RHlJajV5aWlzazRHWk8?oc=5"
-  ],
-  [
-   "2026-12-07T12:11:35.000Z",
-   "SHL-stjärnan har hittat kärleken i en annan sport",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/ARlxGM/sportprofilerna-oscar-tellstrom-och-nina-dano-ar-ett-par",
-   "UMEÅ. SHL-stjärnan Oscar Tellström och EM-stjärnan Nina Dano är ett superpar. Ishockeyforwarden från Lycksele har fått upptäcka och lära sig en ny sport. – Jag hade aldrig sett en handbollsmatch innan ...",
-   true
   ]
  ],
  "newsBlock": {
