@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T13:34:15.165Z",
- "updatedText": "14 december 2026, kl. 14.34",
+ "updated": "2026-12-14T15:32:23.190Z",
+ "updatedText": "14 december 2026, kl. 16.32",
  "results": [
   [
    "2026-09-19",
@@ -913,6 +913,14 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSFNLR2xvSkU4dG0yTmpheTFadHNDVVpBZlVaM3VaWlF0RzJBaDFQSXNYRGs1NzNITGtHSi1BMXgtdGdWWV9Tb3llUEZzWi1OYkVSWTh6M2N4ZS10Mnl4bnhWVXJCNEVEbmR6aDVKclc?oc=5"
   ],
   [
+   "2026-12-14",
+   "skada",
+   "Missar derbyt mot Löven",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRXdDM01PTjNVcXMxY0RvTG5yOGo4Nm1VZnNhNUI3YU0zRkdua2MwSE5IWXNGLVhvcGxQS2o3TW9tM1pUbFJ0aVdQUHdGSFB1ZXJVOGdFalZCUW44eHJPczl4RXJsbUNDVFE?oc=5"
+  ],
+  [
    "2026-12-11",
    "rykte",
    "SHL-klubben intresserad av Wallson",
@@ -988,7 +996,7 @@
    "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
-   "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
+   "",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRCX0VhTGpldC1NUUhBNjEzN3FkTFdQc0dLUkkxcWxRSmwxRDRuTWVVWVJ4VW9LTGswelR1OXppdDd6T2g3ZjdoSkpYYWFYQ01aODRFSS1VNzNTaHVoRE9YSnE4REpGU2s2MC1IZURCU3NkX19QMTRGTHpJUFR1OGM4LTFfQ1k5S2xhUnQzSUtVRWpXSzJvVGRn?oc=5"
   ],
@@ -1207,14 +1215,6 @@
    "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LNFM0UFhzX1pBNGpDZmo3RFdNWWYwRWY5T2JVZXc4VUxZZFBsUGRFU0JKczVhdndUYjczbEctWFVtX0o0d3FRNDVZN3Y4Ym5ON1djNkZQam4zcTNhRTBheHczRFV3WW9QQ2RZV0VBSTRSZ2V3NXUxTXNHVktnWkU?oc=5"
-  ],
-  [
-   "2026-11-19",
-   "besked",
-   "Per Kenttä försvarar stjärnorna under lagets formsvacka: ”Det är fegt!”",
-   "",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSkE2M3R5ZUdBUUQ1b0E0X2pISERPZUVDRnlrcm1Ha0VxOVVFdXVlb2w5d3BKTkJkUklDNndwQm5sRVdCQWsxUFlxN0NIbTFoWjFrcHlaLUFma2NaYUdtTnBwSVBaU3l3WmF1QmFLakkzbmItS3FrX1VWTHdiT0ZGOExnTEdYMnN1WmlsUVhobGx1dVU4Xy1hcDRwSFMwV3l4N2kzT1JrbHI2QlJYWmZaLV9kX3p6YmpxUDRZVTRRblgtNXhtVThHQUNraFI?oc=5"
   ]
  ],
  "roster": {
@@ -1574,34 +1574,40 @@
  },
  "news": [
   [
-   "2026-12-14T11:15:00.000Z",
+   "2026-12-14T11:21:49.000Z",
    "Förre Lövenspelaren gör oväntad comeback",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kSFNLR2xvSkU4dG0yTmpheTFadHNDVVpBZlVaM3VaWlF0RzJBaDFQSXNYRGs1NzNITGtHSi1BMXgtdGdWWV9Tb3llUEZzWi1OYkVSWTh6M2N4ZS10Mnl4bnhWVXJCNEVEbmR6aDVKclc?oc=5"
   ],
   [
-   "2026-12-14T10:05:37.000Z",
+   "2026-12-14T10:05:41.000Z",
+   "Missar derbyt mot Löven",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRXdDM01PTjNVcXMxY0RvTG5yOGo4Nm1VZnNhNUI3YU0zRkdua2MwSE5IWXNGLVhvcGxQS2o3TW9tM1pUbFJ0aVdQUHdGSFB1ZXJVOGdFalZCUW44eHJPczl4RXJsbUNDVFE?oc=5"
+  ],
+  [
+   "2026-12-14T01:15:00.000Z",
    "Klart: Missar mötet med Löven",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWENxOTZDR0R5SzJxSnU3MlFZZFhEcVd3RnY2Y3ktb1hKWHlDSGxxN1pwUURXb0pwYW9RX1Ntc0hhc0hPYjNXTEhKakdReWI0Wk54SU56X2k5amJGbnlDWXQ5cEtDcDNxTUlMd2hLQQ?oc=5"
   ],
   [
-   "2026-12-13T16:42:35.000Z",
+   "2026-12-13T18:13:53.000Z",
    "Björklöven dams fina svit mot Timrå IK",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43SGk0dklNa3o1UUxhREtzN0djZkoxbVRfS0tOM1Nsa3JYZ21JS3lqZHY1VGhOM0ZudC1NRzl4MEhpd2llMXBUaVEwdGV2ekN4SUNCOWZQN0xaY2EtQk9WeGRtVUxDU3lOcjFFNldVNEZ2SGJ0NTJlWmxFRVdpQQ?oc=5"
-  ],
-  [
-   "2026-12-13T15:25:42.000Z",
-   "Domarkritiken: \"Utvisningar som ingen annan ser\"",
    "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUnZRS21jMFRkZmNDSkgtT1Q1aVNkUHlBR2l0aXRqQU5reE5pS2xlQU4xQUpKd1Z2aVFyWnlkdUhjcUwxajFtVG1JME55ZHBySjl3SjF1WDBHM2g3dmpJRThxVS1IeVlyVlpfeHd0Rk50N2tObFNERzJPUU01dTJCRUZDNUxDZGNiakpkazZB?oc=5"
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGVuUlB1ZmtuNUlCcW9zaXd0SW9kOXVPbGl1OTVVZ2I2QW5DVjRUZVUzdklSUmtPTE80LUV6OFcwUS02aFhZcFlmYU1GZVVNUkY0dGhfdkdWVk11c3YtMVFYUU5RV1NlUm94M04xRW13c0pmR3BhSndoSGJISkEwc0VLUEdSQTR5?oc=5"
   ],
   [
    "2026-12-13T15:25:42.000Z",
    "Sköt 51 skott – trots över kvarten i boxplay",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUnZRS21jMFRkZmNDSkgtT1Q1aVNkUHlBR2l0aXRqQU5reE5pS2xlQU4xQUpKd1Z2aVFyWnlkdUhjcUwxajFtVG1JME55ZHBySjl3SjF1WDBHM2g3dmpJRThxVS1IeVlyVlpfeHd0Rk50N2tObFNERzJPUU01dTJCRUZDNUxDZGNiakpkazZB?oc=5"
+  ],
+  [
+   "2026-12-13T15:25:41.000Z",
+   "Domarkritiken: \"Utvisningar som ingen annan ser\"",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUWNfOFA5dzl4a1Z5SzZTSkNKLVloM0VCUGM0QUx1V1pPeVVQUTZaelNoNlN1a2JJdGhxeWxzUFVJalZuZTFFbEd1ZFVmQjlQQWV3VWJla2RFWFlkOWs5aHlCVFFma0M5OVc1TTFyZGp5OEpTT1MtajVJX0Q1c1U1cnNZcw?oc=5"
   ],
   [
    "2026-12-13T12:13:40.000Z",
@@ -1613,9 +1619,7 @@
    "2026-12-13T06:49:30.000Z",
    "Inför match: Dags för Björklöven att ta sig an Timrå IK på bortaplan",
    "Björklöven",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zT2lMUWpjdW5wcW1uZjJtUkdBUml0MENYRW5NbWJYUE5OdWYxZ2NPLWQ0ZUYtZFV4MVViRkVZTTU1Q3NYWlBpcEYzZ2p2WWYycEkyc3Q2aWlza2RvRjVPbUtGdw?oc=5"
   ],
   [
    "2026-12-13T06:26:29.000Z",
@@ -1633,7 +1637,9 @@
    "2026-12-12T16:30:28.000Z",
    "”Spel mot ett mål”",
    "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YWHUxaE5leVg2VTFWR2xmZnJCYTNUWDZZQjcxQVNSaGdRcnZ4SHRUVFNhMlM0dDMtR3NqRnN2Wmt5aXRTR2dMS2g5emRQX3BhSjVzOWRlU0FvaEktSVJYNEFIQTBwa0tpYVF1VXJzTXdvQmNjS19TVQ?oc=5"
+   "https://hockeysverige.se/shl/lucas-wallmark-redo-for-comeback-bjorkloven-shl-aaBbD8c1NxDd/",
+   "Lucas Wallmark har missat hela säsongen hittills med Björklöven. Nu kommer stjärnan med ett efterlängtat besked. – Jag siktar på spel på torsdag. Det är planen just nu, säger Wallmark till Västerbotte ...",
+   false
   ],
   [
    "2026-12-12T08:08:10.000Z",
@@ -1645,9 +1651,7 @@
    "2026-12-12T06:19:00.000Z",
    "Inför match: Björklöven jagar revansch i mötet med Timrå IK",
    "Björklöven",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUUNnR1gyOUx3MzYwVFg4M3RJQVVldkJUMDBsVlhjOGxMUWw2VHJUcFR4WTB2V3lVaHJ1WEdqcno4SGNYVzBpd2pSbENZQnZMYlBITm1jaGNfNl92a1hGWjc0MA?oc=5"
   ],
   [
    "2026-12-11T23:13:05.000Z",
@@ -1752,12 +1756,6 @@
    "SHL-klubben lånar från Nordamerika",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE16aDh1LUxGMXQ0QkJja09EOXR4Q191bWpUa196Tm8xSXItaEU1LXhieTFha3BMYng1WC10Szk4ZjhkeDRLVmhxSktZMkQxSGMyNnU3T2RKbV9UckxNRnQ4ZF9HcUNHMDBwaTNmemgxSXR1NGlmT0hGZHpn?oc=5"
-  ],
-  [
-   "2026-12-08T15:23:33.000Z",
-   "Samarbete med Tickital – för att fylla varje stol",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBNjdDNTBYWEJQU1dQeWZaSF9uQVgtLW1XVkQ4dU92eUxqS1hES3YzQjZMaHBPOTdEdU1seDdNMFdpd2g0OTYtRF9fTjFXWlV6Ukszc3NsdmdFeHpseFhUQUVtWQ?oc=5"
   ]
  ],
  "newsBlock": {
