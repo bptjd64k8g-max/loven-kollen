@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T00:35:15.190Z",
- "updatedText": "15 december 2026, kl. 01.35",
+ "updated": "2026-12-15T03:53:34.035Z",
+ "updatedText": "15 december 2026, kl. 04.53",
  "results": [
   [
    "2026-09-19",
@@ -996,7 +996,7 @@
    "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
-   "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
+   "",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRCX0VhTGpldC1NUUhBNjEzN3FkTFdQc0dLUkkxcWxRSmwxRDRuTWVVWVJ4VW9LTGswelR1OXppdDd6T2g3ZjdoSkpYYWFYQ01aODRFSS1VNzNTaHVoRE9YSnE4REpGU2s2MC1IZURCU3NkX19QMTRGTHpJUFR1OGM4LTFfQ1k5S2xhUnQzSUtVRWpXSzJvVGRn?oc=5"
   ],
@@ -1044,7 +1044,7 @@
    "2026-11-30",
    "klart",
    "Lämnar Björklöven: \"Uttryckt en önskan om att byta klubb\"",
-   "Det är en tung period av säsongen som IF Björklöven är inne i. Den här veckan blev det två nya förluster och laget ligger just nu näst sist i SHL. Nu börjar det också hända grejer i laget. Under ...",
+   "",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVFBwVDBDeUFmWHA3WVh6RTJoYWFEUWRrUlZOSnpUOWQ2Q3hsVy1XazJldlhjVmdrY3NrLXg4bjFTSzVEZXN1Y3FhODJ2Wl9BRkpLNVpUNTIxQllGZlhUYWZPbG5fM3JFdDQxOUZlcHlSWnJSRlBNM3FxQ0dyTHNQcXdYVmVySEJXMG01ZVZpTGdnMWx1algtYlJBa1JIS0hvVHNXTlVDTnc3WG1HblN6UDNR?oc=5"
   ],
@@ -1556,10 +1556,10 @@
  "statnote": "Efter 22 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
  "sources": {
   "tabell": "ok",
-  "schema": "ok",
-  "spelare": "ok",
-  "spelarfakta": "ok",
-  "nyckeltal": "ok",
+  "schema": "fel: HTTP 503 från https://stats.swehockey.se/",
+  "spelare": "fel: HTTP 503 från https://stats.swehockey.se/",
+  "spelarfakta": "fel: HTTP 503 från https://stats.swehockey.se/",
+  "nyckeltal": "fel: HTTP 503 från https://stats.swehockey.se/",
   "nyheter": "ok",
   "tv": "ok",
   "uppställning": "ok"
@@ -1631,9 +1631,7 @@
    "2026-12-13T06:49:30.000Z",
    "Inför match: Dags för Björklöven att ta sig an Timrå IK på bortaplan",
    "Björklöven",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zT2lMUWpjdW5wcW1uZjJtUkdBUml0MENYRW5NbWJYUE5OdWYxZ2NPLWQ0ZUYtZFV4MVViRkVZTTU1Q3NYWlBpcEYzZ2p2WWYycEkyc3Q2aWlza2RvRjVPbUtGdw?oc=5"
   ],
   [
    "2026-12-13T06:26:29.000Z",
@@ -1651,7 +1649,9 @@
    "2026-12-12T16:30:28.000Z",
    "”Spel mot ett mål”",
    "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YWHUxaE5leVg2VTFWR2xmZnJCYTNUWDZZQjcxQVNSaGdRcnZ4SHRUVFNhMlM0dDMtR3NqRnN2Wmt5aXRTR2dMS2g5emRQX3BhSjVzOWRlU0FvaEktSVJYNEFIQTBwa0tpYVF1VXJzTXdvQmNjS19TVQ?oc=5"
+   "https://hockeysverige.se/shl/lucas-wallmark-redo-for-comeback-bjorkloven-shl-aaBbD8c1NxDd/",
+   "Lucas Wallmark har missat hela säsongen hittills med Björklöven. Nu kommer stjärnan med ett efterlängtat besked. – Jag siktar på spel på torsdag. Det är planen just nu, säger Wallmark till Västerbotte ...",
+   false
   ],
   [
    "2026-12-12T08:08:10.000Z",
@@ -1663,9 +1663,7 @@
    "2026-12-12T06:19:00.000Z",
    "Inför match: Björklöven jagar revansch i mötet med Timrå IK",
    "Björklöven",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oUUNnR1gyOUx3MzYwVFg4M3RJQVVldkJUMDBsVlhjOGxMUWw2VHJUcFR4WTB2V3lVaHJ1WEdqcno4SGNYVzBpd2pSbENZQnZMYlBITm1jaGNfNl92a1hGWjc0MA?oc=5"
   ],
   [
    "2026-12-11T23:13:05.000Z",
@@ -1698,7 +1696,7 @@
    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fa3VYU0dzZ2prb2F3M0RXWDgxTWNfUTZxdGYxSEZRWGpHa0c4eFhOR2QyODc0VHNKN193SFdYbXlVdlBpTDBoS1B3ejZ0UHUtNkFYWktwNm1oSWVrSnc0ejkzbUg5d3BjVmVBb0tWU0xFaFRiMjdDXw?oc=5"
   ],
   [
-   "2026-12-11T13:17:36.000Z",
+   "2026-12-11T06:14:00.000Z",
    "Lugnande besked kring Josefson: \"Ser positivt ut\"",
    "Hockeysverige",
    "https://hockeysverige.se/shl/jacob-josefson-djurgarden-ingen-hjarnskakning-aSEyF5t3PUtP/",
@@ -1715,9 +1713,7 @@
    "2026-12-10T21:11:00.000Z",
    "Höjdpunkter: Brynäs IF - IF Björklöven",
    "TV4 Nyheterna",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mTkZ3UW5PMHNpZDlHV3locEtTa2FaVXRNQnBTbGdUakRkamhqcEJCZXp6QlBMaVhSdE9sakN6cnh1Yy15NXNMQ2Z3aHdfYko4ajRLUkJrZjA3VVFSeFNRZ3JPT1JrU3RIaUdXanQtbDB2ZUY1QzRWSFdiVEY?oc=5"
   ],
   [
    "2026-12-10T20:02:53.000Z",
