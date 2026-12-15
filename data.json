@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T03:53:34.035Z",
- "updatedText": "15 december 2026, kl. 04.53",
+ "updated": "2026-12-15T05:24:41.120Z",
+ "updatedText": "15 december 2026, kl. 06.24",
  "results": [
   [
    "2026-09-19",
@@ -484,12 +484,12 @@
   [
    "Örebro HK",
    23,
-   12,
+   11,
    1,
    3,
    7,
-   -5,
-   41
+   -6,
+   39
   ],
   [
    "IF Malmö Redhawks",
@@ -502,6 +502,16 @@
    35
   ],
   [
+   "Rögle BK",
+   23,
+   9,
+   2,
+   2,
+   9,
+   -1,
+   34
+  ],
+  [
    "Växjö Lakers HC",
    22,
    9,
@@ -510,16 +520,6 @@
    9,
    -1,
    34
-  ],
-  [
-   "Rögle BK",
-   23,
-   9,
-   2,
-   2,
-   10,
-   -2,
-   33
   ],
   [
    "Brynäs IF",
@@ -996,7 +996,7 @@
    "2026-12-03",
    "skada",
    "Ishockey: Björklöven vann kaosmatch mot Djurgården – i Wallmarks comeback",
-   "",
+   "Tre mål på tre minuter, hemmasonens comeback och två bortdömda mål. Matchen mellan Björklöven och Djurgården bjöd på det mesta. Till slut avgjorde ”Löven” på straffar. – Det känns som att matchen pågi ...",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRCX0VhTGpldC1NUUhBNjEzN3FkTFdQc0dLUkkxcWxRSmwxRDRuTWVVWVJ4VW9LTGswelR1OXppdDd6T2g3ZjdoSkpYYWFYQ01aODRFSS1VNzNTaHVoRE9YSnE4REpGU2s2MC1IZURCU3NkX19QMTRGTHpJUFR1OGM4LTFfQ1k5S2xhUnQzSUtVRWpXSzJvVGRn?oc=5"
   ],
@@ -1209,12 +1209,12 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY0FmRXAxOHFzTWZLV2d1bXF1WEk2UFpsODI4M0MxaTVTZ3NfazFTSkJRMXRCQ2xVcDBoQ2lPaWt6VmxqUTBhVmxMSHBTN2ZlQkZQY2EyQ3VibXl2X3ZHenFlNGFEZ3UxNkRrczd1UUNNMnFnelZna21xRTBHeDdFTVRNYlY0X0U3U003aUxOSUk?oc=5"
   ],
   [
-   "2026-10-19",
-   "skada",
-   "Björklöven-värvningen borta resten av året",
+   "2026-11-19",
+   "besked",
+   "Per Kenttä försvarar stjärnorna under lagets formsvacka: ”Det är fegt!”",
    "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSkE2M3R5ZUdBUUQ1b0E0X2pISERPZUVDRnlrcm1Ha0VxOVVFdXVlb2w5d3BKTkJkUklDNndwQm5sRVdCQWsxUFlxN0NIbTFoWjFrcHlaLUFma2NaYUdtTnBwSVBaU3l3WmF1QmFLakkzbmItS3FrX1VWTHdiT0ZGOExnTEdYMnN1WmlsUVhobGx1dVU4Xy1hcDRwSFMwV3l4N2kzT1JrbHI2QlJYWmZaLV9kX3p6YmpxUDRZVTRRblgtNXhtVThHQUNraFI?oc=5"
   ]
  ],
  "roster": {
@@ -1556,10 +1556,10 @@
  "statnote": "Efter 22 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
  "sources": {
   "tabell": "ok",
-  "schema": "fel: HTTP 503 från https://stats.swehockey.se/",
-  "spelare": "fel: HTTP 503 från https://stats.swehockey.se/",
-  "spelarfakta": "fel: HTTP 503 från https://stats.swehockey.se/",
-  "nyckeltal": "fel: HTTP 503 från https://stats.swehockey.se/",
+  "schema": "ok",
+  "spelare": "ok",
+  "spelarfakta": "ok",
+  "nyckeltal": "ok",
   "nyheter": "ok",
   "tv": "ok",
   "uppställning": "ok"
@@ -1573,6 +1573,12 @@
   "league": 7052
  },
  "news": [
+  [
+   "2026-12-14T18:11:07.000Z",
+   "Klart: Missar mötet med Löven",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWENxOTZDR0R5SzJxSnU3MlFZZFhEcVd3RnY2Y3ktb1hKWHlDSGxxN1pwUURXb0pwYW9RX1Ntc0hhc0hPYjNXTEhKakdReWI0Wk54SU56X2k5amJGbnlDWXQ5cEtDcDNxTUlMd2hLQQ?oc=5"
+  ],
   [
    "2026-12-14T11:21:49.000Z",
    "Förre Lövenspelaren gör oväntad comeback",
@@ -1590,12 +1596,6 @@
    "Missar derbyt mot Löven",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xRXdDM01PTjNVcXMxY0RvTG5yOGo4Nm1VZnNhNUI3YU0zRkdua2MwSE5IWXNGLVhvcGxQS2o3TW9tM1pUbFJ0aVdQUHdGSFB1ZXJVOGdFalZCUW44eHJPczl4RXJsbUNDVFE?oc=5"
-  ],
-  [
-   "2026-12-14T01:21:00.000Z",
-   "Klart: Missar mötet med Löven",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWENxOTZDR0R5SzJxSnU3MlFZZFhEcVd3RnY2Y3ktb1hKWHlDSGxxN1pwUURXb0pwYW9RX1Ntc0hhc0hPYjNXTEhKakdReWI0Wk54SU56X2k5amJGbnlDWXQ5cEtDcDNxTUlMd2hLQQ?oc=5"
   ],
   [
    "2026-12-13T18:13:53.000Z",
