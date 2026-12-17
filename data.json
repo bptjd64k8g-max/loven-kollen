@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:36:54.751Z",
- "updatedText": "17 december 2026, kl. 21.36",
+ "updated": "2026-12-17T20:40:37.865Z",
+ "updatedText": "17 december 2026, kl. 21.40",
  "results": [
   [
    "2026-09-19",
@@ -599,17 +599,17 @@
   [
    "Robin Kovács",
    "RW",
-   22,
+   23,
    9,
    3,
    12,
-   -21,
-   56
+   -20,
+   62
   ],
   [
    "Fredrik Forsberg",
    "RW",
-   22,
+   23,
    5,
    7,
    4,
@@ -619,72 +619,72 @@
   [
    "Lukas Ekeståhl-Jonsson",
    "B",
-   22,
+   23,
    3,
-   7,
+   8,
    12,
-   -16,
-   49
+   -15,
+   51
   ],
   [
    "Chris DiDomenico",
    "RW",
-   22,
+   23,
    3,
-   6,
+   7,
    18,
-   -16,
-   21
+   -15,
+   22
   ],
   [
    "Oscar Tellström",
    "RW",
-   22,
-   4,
+   23,
+   5,
    4,
    2,
-   -7,
-   32
+   -6,
+   34
   ],
   [
    "Marcus Nilsson",
    "LW",
-   16,
+   17,
    1,
    7,
    0,
    -3,
-   8
-  ],
-  [
-   "Phil Di Giuseppe",
-   "LW",
-   22,
-   4,
-   3,
-   31,
-   -5,
-   51
-  ],
-  [
-   "Axel Ottosson",
-   "C",
-   22,
-   3,
-   4,
-   6,
-   -5,
-   19
+   9
   ],
   [
    "Topi Niemelä",
    "B",
-   22,
+   23,
    1,
-   6,
+   7,
    10,
-   -13,
-   35
+   -12,
+   36
+  ],
+  [
+   "Phil Di Giuseppe",
+   "LW",
+   23,
+   4,
+   3,
+   31,
+   -5,
+   56
+  ],
+  [
+   "Axel Ottosson",
+   "C",
+   23,
+   3,
+   4,
+   10,
+   -5,
+   19
   ],
   [
    "Tristen Robins",
@@ -699,7 +699,7 @@
   [
    "Tarmo Reunanen",
    "B",
-   22,
+   23,
    0,
    6,
    0,
@@ -707,39 +707,49 @@
    28
   ],
   [
-   "Gustav Possler",
+   "Lenni Killinen",
    "LW",
-   22,
+   23,
    1,
-   3,
-   0,
-   -14,
-   16
+   4,
+   6,
+   -4,
+   11
   ],
   [
    "Albin Lundin",
    "C",
-   22,
+   23,
    2,
-   1,
+   2,
    6,
    -12,
-   13
+   14
   ],
   [
-   "Lenni Killinen",
+   "Gustav Possler",
    "LW",
-   22,
-   0,
+   23,
+   1,
    3,
-   6,
-   -4,
-   8
+   0,
+   -15,
+   17
+  ],
+  [
+   "Emil Alba",
+   "LW",
+   16,
+   2,
+   1,
+   2,
+   -3,
+   11
   ],
   [
    "Lucas Wallmark",
    "C",
-   2,
+   3,
    1,
    1,
    0,
@@ -747,19 +757,9 @@
    5
   ],
   [
-   "Emil Alba",
-   "LW",
-   15,
-   1,
-   1,
-   2,
-   -4,
-   9
-  ],
-  [
    "Joel Mustonen",
    "LW",
-   22,
+   23,
    1,
    1,
    6,
@@ -789,12 +789,22 @@
   [
    "Marcus Björk",
    "B",
-   22,
+   23,
    0,
    1,
    14,
-   -9,
-   31
+   -8,
+   33
+  ],
+  [
+   "Josiah Didier",
+   "B",
+   23,
+   0,
+   1,
+   16,
+   -3,
+   20
   ],
   [
    "Douglas Flygt",
@@ -809,32 +819,22 @@
   [
    "Alfred Barklund",
    "B",
-   11,
+   12,
    0,
    0,
    4,
    -1,
-   2
+   3
   ],
   [
    "Linus Cronholm",
    "B",
-   22,
+   23,
    0,
    0,
    12,
-   -8,
-   18
-  ],
-  [
-   "Josiah Didier",
-   "B",
-   22,
-   0,
-   0,
-   16,
-   -3,
-   20
+   -9,
+   19
   ]
  ],
  "goalies": [
@@ -846,31 +846,31 @@
   ],
   [
    "Lassi Lehtinen",
-   11,
-   "90,70",
-   "3,20"
+   12,
+   "90,79",
+   "3,09"
   ]
  ],
  "nums": [
   [
-   "1,95",
+   "2,00",
    "mål per match",
-   14
+   13
   ],
   [
-   "3,14",
+   "3,09",
    "insläppta per match",
    12
   ],
   [
-   "20,3 %",
+   "19,7 %",
    "powerplay",
    11
   ],
   [
-   "79,4 %",
+   "80,0 %",
    "boxplay",
-   7
+   6
   ],
   [
    "90,3 %",
@@ -878,19 +878,19 @@
    6
   ],
   [
-   "23,2",
+   "23,4",
    "skott på mål per match",
    13
   ],
   [
-   "32,2",
+   "31,9",
    "skott emot per match",
    14
   ],
   [
-   "8,4 %",
+   "8,5 %",
    "skotteffektivitet",
-   13
+   12
   ],
   [
    "46,1 %",
@@ -1556,7 +1556,7 @@
    ""
   ]
  },
- "statnote": "Efter 22 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
+ "statnote": "Efter 22 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1580,8 +1580,9 @@
    "2026-12-17T20:33:34.000Z",
    "Blytung seger för Björklöven",
    "Hockeysverige",
-   "https://nyheter24.se/sport/hockey/1476802-bjorkloven-nara-shl-vande-sent-i-dramat-mot-karlskoga",
-   "Björklöven har en vinst från att platsa i SHL. Foto: Jonas Ekströmer/TT Det såg länge ut att bli nerv i finalserien mot BIK Karlskoga. Men IF Björklöven slog till i slutet, och är nu bara en seger ..."
+   "https://hockeysverige.se/shl/blytung-seger-for-bjorkloven-i-shl-mot-rogle-aagC85f9hHVf/",
+   "Björklöven distanserar sig från den yttersta kvalstriden. Mot Rögle blev det en 3–2-seger i återstarten av SHL.",
+   false
   ],
   [
    "2026-12-17T20:27:20.000Z",
