@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T20:21:50.390Z",
- "updatedText": "17 december 2026, kl. 21.21",
+ "updated": "2026-12-17T20:25:37.589Z",
+ "updatedText": "17 december 2026, kl. 21.25",
  "results": [
   [
    "2026-09-19",
@@ -233,6 +233,11 @@
    {
     "kanal": "TV12 / TV4 Play",
     "start": "18:45"
+   },
+   {
+    "us": 3,
+    "them": 2,
+    "period": 3
    }
   ],
   [
@@ -1569,14 +1574,20 @@
   "uppställning": "ok"
  },
  "attendance": {
-  "avg": 5287,
-  "games": 12,
+  "avg": 5276,
+  "games": 13,
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7057
+  "league": 7054
  },
  "news": [
+  [
+   "2026-12-17T20:23:47.000Z",
+   "”Löven” fick jubla – efter 68 dagar",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWJJM29ic0FLQldidF9Tck1RdjJlbUMyRGp6aTBlNW9tclkyZFVmQm1FeXQweU9UYkNmSGk2YWFXdGo2MnR2bG4tSldmSFlkU0tJdkhReUFKRjFnalNEdkxVdGpVTXlKM0dIeUZSWWFXVGFmTm1mMGl1X1hyWDhTYS01S3duNTVIRU1mbkRXbU0wN2YwNW1aR2lDdC0tRHVWRlRxcnZ2RU11Z3J3VVRn?oc=5"
+  ],
   [
    "2026-12-17T19:52:02.000Z",
    "Ishockey: Björklöven – Rögle (3-1) – Senaste nytt från SHL",
@@ -1634,6 +1645,14 @@
    "SHL på TV 17 december 2026 – matcher och kanaler",
    "HurBra.se",
    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjOXVCaVFOX2F6eU9iUFdOZXBER3VGMEs3YU1melA5d25qRGlPcUVMMFI1RTRaeEUzZ0JUa3JSRlhiYWdoSWVDTlJEbVpueUtyWVF0WU9ncHQ?oc=5"
+  ],
+  [
+   "2026-12-17T12:20:00.000Z",
+   "Dan Tangnes irritation – tufft för Rögle mot Björklöven",
+   "Expressen",
+   "https://www.expressen.se/sport/hockey/shl/dan-tangnes-irritation-tufft-for-rogle-mot-bjorkloven/",
+   "Rögles förstaperiod mot Björklöven var inte tillräckligt bra. Det betonade Dan Tangnes med tydlighet i tv-sändningen. – Det kan inte bli mycket sämre än så här, säger han i TV4.",
+   false
   ],
   [
    "2026-12-17T11:45:56.000Z",
@@ -1710,14 +1729,6 @@
    false
   ],
   [
-   "2026-12-16T22:20:00.000Z",
-   "Dan Tangnes irritation – tufft för Rögle mot Björklöven",
-   "Expressen",
-   "https://www.expressen.se/sport/hockey/shl/dan-tangnes-irritation-tufft-for-rogle-mot-bjorkloven/",
-   "Rögles förstaperiod mot Björklöven var inte tillräckligt bra. Det betonade Dan Tangnes med tydlighet i tv-sändningen. – Det kan inte bli mycket sämre än så här, säger han i TV4.",
-   false
-  ],
-  [
    "2026-12-16T20:00:00.000Z",
    "Så ser du Björklöven–Rögle i SHL – tv-kanal, tider och stream",
    "Hockeyresultat.se",
@@ -1782,12 +1793,6 @@
    "Björklövens jackpot: ”Hade blivit dyrt då”",
    "Expressen",
    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdVIxdGtJRW9sZWI4dE1GQmhMNTZQMmVGdkxqRWEtdkxOMHVydHVkQnlBWFpqbzM5aV9TRGFrMmZkeWxjbHVoeW04bENvNFJaYU1Qa1hwOHZ5eWEtdUltSzEtY19HZlZOWF9zUGJHZVMzQzROQW91OGFSYXBxTGwxNkZfb2lyQnp1bU5ndXZVSW1tQ25zX2NxTk13SzBpV3hmc0kxdEhRdzhJb2JRSmZaTkh0bUxmRmNQ?oc=5"
-  ],
-  [
-   "2026-12-16T05:02:35.000Z",
-   "IF Björklöven - Luleå HF",
-   "TV4 Play",
-   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NOVRjaHlFV09xbFdCRnBHUXZJREppX3hjYm9NS183aHhyVzdQZEVHdWhhc28tVlFGZU8zcklLSGo0S0syQ29pemJuSmFaUkQzZFJSelN4dThLYjhWbnNBQQ?oc=5"
   ]
  ],
  "newsBlock": {
