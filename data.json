@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T21:26:51.803Z",
- "updatedText": "17 december 2026, kl. 22.26",
+ "updated": "2026-12-17T22:55:37.987Z",
+ "updatedText": "17 december 2026, kl. 23.55",
  "results": [
   [
    "2026-09-19",
@@ -933,19 +933,19 @@
   ],
   [
    "2026-12-14",
-   "skada",
-   "Björklöven-värvningen borta resten av året",
-   "",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
-  ],
-  [
-   "2026-12-14",
    "klart",
    "Klart: Missar mötet med Löven",
    "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RWENxOTZDR0R5SzJxSnU3MlFZZFhEcVd3RnY2Y3ktb1hKWHlDSGxxN1pwUURXb0pwYW9RX1Ntc0hhc0hPYjNXTEhKakdReWI0Wk54SU56X2k5amJGbnlDWXQ5cEtDcDNxTUlMd2hLQQ?oc=5"
+  ],
+  [
+   "2026-12-14",
+   "skada",
+   "Björklöven-värvningen borta resten av året",
+   "",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
   ],
   [
    "2026-12-14",
@@ -1577,18 +1577,36 @@
  },
  "news": [
   [
+   "2026-12-17T22:52:44.000Z",
+   "Comeback mot Löven – efter nästan tre månader",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1VWE5RFdMamRmNUx2ellCVWFHM25fUHc3dGJmRmJ5ZG5LVmE1cHdSdFFONW9rTXkyWGVlWVFodjYydFpwWWRKM3VTNUgxTDNRUG9uSFBBLVliWEk5RmFhN0ZTYm5WN3J0ZkY5RUdRWQ?oc=5"
+  ],
+  [
    "2026-12-17T20:47:13.000Z",
    "Onödigt spännande när första trepoängaren sen Dackefejden kunde bärgas",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNU2ltcTlwVzBnM2VDbW51bjRkT0JmWEhpdjNaaFBhNDJJOXpJRnRlQW9IRGdmelNmRXpLLXQ1Z0x1YXNwMmZCRDZkaEhLMlFMdVhsR3hUV0c5Uzg?oc=5"
   ],
   [
-   "2026-12-17T20:33:54.000Z",
+   "2026-12-17T20:34:36.000Z",
    "Blytung seger för Björklöven",
    "Hockeysverige",
    "https://hockeysverige.se/shl/blytung-seger-for-bjorkloven-i-shl-mot-rogle-aagC85f9hHVf/",
    "Björklöven distanserar sig från den yttersta kvalstriden. Mot Rögle blev det en 3–2-seger i återstarten av SHL.",
    false
+  ],
+  [
+   "2026-12-17T20:32:26.000Z",
+   "Fick sy en gång till – valet efter smällen",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3J5MEhOZzhsZHM5a2tEeFdBNlRZRDdSMzJJMVNSNnZfOVJpVVVjc2xqR0hWYWpRcmpJaG9pdHNXQWV4RlF3Si00dUJHaXA5bzllSGZISE5FVzNNSjBJS3NpTnU5QXhWWERWbzlrdWFqV0xWWmY5X2ZMMWRJdE45a1hRYTlXUjQ?oc=5"
+  ],
+  [
+   "2026-12-17T20:27:20.000Z",
+   "Analys: Första på 68 dagar: \"Nu är det definitivt fler som...\"",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMnlqS29oVkN2TlpVckxvQzE4QVZIX0FuZHVCaGJxWEFLN2NwaHdwQXBUQUZqSHRZRE41LS1qN3BneC1BZ0Y1aFJYSnYzbjVUNHgwRlhaN0dJTHF0bVNEbExYSG1VVG1BdjFqazlpaGx2ZExacHVvZEZPVDdkWWJJRHJFLWJoOUtweGdOdnlicFZvRUk?oc=5"
   ],
   [
    "2026-12-17T20:27:14.000Z",
@@ -1636,9 +1654,7 @@
    "2026-12-17T18:36:26.000Z",
    "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWhOaTRtNEJ1VmljV2FkNnJhNmhVNDVmd3ZaemdycVB6V3pVeGN6TjhFQlpWOU4wSDlsN1BvMGNsVkpKNERqUWttVEFYcWVPazhVV3VKdFl4Z0UwTkU3YTc5eEJmd19PLXZsenljM05yNG9OMVV0Z2VESEpVMzkwV2FBZnd4b1RiZzlTdGJzeHk?oc=5"
   ],
   [
    "2026-12-17T18:35:13.000Z",
@@ -1649,18 +1665,18 @@
    false
   ],
   [
+   "2026-12-17T18:22:12.000Z",
+   "Revansch på vännen – men håller inte med?",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNUTlVYWpJc1RSVm9OeTNZREVvSmNNcDBydF8xcVU5YTFpSU5JRUpMY2VuRE5FdW8ybTRPZkVzSDBlVktiYVJVX096UW4zZ09Ba1dPeEszTEZGdVQwaERib3ItXzVFZmY2U1p5Y1NqakI1czU5Tk03Sg?oc=5"
+  ],
+  [
    "2026-12-17T18:12:05.000Z",
    "Ishockey: Björklöven – Rögle (1-0) – Senaste nytt från SHL",
    "SVT Nyheter",
    "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
    "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
    false
-  ],
-  [
-   "2026-12-17T17:46:43.000Z",
-   "Analys: Första på 68 dagar: \"Nu är det definitivt fler som...\"",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU95ZWZLLUVnT0ZJOEF4cnFFX2JWQ1JfaW1tRmhxbnFscWZ4QjlOeThCaHNkRzBLOHVtTjhENmZ1X2N5cURmaUVCYTFjajNreHdDbzlDVk9COS10T3ZzZ3JxeWJ0ZnVqT1I1dHRhdU5qWEY4bFo5X1BhYTNiOU9MeWxBc1VJa0o2UDdMWFR4RFhzYXpXTk5adWFmXzVoZw?oc=5"
   ],
   [
    "2026-12-17T13:07:30.000Z",
@@ -1718,9 +1734,7 @@
    "2026-12-17T10:01:41.000Z",
    "Nobbar SHL-flytt – här är nya klubben",
    "Hockeysverige",
-   "https://hockeysverige.se/europeisk-hockey/nobbar-shl-flytt-maxime-foriter-klar-karpat-ahwwW3t7bIj7/",
-   "Maxime Fortier kopplades samman med en återkomst till Björklöven efter avskedet från Jokerit. Nu är forwarden i stället klar för spel i Liiga-konkurrenten Kärpät. Kärpät meddelar via sin hemsida att m ...",
-   false
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1NqRkh3RXRiaGY3bWNkSWtsUWpIU1JHeUFfUFQ2TjBsTzdCTkw3YnFUQUdzMXREbGdETVBkNWxENEpxckRyYjVkYmxEeHRvTnBlRjFjc3BYMjhPQjJnVHhUQ3VFQ0h2azdtbzkzX2lrcTZUeVhtMGVGVVA4SFl0WVRISzFqRGhXZkFWZnJqbDZhU2I1U0ZqcDRsQk1malBp?oc=5"
   ],
   [
    "2026-12-17T09:55:00.000Z",
@@ -1743,12 +1757,6 @@
    "https://hockeysverige.se/shl/axel-ottosson-forsoker-locka-hem-carl-grundstrom-bjorkloven-aHmE18y6uspL/",
    "Det har inte blivit mer än en handfull NHL-matcher för Carl Grundström den här säsongen. Samtidigt försöker barndomsvännerna locka hem VM-forwarden till Björklöven. – Vi jobbar på det, säger centern A ...",
    false
-  ],
-  [
-   "2026-12-17T03:03:00.000Z",
-   "Comeback mot Löven – efter nästan tre månader",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1VWE5RFdMamRmNUx2ellCVWFHM25fUHc3dGJmRmJ5ZG5LVmE1cHdSdFFONW9rTXkyWGVlWVFodjYydFpwWWRKM3VTNUgxTDNRUG9uSFBBLVliWEk5RmFhN0ZTYm5WN3J0ZkY5RUdRWQ?oc=5"
   ],
   [
    "2026-12-17T03:03:00.000Z",
@@ -1777,22 +1785,6 @@
    "Senaste nytt från SHL",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
-  ],
-  [
-   "2026-12-16T15:15:27.000Z",
-   "Speltips Björklöven - Rögle 17/12 | Rekar, Betting Tips & Speltips",
-   "Rekatochklart",
-   "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
-   "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
-   false
-  ],
-  [
-   "2026-12-16T13:51:29.000Z",
-   "Speltips: Björklöven - Rögle 17/12 \"Strumpan om Björklöven mot Rögle\"",
-   "Bettingstugan.se",
-   "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
-   "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
-   false
   ]
  ],
  "newsBlock": {
