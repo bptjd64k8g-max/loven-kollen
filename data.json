@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T12:16:52.482Z",
- "updatedText": "19 december 2026, kl. 13.16",
+ "updated": "2026-12-19T12:48:33.036Z",
+ "updatedText": "19 december 2026, kl. 13.48",
  "results": [
   [
    "2026-09-19",
@@ -905,19 +905,19 @@
  "feed": [
   [
    "2026-12-18",
+   "klart",
+   "Klart: Maxime Fortier nobbar Björklöven",
+   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
+  ],
+  [
+   "2026-12-18",
    "skada",
    "Comeback mot Löven – efter nästan tre månader",
    "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1VWE5RFdMamRmNUx2ellCVWFHM25fUHc3dGJmRmJ5ZG5LVmE1cHdSdFFONW9rTXkyWGVlWVFodjYydFpwWWRKM3VTNUgxTDNRUG9uSFBBLVliWEk5RmFhN0ZTYm5WN3J0ZkY5RUdRWQ?oc=5"
-  ],
-  [
-   "2026-12-18",
-   "klart",
-   "Klart: Maxime Fortier nobbar Björklöven",
-   "",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
   ],
   [
    "2026-12-17",
@@ -1582,13 +1582,13 @@
  "news": [
   [
    "2026-12-19T05:51:56.000Z",
-   "Live: Ingen gröngul stormning till Timrå",
+   "Ny leverans från Philip Hemmyr",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmdHNkJCMnV5MmUwcER2T1FfajNxdjltRXY2LTFmOUtlTEdRTXpXeU9KXzNlWERjUVBtTnRfenFxcXlYWVVXQmo0elVXMG1SQlRXdXhEdERxbjlVLXJCTHZxdTBhdw?oc=5"
   ],
   [
    "2026-12-19T05:51:56.000Z",
-   "Ny leverans från Philip Hemmyr",
+   "Live: Ingen gröngul stormning till Timrå",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmdHNkJCMnV5MmUwcER2T1FfajNxdjltRXY2LTFmOUtlTEdRTXpXeU9KXzNlWERjUVBtTnRfenFxcXlYWVVXQmo0elVXMG1SQlRXdXhEdERxbjlVLXJCTHZxdTBhdw?oc=5"
   ],
@@ -1602,7 +1602,9 @@
    "2026-12-18T21:44:57.000Z",
    "Hayley Chang inför Björklöven x 2",
    "Leksands IF",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UTWhPaFpsTTg4dlVFY1BDZXpndE5IOVhfNzhQTF8wNWFhaEppNGJ3N0ExM0JtajBGdTkwb3FYc1FQYWlubDB4dFFkblZqM3lBTFRNMm1MTnlQQnhVVXpRX3Rn?oc=5"
+   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
+   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
+   false
   ],
   [
    "2026-12-18T19:11:53.000Z",
@@ -1664,7 +1666,9 @@
    "2026-12-18T11:25:27.000Z",
    "Klart: Maxime Fortier nobbar Björklöven",
    "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
+   "https://www.aftonbladet.se/sportbladet/hockey/a/Wvgbrr/bjorkloven-klart-for-final-i-hockeyallsvenskan-2026",
+   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
+   false
   ],
   [
    "2026-12-18T10:47:23.000Z",
