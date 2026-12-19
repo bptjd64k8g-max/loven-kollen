@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T06:42:35.150Z",
- "updatedText": "19 december 2026, kl. 07.42",
+ "updated": "2026-12-19T12:14:51.695Z",
+ "updatedText": "19 december 2026, kl. 13.14",
  "results": [
   [
    "2026-09-19",
@@ -903,7 +903,7 @@
    "2026-12-18",
    "klart",
    "Klart: Maxime Fortier nobbar Björklöven",
-   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
+   "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
   ],
@@ -1577,10 +1577,10 @@
  },
  "news": [
   [
-   "2026-12-19T06:09:29.000Z",
+   "2026-12-19T05:51:56.000Z",
    "Live: Ingen gröngul stormning till Timrå",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OUnBwTHRoVGZ5aEtjX25IUHJ1eDRpWm1CRVNIVHJoY0ZVZGZveFo5bEU3WWE4dV9wU0ZrT2I0SHZVYjlGY3RmNEpHYkI3dWxaRjQ0NWowU1hGMkZOR1JMSVkzN0pLM2pGM201cjFIdEc?oc=5"
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmdHNkJCMnV5MmUwcER2T1FfajNxdjltRXY2LTFmOUtlTEdRTXpXeU9KXzNlWERjUVBtTnRfenFxcXlYWVVXQmo0elVXMG1SQlRXdXhEdERxbjlVLXJCTHZxdTBhdw?oc=5"
   ],
   [
    "2026-12-19T05:51:56.000Z",
@@ -1641,12 +1641,18 @@
    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0xVzRQS3FsaUJEWXNCOFUybmpiazJsYmNGMGh0c0k3bmoyTW9hYm05MzZTdjhYZVNvdEhz?oc=5"
   ],
   [
+   "2026-12-18T13:30:00.000Z",
+   "Propaganda i Jämtland – höll nollan på hemmaplan",
+   "HockeyNews",
+   "https://hockeynews.se/nyheter/propaganda-i-jamtland-holl-nollan-pa-hemmaplan",
+   "Östersunds IK stod för en övertygande insats när laget besegrade Nybro med hela 5–0 på hemmaplan. Detta efter att ett lån från Björklöven klivit fram med ...",
+   false
+  ],
+  [
    "2026-12-18T11:25:27.000Z",
    "Klart: Maxime Fortier nobbar Björklöven",
    "Västerbottens-Kuriren",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/Wvgbrr/bjorkloven-klart-for-final-i-hockeyallsvenskan-2026",
-   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
-   false
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
   ],
   [
    "2026-12-18T10:47:23.000Z",
@@ -1769,14 +1775,6 @@
    "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcWhOaTRtNEJ1VmljV2FkNnJhNmhVNDVmd3ZaemdycVB6V3pVeGN6TjhFQlpWOU4wSDlsN1BvMGNsVkpKNERqUWttVEFYcWVPazhVV3VKdFl4Z0UwTkU3YTc5eEJmd19PLXZsenljM05yNG9OMVV0Z2VESEpVMzkwV2FBZnd4b1RiZzlTdGJzeHk?oc=5"
-  ],
-  [
-   "2026-12-17T18:35:13.000Z",
-   "IF Björklöven - Rögle BK på TV4 Play ikväll 19:00",
-   "TV.nu",
-   "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
-   "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
-   false
   ]
  ],
  "newsBlock": {
