@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T20:10:25.938Z",
- "updatedText": "19 december 2026, kl. 21.10",
+ "updated": "2026-12-19T20:13:34.471Z",
+ "updatedText": "19 december 2026, kl. 21.13",
  "results": [
   [
    "2026-09-19",
@@ -479,23 +479,23 @@
   ],
   [
    "Skellefteå AIK",
-   23,
-   13,
+   24,
+   14,
    2,
    2,
    6,
-   18,
-   45
+   22,
+   48
   ],
   [
    "Örebro HK",
-   24,
+   25,
    12,
-   1,
+   2,
    3,
    8,
-   -9,
-   41
+   -8,
+   43
   ],
   [
    "Brynäs IF",
@@ -509,12 +509,12 @@
   ],
   [
    "IF Malmö Redhawks",
-   23,
+   24,
    7,
    5,
    4,
+   8,
    7,
-   11,
    35
   ],
   [
@@ -559,23 +559,33 @@
   ],
   [
    "Timrå IK",
-   23,
+   24,
    8,
    3,
    2,
-   10,
-   -1,
+   11,
+   -4,
    32
   ],
   [
    "IF Björklöven",
-   23,
-   6,
+   24,
+   7,
    4,
    0,
    13,
-   -25,
-   26
+   -22,
+   29
+  ],
+  [
+   "Linköping HC",
+   24,
+   6,
+   1,
+   4,
+   13,
+   -30,
+   24
   ],
   [
    "HV 71",
@@ -585,16 +595,6 @@
    5,
    12,
    -24,
-   23
-  ],
-  [
-   "Linköping HC",
-   23,
-   6,
-   1,
-   3,
-   13,
-   -29,
    23
   ]
  ],
@@ -1559,7 +1559,7 @@
    ""
   ]
  },
- "statnote": "Efter 23 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
+ "statnote": "Efter 24 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1589,7 +1589,9 @@
    "2026-12-19T19:34:52.000Z",
    "Ishockey: Björklövens drömvändning – tog fjärde raka segern",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1lvcGRmSWliellseWJkWHRwbXMwVG5ZbWk5SHo4N3Fza2tUbktaN1hJQjBoR0N4VF9ITlY3T1JwTDVPV2dDei1OeDhmSU5uNGhLbDVLM21JdGJJUlhwWEZQQnZHRUFfQ1Zja3YxRW12T2Q4SjRkTWhnZ01JT3dmazhDX0h2TEZG?oc=5"
+   "https://www.svt.se/sport/ishockey/bjorklovens-dromvandning-tog-fjarde-raka-segern",
+   "Stjärnvärvningen Lucas Wallmark debuterade för Björklöven den 3 december – mot Timrå var han med och förde laget till fjärde raka segern efter en riktig drömvändning.",
+   false
   ],
   [
    "2026-12-19T19:26:17.000Z",
@@ -1603,17 +1605,13 @@
    "2026-12-19T19:23:20.000Z",
    "Ishockey: Timrå – Björklöven (3-6) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRGFlV1ROWjg1SWdOTVhJaUpFUGpKMmFIOEpRS0I4RDFKWnBfTTlDcUQwamFnQng3THlRWG5fV1BVRUw2cDR2OEp4ZExlT1dhRW00S1N5cFdkYnBFU0xaME1tNHQ5Y01FZm5oMk1QRDFFZXNQYXZYRHFGaVdaTUE3MXZqSm5URjhnR0lyU1hObGo?oc=5"
   ],
   [
    "2026-12-19T18:55:57.000Z",
    "Ishockey: Timrå – Björklöven (2-4) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxObGMtaHdPWUZuX0FsQWFmRm1UU0o4V2I3R1p5cVZYaFlONWRiY3FPU2V5cUVqU0JtVEcxc2RaTEQ0QjlfcEtLVl8zRE0tNTl2THVmUFFJM0czdEZESUVQTUFkVVE3R1pSMDd4SER5NVRjQTNSZzNDTHVYLXlaeUxld2FQUjhLR0pESnBmaFAzZWE?oc=5"
   ],
   [
    "2026-12-19T18:33:45.000Z",
@@ -1633,33 +1631,25 @@
    "2026-12-19T17:58:13.000Z",
    "Ishockey: Timrå – Björklöven (2-2) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNVpJck1lQnhxZzhKUHJRbzFNaG5EQ3dJYzNycG1WZFE3TmYydkxmckRjUGtwQ1Jtd1M0akVVTDhZdjQzcEt4ZGdXSWhwUThvNXMwYkdzTTJ1UllfYjJBemgwbVVTRVNESlNxYTYxdWxiVkRmdmlDLVIxZlBPY25DX1BKSnFQeGpmYjlVM0Fhc3c?oc=5"
   ],
   [
    "2026-12-19T17:30:52.000Z",
    "Ishockey: Timrå – Björklöven (2-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEtFbE81eDhZeEtSM2VtX2gxT0Y0aTRRS3dET1F4MEtwVDhMOEJPdzBoYl8xREZLOWlJLWk5SDFQcDhEYXhIZGFHdU0xb3Q0U1BQVDhTc0hCbHlQZ0FtVTBXeHpRN0VEVG5wZTVVWUFuREoyUTJ0MDRjN2hXUWJyZE1ueWpFTW81UXlMdW8xb1k?oc=5"
   ],
   [
    "2026-12-19T17:15:02.000Z",
    "Ishockey: Timrå – Björklöven (1-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkhOcUhPUlZjNUtyT0J4WHNTdGZiM2FUOGJxODlMY2d4UkpjSkt3akZPOHFHSU9hZldpdEVYWUlNUUJXYk1tSENZN0ZKVExCWWJUWjl1cEV4M2FwOWRmRGZKdTlrOUduMDFhSWdPQ0NucXN2WHd3bk1lV0JHazBYLXZHNUVJSVA5MHBiSnA0QVc?oc=5"
   ],
   [
    "2026-12-19T16:58:06.000Z",
    "Ishockey: Så formerar Timrå och Björklöven lagen i bottenmötet – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
-   false
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdE9JMnpVN1FBVnVxZnpRUWt2TldzOTJFcVJjTExOM2xwZFpVRzdCSXpnY2lDcHZyYmF5aExDNTZsRldKMEo1Q3RCeEU1N0NSQm1jOVYwVHdUWlpXZG1xbDh6M05YQTczZktWQ1BYUWdObXlob1RMR1I0WTYwTGwtakIxYWZQWHJNYWs1dUtheUk?oc=5"
   ],
   [
    "2026-12-19T16:28:03.000Z",
@@ -1671,8 +1661,8 @@
    "2026-12-19T12:19:28.000Z",
    "Timrå IK - IF Björklöven",
    "TV4 Play",
-   "https://www.gp.se/sport/efter-tre-raka-segrar-bjorkloven-moter-timra-ik.a7905d5c-725e-5ced-b4b8-f618d4b6e7e3",
-   "Björklöven har tre raka segrar, senast med 3–2 mot Rögle, vilket har tagit laget till tolfte plats i tabellen. Timrå IK vann senast mot Malmö med 3–2. Senaste mötet mellan lagen slutade med seger för ...",
+   "https://hurbra.se/timra-bjorkloven-pa-tv-19-december-2026/",
+   "Se Timrå–Björklöven på TV4 Sport Live 2 och TV4 Play från 17.45 den 19 december. Nedsläpp 18.00. Här är lagläget och Lövens sju raka bortaförluster.",
    false
   ],
   [
@@ -1737,9 +1727,7 @@
    "2026-12-18T21:44:57.000Z",
    "Hayley Chang inför Björklöven x 2",
    "Leksands IF",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UTWhPaFpsTTg4dlVFY1BDZXpndE5IOVhfNzhQTF8wNWFhaEppNGJ3N0ExM0JtajBGdTkwb3FYc1FQYWlubDB4dFFkblZqM3lBTFRNMm1MTnlQQnhVVXpRX3Rn?oc=5"
   ],
   [
    "2026-12-18T19:11:53.000Z",
