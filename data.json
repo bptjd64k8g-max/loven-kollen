@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T19:25:37.515Z",
- "updatedText": "19 december 2026, kl. 20.25",
+ "updated": "2026-12-19T19:29:21.777Z",
+ "updatedText": "19 december 2026, kl. 20.29",
  "results": [
   [
    "2026-09-19",
@@ -243,6 +243,11 @@
    {
     "kanal": "TV4 Sport Live 2",
     "start": "18:00"
+   },
+   {
+    "us": 6,
+    "them": 3,
+    "period": 3
    }
   ],
   [
@@ -1577,15 +1582,21 @@
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7112
+  "league": 7115
  },
  "news": [
+  [
+   "2026-12-19T19:26:17.000Z",
+   "SHL: Björklöven vann fjärde raka med Wallmark",
+   "Aftonbladet",
+   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzRja2pTSHpUSmVZb3lweEFHRXR0aEo1dWx0alZucEZDeS1wMFRsd0xwNnFMclM4Y2x4QkZJa19adFVRcXlPNVloQVZFNVpiSUJfZ2lYanF5QjctbXdlUl82U3FKQnA5Skw2dVljT3NkYkh2VTZzeVc4d2NQbW5lUEc3N2RJd2dqb0xCZ2JRMGg1YVg4b1Y3S0RrbThfOXo5?oc=5"
+  ],
   [
    "2026-12-19T18:55:57.000Z",
    "Ishockey: Timrå – Björklöven (2-4) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
    false
   ],
   [
@@ -1598,8 +1609,8 @@
    "2026-12-19T18:20:22.000Z",
    "Ishockey: Timrå – Björklöven (2-3) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
    false
   ],
   [
@@ -1614,24 +1625,24 @@
    "2026-12-19T17:30:52.000Z",
    "Ishockey: Timrå – Björklöven (2-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
    false
   ],
   [
    "2026-12-19T17:15:02.000Z",
    "Ishockey: Timrå – Björklöven (1-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
    false
   ],
   [
    "2026-12-19T16:58:06.000Z",
    "Ishockey: Så formerar Timrå och Björklöven lagen i bottenmötet – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=ece2e391391c7622fcd94c0805149193",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Drömstart för Djurgården i Umeå! Jösses. Svag ret ...",
    false
   ],
   [
@@ -1669,6 +1680,14 @@
    false
   ],
   [
+   "2026-12-18T22:25:00.000Z",
+   "Björklöven vände och vann rivalmötet",
+   "Expressen",
+   "https://www.expressen.se/sport/hockey/shl/bjorkloven-vande-och-vann-rivalmotet/",
+   "Timrå flög ur startblocken och gick upp i en tvåmålsledning i den första perioden. Matchens första mål gjorde Dylan McLaughlin – framspelad av 18-årige William Sörbrand. I JVM-spelaren Eddie Geborgs ...",
+   false
+  ],
+  [
    "2026-12-18T22:11:01.000Z",
    "SHL, Timrå - Björklöven på Mån 09 nov 00:30",
    "TV.nu",
@@ -1678,9 +1697,7 @@
    "2026-12-18T21:44:57.000Z",
    "Hayley Chang inför Björklöven x 2",
    "Leksands IF",
-   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
-   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
-   false
+   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UTWhPaFpsTTg4dlVFY1BDZXpndE5IOVhfNzhQTF8wNWFhaEppNGJ3N0ExM0JtajBGdTkwb3FYc1FQYWlubDB4dFFkblZqM3lBTFRNMm1MTnlQQnhVVXpRX3Rn?oc=5"
   ],
   [
    "2026-12-18T19:11:53.000Z",
@@ -1777,18 +1794,6 @@
    "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
    "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
    false
-  ],
-  [
-   "2026-12-17T20:53:53.000Z",
-   "Björklövens första seger – på 68 dagar",
-   "Aftonbladet TV",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSFk3TkllRmx6R2xSRzBkaURRNTd0RS1vMG1yWlpveVNQQ1g1MjhTSmRPY1BIYWkyQm1oNjBrWE5kcjJYMXV6WjF0cUIwd3BveDV3SHJMb2R2VGVYQWxsd0xlTkhEblZJOTV6YXBUVC0yb1kzdENHUDNBWXpCeC1BRHlvYUg?oc=5"
-  ],
-  [
-   "2026-12-17T20:47:13.000Z",
-   "Onödigt spännande när första trepoängaren sen Dackefejden kunde bärgas",
-   "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNU2ltcTlwVzBnM2VDbW51bjRkT0JmWEhpdjNaaFBhNDJJOXpJRnRlQW9IRGdmelNmRXpLLXQ1Z0x1YXNwMmZCRDZkaEhLMlFMdVhsR3hUV0c5Uzg?oc=5"
   ]
  ],
  "newsBlock": {
