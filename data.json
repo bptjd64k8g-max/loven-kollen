@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T19:33:00.810Z",
- "updatedText": "19 december 2026, kl. 20.33",
+ "updated": "2026-12-19T19:39:13.490Z",
+ "updatedText": "19 december 2026, kl. 20.39",
  "results": [
   [
    "2026-09-19",
@@ -602,92 +602,92 @@
   [
    "Robin Kovács",
    "RW",
-   23,
+   24,
    9,
-   3,
+   4,
    12,
-   -20,
+   -21,
    62
   ],
   [
    "Fredrik Forsberg",
    "RW",
-   23,
+   24,
    5,
-   7,
+   8,
    4,
    1,
-   50
-  ],
-  [
-   "Lukas Ekeståhl-Jonsson",
-   "B",
-   23,
-   3,
-   8,
-   12,
-   -15,
    51
   ],
   [
    "Chris DiDomenico",
    "RW",
-   23,
+   24,
+   4,
+   8,
+   20,
+   -14,
+   23
+  ],
+  [
+   "Lukas Ekeståhl-Jonsson",
+   "B",
+   24,
    3,
-   7,
-   18,
-   -15,
-   22
+   9,
+   12,
+   -13,
+   53
   ],
   [
    "Oscar Tellström",
    "RW",
-   23,
+   24,
+   6,
    5,
-   4,
    2,
-   -6,
-   34
-  ],
-  [
-   "Marcus Nilsson",
-   "LW",
-   17,
-   1,
-   7,
-   0,
-   -3,
-   9
+   -7,
+   35
   ],
   [
    "Topi Niemelä",
    "B",
-   23,
+   24,
    1,
-   7,
+   8,
    10,
-   -12,
+   -11,
    36
   ],
   [
    "Phil Di Giuseppe",
    "LW",
-   23,
-   4,
+   24,
+   5,
    3,
    31,
-   -5,
-   56
+   -4,
+   57
   ],
   [
    "Axel Ottosson",
    "C",
-   23,
-   3,
+   24,
    4,
-   10,
+   4,
+   12,
    -5,
-   19
+   21
+  ],
+  [
+   "Marcus Nilsson",
+   "LW",
+   18,
+   1,
+   7,
+   0,
+   -3,
+   9
   ],
   [
    "Tristen Robins",
@@ -702,72 +702,82 @@
   [
    "Tarmo Reunanen",
    "B",
-   23,
+   24,
    0,
    6,
    0,
    1,
-   28
-  ],
-  [
-   "Lenni Killinen",
-   "LW",
-   23,
-   1,
-   4,
-   6,
-   -4,
-   11
+   29
   ],
   [
    "Albin Lundin",
    "C",
-   23,
-   2,
+   24,
+   3,
    2,
    6,
-   -12,
-   14
-  ],
-  [
-   "Gustav Possler",
-   "LW",
-   23,
-   1,
-   3,
-   0,
-   -15,
+   -11,
    17
   ],
   [
-   "Emil Alba",
+   "Lenni Killinen",
    "LW",
-   16,
-   2,
+   24,
    1,
-   2,
+   4,
+   6,
    -3,
-   11
+   13
   ],
   [
    "Lucas Wallmark",
    "C",
-   3,
-   1,
-   1,
+   4,
+   2,
+   2,
    0,
    1,
-   5
+   6
+  ],
+  [
+   "Gustav Possler",
+   "LW",
+   24,
+   1,
+   3,
+   0,
+   -15,
+   21
+  ],
+  [
+   "Emil Alba",
+   "LW",
+   17,
+   2,
+   1,
+   2,
+   -2,
+   12
   ],
   [
    "Joel Mustonen",
    "LW",
-   23,
+   24,
    1,
    1,
    6,
    -7,
    9
+  ],
+  [
+   "Marcus Björk",
+   "B",
+   24,
+   0,
+   2,
+   14,
+   -9,
+   35
   ],
   [
    "Anton Malmström",
@@ -790,24 +800,14 @@
    0
   ],
   [
-   "Marcus Björk",
-   "B",
-   23,
-   0,
-   1,
-   14,
-   -8,
-   33
-  ],
-  [
    "Josiah Didier",
    "B",
-   23,
+   24,
    0,
    1,
    16,
-   -3,
-   20
+   -4,
+   21
   ],
   [
    "Douglas Flygt",
@@ -822,7 +822,7 @@
   [
    "Alfred Barklund",
    "B",
-   12,
+   13,
    0,
    0,
    4,
@@ -832,20 +832,20 @@
   [
    "Linus Cronholm",
    "B",
-   23,
+   24,
    0,
    0,
    12,
-   -9,
-   19
+   -8,
+   20
   ]
  ],
  "goalies": [
   [
    "Frans Tuohimaa",
-   12,
-   "91,36",
-   "2,63"
+   13,
+   "91,35",
+   "2,66"
   ],
   [
    "Lassi Lehtinen",
@@ -856,49 +856,49 @@
  ],
  "nums": [
   [
-   "2,00",
+   "2,17",
    "mål per match",
-   14
+   13
   ],
   [
-   "3,09",
+   "3,08",
    "insläppta per match",
    12
   ],
   [
-   "19,7 %",
+   "21,7 %",
    "powerplay",
-   11
+   10
   ],
   [
-   "80,0 %",
+   "80,6 %",
    "boxplay",
-   6
+   5
   ],
   [
-   "90,3 %",
+   "90,4 %",
    "räddningsprocent",
    6
   ],
   [
-   "23,4",
+   "23,5",
    "skott på mål per match",
    12
   ],
   [
-   "31,9",
+   "32,0",
    "skott emot per match",
    14
   ],
   [
-   "8,5 %",
+   "9,2 %",
    "skotteffektivitet",
-   11
+   9
   ],
   [
-   "46,1 %",
+   "47,7 %",
    "vunna tekningar",
-   14
+   11
   ]
  ],
  "feed": [
@@ -1559,7 +1559,7 @@
    ""
   ]
  },
- "statnote": "Efter 23 omgångar. Björklöven är 14:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+3.",
+ "statnote": "Efter 23 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1576,9 +1576,21 @@
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7115
+  "league": 7109
  },
  "news": [
+  [
+   "2026-12-19T19:37:45.000Z",
+   "Analys: ”Hans inträde är sensationellt bra”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tNU80ODJDWW95eWdZY21UQ0JSS191VVJUTUd1MFZxN28wOE5kOVd2ZVZIOWpmRmlyazBsQ1VKUmQ0SHJOTXd2Qm9TdHI0UnBWSDBtTlBJUlpLN2dFRW5xejNQclpidHY1cTlRbHJQZDVGZzFTRE5Pdg?oc=5"
+  ],
+  [
+   "2026-12-19T19:34:52.000Z",
+   "Ishockey: Björklövens drömvändning – tog fjärde raka segern",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOX1lvcGRmSWliellseWJkWHRwbXMwVG5ZbWk5SHo4N3Fza2tUbktaN1hJQjBoR0N4VF9ITlY3T1JwTDVPV2dDei1OeDhmSU5uNGhLbDVLM21JdGJJUlhwWEZQQnZHRUFfQ1Zja3YxRW12T2Q4SjRkTWhnZ01JT3dmazhDX0h2TEZG?oc=5"
+  ],
   [
    "2026-12-19T19:26:17.000Z",
    "SHL: Björklöven vann fjärde raka med Wallmark",
@@ -1778,20 +1790,6 @@
    "”Lilliz” tillbaks – har sett vad som saknas i Björklöven",
    "Hockeynews",
    "https://news.google.com/rss/articles/CBMickFVX3lxTE5WcWZSRFhrcHVWMFJQdkhPd2R1anptLWYtM3ZVaFlVZF9vLUxiajdtcGRFa1lNSEVXZDdyZVJkQ3ZWZ3V4bTUycWx6NXowaVFyZDlocE9DMDhxbVo1bThabEJiemNtYlVQMzNzT0haUGluUQ?oc=5"
-  ],
-  [
-   "2026-12-17T23:32:00.000Z",
-   "Nära ögat igen – Forsberg kan göra som talangen: \"Gillar det\"",
-   "HockeyNews",
-   "https://hockeynews.se/nyheter/nara-ogat-igen-forsberg-kan-gora-som-talangen-gillar-det",
-   "För andra gången på kort tid har Fredrik Forsberg tvingats sy efter en smäll vid ögat. Nu överväger Björklövens forward att fortsätta spela med ...",
-   false
-  ],
-  [
-   "2026-12-17T23:03:12.000Z",
-   "Björklöven-värvningen borta resten av året",
-   "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
   ]
  ],
  "newsBlock": {
