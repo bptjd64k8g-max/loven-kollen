@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:31:48.618Z",
- "updatedText": "19 december 2026, kl. 19.31",
+ "updated": "2026-12-19T18:41:53.912Z",
+ "updatedText": "19 december 2026, kl. 19.41",
  "results": [
   [
    "2026-09-19",
@@ -904,6 +904,14 @@
  ],
  "feed": [
   [
+   "2026-12-19",
+   "besked",
+   "Just nu: Vändningen– kaptenen slår till",
+   "",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbXFMV0xQVmhZU3hCVnBVOFBveWRoOXRBWldIbkcxbGE3MEtIX2ViN1hFb2RqWXVuQno1eGRjVjhVTXdybGx0VU91dU5XTWJqelpyMi1wenBNQk9pTXRzNW1yZzY4MVBaS1RCZmdBdmE?oc=5"
+  ],
+  [
    "2026-12-18",
    "skada",
    "Comeback mot Löven – efter nästan tre månader",
@@ -915,7 +923,7 @@
    "2026-12-18",
    "klart",
    "Klart: Maxime Fortier nobbar Björklöven",
-   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
+   "",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
   ],
@@ -1211,14 +1219,6 @@
    "2026-11-25",
    "rykte",
    "Wallmark är nära en comeback",
-   "Björklöven söker förstärkningar till offensiven – och efter Tristen Robins avsked har handlingsutrymmet ökat. Sportchefen Per Kenttä håller öppet för både ...",
-   "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE52ZzRHUVd1c1RuR0QxTWw3cEZEYnUzVVVnMkdDQWxwd0RCMHgydTNKTjNYdVJGRzduUHRydFpTN3gtX2lpek8zX1VSVWU2OUc5QkF6YWJ0XzFLMXlaXzBIeldDc00zUGt1QktzSWNmbmNLc2FHNllXSWZn?oc=5"
-  ],
-  [
-   "2026-11-25",
-   "skada",
-   "Wallmark är nära comeback",
    "Björklöven söker förstärkningar till offensiven – och efter Tristen Robins avsked har handlingsutrymmet ökat. Sportchefen Per Kenttä håller öppet för både ...",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE52ZzRHUVd1c1RuR0QxTWw3cEZEYnUzVVVnMkdDQWxwd0RCMHgydTNKTjNYdVJGRzduUHRydFpTN3gtX2lpek8zX1VSVWU2OUc5QkF6YWJ0XzFLMXlaXzBIeldDc00zUGt1QktzSWNmbmNLc2FHNllXSWZn?oc=5"
@@ -1581,11 +1581,17 @@
  },
  "news": [
   [
+   "2026-12-19T18:33:45.000Z",
+   "Just nu: Vändningen– kaptenen slår till",
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbXFMV0xQVmhZU3hCVnBVOFBveWRoOXRBWldIbkcxbGE3MEtIX2ViN1hFb2RqWXVuQno1eGRjVjhVTXdybGx0VU91dU5XTWJqelpyMi1wenBNQk9pTXRzNW1yZzY4MVBaS1RCZmdBdmE?oc=5"
+  ],
+  [
    "2026-12-19T18:20:22.000Z",
    "Ishockey: Timrå – Björklöven (2-3) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-ar-en-seger-fran-shl-/",
-   "Karlskoga tappade ledning sent – Björklöven vände till 5–4. Björklöven leder nu finalserien med 3–0 i matcher. Segern ger chans att säkra SHL-platsen redan på onsdag. Dramatisk avslutning med ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
    false
   ],
   [
@@ -1600,24 +1606,24 @@
    "2026-12-19T17:30:52.000Z",
    "Ishockey: Timrå – Björklöven (2-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-ar-en-seger-fran-shl-/",
-   "Karlskoga tappade ledning sent – Björklöven vände till 5–4. Björklöven leder nu finalserien med 3–0 i matcher. Segern ger chans att säkra SHL-platsen redan på onsdag. Dramatisk avslutning med ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
    false
   ],
   [
    "2026-12-19T17:15:02.000Z",
    "Ishockey: Timrå – Björklöven (1-0) – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-ar-en-seger-fran-shl-/",
-   "Karlskoga tappade ledning sent – Björklöven vände till 5–4. Björklöven leder nu finalserien med 3–0 i matcher. Segern ger chans att säkra SHL-platsen redan på onsdag. Dramatisk avslutning med ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
    false
   ],
   [
    "2026-12-19T16:58:06.000Z",
    "Ishockey: Så formerar Timrå och Björklöven lagen i bottenmötet – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-ar-en-seger-fran-shl-/",
-   "Karlskoga tappade ledning sent – Björklöven vände till 5–4. Björklöven leder nu finalserien med 3–0 i matcher. Segern ger chans att säkra SHL-platsen redan på onsdag. Dramatisk avslutning med ...",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
    false
   ],
   [
@@ -1718,9 +1724,7 @@
    "2026-12-18T11:25:27.000Z",
    "Klart: Maxime Fortier nobbar Björklöven",
    "Västerbottens-Kuriren",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/Wvgbrr/bjorkloven-klart-for-final-i-hockeyallsvenskan-2026",
-   "UMEÅ. SHL-drömmen lever för Björklöven. Laget slog ut Södertälje och är fyra segrar från en uppflyttning. – Det är det enda jag tänker på just nu, säger Axel Ottosson till Sportbladet. En matchboll ...",
-   false
+   "https://news.google.com/rss/articles/CBMifkFVX3lxTE43Tnc3aV9RLVgxZmpaek8xT1hFLXJEYWEyUjVMb0h4SGg5ZGp5c2V4cllDLTl1TlpNUHFwSmdmV3JCYXdRdVp0QUZ1Q1Z5cUg2UkFETkVFc3JVdS1EeWlpQVo5TDhNXzZCcmNfS1V4NThNODh1NkwtcWRFYVRlQQ?oc=5"
   ],
   [
    "2026-12-18T10:47:23.000Z",
@@ -1779,14 +1783,6 @@
    "Fick sy en gång till – valet efter smällen",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3J5MEhOZzhsZHM5a2tEeFdBNlRZRDdSMzJJMVNSNnZfOVJpVVVjc2xqR0hWYWpRcmpJaG9pdHNXQWV4RlF3Si00dUJHaXA5bzllSGZISE5FVzNNSjBJS3NpTnU5QXhWWERWbzlrdWFqV0xWWmY5X2ZMMWRJdE45a1hRYTlXUjQ?oc=5"
-  ],
-  [
-   "2026-12-17T20:29:40.000Z",
-   "Björklöven besegrade Rögle med knapp marginal",
-   "Björklöven",
-   "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
-   "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
-   false
   ]
  ],
  "newsBlock": {
