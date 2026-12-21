@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T23:57:07.375Z",
- "updatedText": "21 december 2026, kl. 00.57",
+ "updated": "2026-12-21T03:16:01.583Z",
+ "updatedText": "21 december 2026, kl. 04.16",
  "results": [
   [
    "2026-09-19",
@@ -1580,10 +1580,10 @@
  },
  "news": [
   [
-   "2026-12-20T19:12:10.000Z",
+   "2026-12-20T20:00:35.000Z",
    "Så går det för spelarna som lämnade Löven",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnlHNENKelJpYWljbkU5ZU1UU1hnOXUtUndQWkh1MnR1SDFSMEM5U1E2V1VqZnFVaUs3ZG9uTXBDbnhYRG1TSHdGOVRtamlsUzVWdkNQQTFzbHZkcHlBdGtoa3gtUHZOYkZDZk1WVzhOUkM0ekowVG5aQXJzM0w5TTA1YzU1TjYtMGF6ZGJ0SFZROUhIM0V5LUFsSUtwOXVm?oc=5"
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmxMeDZ0dWlNWG9vSFpXaTJNRF9YQ3RFUkVNZDg3QkFzc0t2emRGX1lsVWJZMm1nN2JBY1NpSW4zMmhWR0FZencwWFVLN1hhU002S05kajVSLVJRMEFHandkeXNhdzNZRkFveExuZDBzYTQxMzR2VEJvZHdjdl9CdVRCeXZRT1QxUEJ6LTZsVHhBS2p6RWc?oc=5"
   ],
   [
    "2026-12-20T17:46:25.000Z",
@@ -1628,7 +1628,7 @@
   [
    "2026-12-19T22:25:41.000Z",
    "Pekar ut Lövenspelaren: ”Pinsamt att se”",
-   "Folkbladet",
+   "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd1JZakNra0Z1RE5hVHk1b2w2Vnp4RnlBNjhVQzFoa1hCTVVpOTdrS0RRQzRCd0RTNVBZREVHdmVTWWJLdXppMU5kTkpmR3lEU29tYjZfdnRpQ0JjREtGMHRHSk5zdWZHMGNOS1l6c0lSektCOHR1c0U2aVI0aEZPZ25PVU1hTEc4VjN4cDRvd3RFM0Rad3lLNw?oc=5"
   ],
   [
@@ -1641,9 +1641,7 @@
    "2026-12-19T21:01:41.000Z",
    "Genborg 2.0 i Timrå? \"På mitt kontor\"",
    "Hockeysverige",
-   "https://hockeysverige.se/shl/timra-william-sorbrand-genborg-poang-assist-bjorkloven-pa-mitt-kontor-abBFk7o8D9tk/",
-   "Ja, det är vad man kan kalla William Sörbrand efter att han under lördagen sömnlöst klivit in på JVM-kaptenens plats i Timrå. 18-åringen som även han beskrivs som en powerforward, har tidigare varit ...",
-   false
+   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNek5kVHhUc21nOThPalpDS3FJWEdKNXQ4QVMyUGxaaFYwUnExenAzVlhYQlZqUS1hNTVjLXBsTl9NeHN5U0ZMTXRpYy1rd3BlOF9pU3NXUlBIVWswazNtdkpiNUN5bkF6WjZwNEFJaUZDUDYzMGFSeXpwckEtYmtJSFBXbkE5N05NaGk1WVNPYWlGaWktTVNyY1dBcjVtRlJ2LXNQZlQ3VUlha1dQZ3Rmckt3?oc=5"
   ],
   [
    "2026-12-19T20:59:58.000Z",
@@ -1756,6 +1754,14 @@
    "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbXFMV0xQVmhZU3hCVnBVOFBveWRoOXRBWldIbkcxbGE3MEtIX2ViN1hFb2RqWXVuQno1eGRjVjhVTXdybGx0VU91dU5XTWJqelpyMi1wenBNQk9pTXRzNW1yZzY4MVBaS1RCZmdBdmE?oc=5"
   ],
   [
+   "2026-12-19T18:21:00.000Z",
+   "IF Björklöven - Djurgårdens IF",
+   "TV4 Play",
+   "https://www.expressen.se/sport/hockey/shl/bjorklovens-mardrom-djurgarden-tar-ledningen-direkt/",
+   "Djurgården fick en drömstart mot Björklöven. På mindre än en och en halv minut hade DIF gjort 2–0 på bortais. Och innan tre minuter spelats var ställningen 3–0 till gästerna.",
+   false
+  ],
+  [
    "2026-12-19T18:20:22.000Z",
    "Ishockey: Timrå – Björklöven (2-3) – Senaste nytt från SHL",
    "SVT Nyheter",
@@ -1774,12 +1780,6 @@
    "Ishockey: Timrå – Björklöven (2-0) – Senaste nytt från SHL",
    "SVT Nyheter",
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEtFbE81eDhZeEtSM2VtX2gxT0Y0aTRRS3dET1F4MEtwVDhMOEJPdzBoYl8xREZLOWlJLWk5SDFQcDhEYXhIZGFHdU0xb3Q0U1BQVDhTc0hCbHlQZ0FtVTBXeHpRN0VEVG5wZTVVWUFuREoyUTJ0MDRjN2hXUWJyZE1ueWpFTW81UXlMdW8xb1k?oc=5"
-  ],
-  [
-   "2026-12-19T17:15:02.000Z",
-   "Ishockey: Timrå – Björklöven (1-0) – Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTkhOcUhPUlZjNUtyT0J4WHNTdGZiM2FUOGJxODlMY2d4UkpjSkt3akZPOHFHSU9hZldpdEVYWUlNUUJXYk1tSENZN0ZKVExCWWJUWjl1cEV4M2FwOWRmRGZKdTlrOUduMDFhSWdPQ0NucXN2WHd3bk1lV0JHazBYLXZHNUVJSVA5MHBiSnA0QVc?oc=5"
   ]
  ],
  "newsBlock": {
