@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T06:14:23.555Z",
- "updatedText": "24 december 2026, kl. 07.14",
+ "updated": "2026-12-24T06:28:11.047Z",
+ "updatedText": "24 december 2026, kl. 07.28",
  "results": [
   [
    "2026-09-19",
@@ -1580,16 +1580,18 @@
  },
  "news": [
   [
+   "2026-12-23T05:38:34.000Z",
+   "Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
+   false
+  ],
+  [
    "2026-12-23T03:55:39.000Z",
    "HV71 - IF Björklöven",
    "TV4 Play",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE54MmtwQ2lzZ0E5MTBCdVY3dUZfR1dyMWJRX3JvOF9VMUVaNDlpMXBiQm9GbDZ6cXpWU25tSjhuOFdhcWpURDRudkhqZm9JT0dZdmtjaEFnOXdudXRGSjc4dUJUQmJNWlAzc2d5cE1qNENtOUltT0YzWVZn?oc=5"
-  ],
-  [
-   "2026-12-23T03:38:22.000Z",
-   "Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2RV9SNkNCbDdnbFl6bXJLaF9CT1JRV2Q5bkFTQzhPOHhPZ09YU29OWDRVX0E4U05GU3dMd09RZDk4TXUzVFg2c2RBNkIwempxaWxiMW1YeElfZUU?oc=5"
   ],
   [
    "2026-12-22T17:46:53.000Z",
@@ -1631,7 +1633,9 @@
    "2026-12-21T15:00:00.000Z",
    "Brynäs vann utomhusfesten och Björklöven gjorde supervändning",
    "SHL startsida",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaWGtsckxWVU15QWVMSE1wM1N6OG1kTHlaTFB2dElFTF9WcW1vQkFMY2wtZ012Y1MzLXVxQlNweU5SbTJ5LVhOSDV1ajMxd1ZmWExUcC0xZnY?oc=5"
+   "https://www.svenskafans.com/ishockey/infor-bjorkloven-brynas-703320",
+   "Brynäs har tagit sig upp till Umeå för att ikväll ställas mot Björklöven i Visionite Arena. Aldrig förr har det varit viktigare att hålla fötterna på jorden, och undvika hybris.",
+   false
   ],
   [
    "2026-12-21T07:48:24.000Z",
