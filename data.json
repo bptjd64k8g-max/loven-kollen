@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T18:48:10.085Z",
- "updatedText": "26 december 2026, kl. 19.48",
+ "updated": "2026-12-26T18:54:48.919Z",
+ "updatedText": "26 december 2026, kl. 19.54",
  "results": [
   [
    "2026-09-19",
@@ -1592,8 +1592,8 @@
    "2026-12-26T18:03:45.000Z",
    "SHL: Matchstraff på Jack Berglund i Färjestad",
    "Aftonbladet",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8PB8MQ/matchstraff-pa-jack-berglund",
+   "Jack Berglund fick matchstraff hemma mot Björklöven. 20-åringen satte in en tackling i ryggen på Björklövens finländare Tarmo Reunanen. Bortaspelaren stod någon meter från sargen och trycktes in i ...",
    false
   ],
   [
@@ -1666,6 +1666,14 @@
    "Björklöven",
    "https://hurbra.se/farjestad-bjorkloven-pa-tv-26-december-2026/",
    "Färjestad–Björklöven visas på TV4 Sport Live 3 och TV4 Play den 26 december klockan 18.00. Se hemma- och bortafacit, skadeläge och JVM-frånvaro.",
+   false
+  ],
+  [
+   "2026-12-25T21:28:00.000Z",
+   "Matchstraff för Jack Berglund",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
+   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
    false
   ],
   [
@@ -1769,14 +1777,6 @@
    "Betygsätter alla spelare – en får högsta betyg",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV0lDWjNxYUtNZERwN2ZsZ3ExekpPeENJTDBSTjZMUGhXT3V5V19LNXJSSHFzUS1nZ2RUdE5tS1pITm9ja2hjTlctcjBaR2RvVXVNT1FLY3JFOXU4SG5rLVliTExockY0WjFtS0JlSHQ1ZEpUYUFmMDV1elJCNkd5cA?oc=5"
-  ],
-  [
-   "2026-12-22T09:16:49.000Z",
-   "Björklöven tillbaka i SHL – hockeyn skapar nya relationer i Umeå",
-   "Björklöven",
-   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-tillbaka-i-shl-/",
-   "25 års väntan är över. Nu är Björklöven tillbaka i SHL – och lagkapten Axel Ottosson bröt ihop. – Det här kommer jag minnas resten av livet, säger han. 2001 var senast Björklöven spelade tillhörde ...",
-   false
   ]
  ],
  "newsBlock": {
