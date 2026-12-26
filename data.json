@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T19:52:30.127Z",
- "updatedText": "26 december 2026, kl. 20.52",
+ "updated": "2026-12-26T19:56:17.104Z",
+ "updatedText": "26 december 2026, kl. 20.56",
  "results": [
   [
    "2026-09-19",
@@ -1583,6 +1583,12 @@
  },
  "news": [
   [
+   "2026-12-26T19:55:06.000Z",
+   "Blev straffhjälte – sänkte Björklöven",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxONmdoUDJ2V3JhRkZfbk56N2ZUZ0R0NEpiRk9GeHAtVDhDV1JYMndieENYU0h2bUFNdE9kVkJxTFNXVjdRS25zSTVFQzBZMEk0d1FJMmJ1NVZiWmw1dkVWVFJmbFhaeU1QU0FBcXFKcXktaE1TbVFJeWF0eXpXY2gyWXptZnhoN0RlbWRkSmQ2M1UzSWF3NkhTbg?oc=5"
+  ],
+  [
    "2026-12-26T19:46:15.000Z",
    "Matchstraff: ”Riktigt fult och onödigt”",
    "Västerbottens-Kuriren",
@@ -1592,7 +1598,9 @@
    "2026-12-26T19:34:50.000Z",
    "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelZEZkhTUThkamNlQjgxTWdaMExpRTVjVS0tZmVDYzI4QVNITXlidXl2LXZNMVV0aEFXUVE3UndtbWl4c0JUS1lkVjEzMm9XcEZaRFM3RUYzSllUZkFwMWJjMVRnMUhQNVVTVTc3TWlQekNVWnJmcnNVXzREdHVhdDJNRHlTbmhFUEl6OUpWbjk?oc=5"
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
+   false
   ],
   [
    "2026-12-26T18:32:40.000Z",
@@ -1604,15 +1612,17 @@
    "2026-12-26T18:03:45.000Z",
    "SHL: Matchstraff på Jack Berglund i Färjestad",
    "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/8PB8MQ/matchstraff-pa-jack-berglund",
-   "Jack Berglund fick matchstraff hemma mot Björklöven. 20-åringen satte in en tackling i ryggen på Björklövens finländare Tarmo Reunanen. Bortaspelaren stod någon meter från sargen och trycktes in i ...",
+   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
+   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
    false
   ],
   [
    "2026-12-26T16:39:52.000Z",
    "Ishockey: Laguppställningar Färjestad-Björklöven – Senaste nytt från SHL",
    "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2RhajRkWU5QTnBhX0VvZkRqZHFGQldPeXdZa21LV3ROeDI5c1JnYjAyaU1MN0VJWkVNUFFGMFNKRnRjM1NIVzJuY1lyRFdpTmJBWWZac2hIdm56ZmI4ZlFockpYN0pDdzRDQ2o1ZkswcHRPR1NFV1RjNk01SktRT0dONk56c2RMZUE1YzliSDU?oc=5"
+   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=58708797ac664a454c294ae186338d90",
+   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅL! Björklöven tar ledningen hemma mot Rögle. Emil Alba noteras för den, hans andra mål för säsongen. Andraassist på gamla Rög ...",
+   false
   ],
   [
    "2026-12-26T16:21:58.000Z",
@@ -1714,7 +1724,9 @@
    "2026-12-25T15:40:45.000Z",
    "Speltips Förjestad - Björklöven 26/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFlTR05tV0hUcDNUUF90R3N2c2dCcF81NXo5ejJDLUloMzRvSzRJQ0U4bjBVNlB4ZndPaXptNzNRY21fdjFxYjF4cjloVnY2amtSV0FlM1U2NndUaVh4NTNPUENaSkFXVXZ1MWM3ZzE5alp5d3pJNlFSV1pNaS1kSQ?oc=5"
+   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
+   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
+   false
   ],
   [
    "2026-12-25T13:59:38.000Z",
@@ -1773,12 +1785,6 @@
    "HV71 - IF Björklöven",
    "TV4 Play",
    "https://news.google.com/rss/articles/CBMiekFVX3lxTE54MmtwQ2lzZ0E5MTBCdVY3dUZfR1dyMWJRX3JvOF9VMUVaNDlpMXBiQm9GbDZ6cXpWU25tSjhuOFdhcWpURDRudkhqZm9JT0dZdmtjaEFnOXdudXRGSjc4dUJUQmJNWlAzc2d5cE1qNENtOUltT0YzWVZn?oc=5"
-  ],
-  [
-   "2026-12-22T22:01:16.000Z",
-   "Så ser du Färjestad–Björklöven i SHL – tv-kanal, tider och stream",
-   "Hockeyresultat.se",
-   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTldrM0pGNC1XckhqU0RHWlpVZmVqSnJkdm9KQTlGa2NjM1ZLNG00YV8yR0xiY05adzZvaW9TelQ1aXRPSnZyeWxhWTdLTGJ6RGtzVkFVUmFRNGZNUHRKWW5KSERFYURubmNURzBwYjFPUExYOGRoZHVwS2pHTTVITXhGR2hLMmpTNU50ejdvUzVnNFk?oc=5"
   ]
  ],
  "newsBlock": {
