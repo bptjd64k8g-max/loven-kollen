@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T19:37:54.095Z",
- "updatedText": "26 december 2026, kl. 20.37",
+ "updated": "2026-12-26T19:41:20.251Z",
+ "updatedText": "26 december 2026, kl. 20.41",
  "results": [
   [
    "2026-09-19",
@@ -241,19 +241,19 @@
    false,
    5420,
    "18:00"
+  ],
+  [
+   "2026-12-26",
+   "B",
+   "Färjestad BK",
+   1,
+   2,
+   true,
+   8250,
+   "18:00"
   ]
  ],
  "upcoming": [
-  [
-   "2026-12-26",
-   "18:00",
-   "B",
-   "Färjestad BK",
-   "Wallmark tillbaka efter knäbesvär. Startmålvakt ej klar – uppställningen väntas ca 17.30.",
-   {
-    "kanal": "TV4 Sport Live 3 och TV4 Play"
-   }
-  ],
   [
    "2026-12-28",
    "19:00",
@@ -1579,9 +1579,15 @@
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7119
+  "league": 7120
  },
  "news": [
+  [
+   "2026-12-26T19:34:50.000Z",
+   "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelZEZkhTUThkamNlQjgxTWdaMExpRTVjVS0tZmVDYzI4QVNITXlidXl2LXZNMVV0aEFXUVE3UndtbWl4c0JUS1lkVjEzMm9XcEZaRFM3RUYzSllUZkFwMWJjMVRnMUhQNVVTVTc3TWlQekNVWnJmcnNVXzREdHVhdDJNRHlTbmhFUEl6OUpWbjk?oc=5"
+  ],
   [
    "2026-12-26T18:32:40.000Z",
    "Först målskytt – sedan matchstraff",
@@ -1592,8 +1598,8 @@
    "2026-12-26T18:03:45.000Z",
    "SHL: Matchstraff på Jack Berglund i Färjestad",
    "Aftonbladet",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8PB8MQ/matchstraff-pa-jack-berglund",
+   "Jack Berglund fick matchstraff hemma mot Björklöven. 20-åringen satte in en tackling i ryggen på Björklövens finländare Tarmo Reunanen. Bortaspelaren stod någon meter från sargen och trycktes in i ...",
    false
   ],
   [
@@ -1609,16 +1615,18 @@
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYmdmY2xHWkVma1pSNEg3cDNjcGtuRV9nZTBEU2F4Mko1ME1DS2JWVlBZaG5ndC1vUmxfWUFzN0RDUURkSndyd1M3V2FPbHp1dEVERl9sLWxseDd2VW1CNVNSOTNMZzVYVEZHNXpGWmVUVUE?oc=5"
   ],
   [
-   "2026-12-26T14:29:58.000Z",
-   "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
-   "SVT Nyheter",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWQ4UW54RUF4ZXd3YUc4MkdPWEhQM0c5NmZaak1tMkI2RUVSN1dkci1DTkJKbjZEMXdIWGN0WndYTHd1c1ZkZjdEd0w2a1Z2M25oZWNBcllLRXZKLTdvVXhKc3kzTVNLQzlGbXlhWjlUWXNac1RTRTl0Y0haWDNEZ3NQQWJCRjhjU3FvZ1h3WDY?oc=5"
-  ],
-  [
    "2026-12-26T11:57:24.000Z",
    "SHL, Björklöven - Skellefteå på onsdag 19:00",
    "TV.nu",
    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MMGt4bzNNZnBGemJKY0ZycjAwS1dHTmlZdldsaTBJVUhLVkdoYU1mbFNuTGZldEFFTjBLTnVycVlZUGRwZHJoMVBSUE1uNDA?oc=5"
+  ],
+  [
+   "2026-12-26T11:28:00.000Z",
+   "Matchstraff för Jack Berglund",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
+   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
+   false
   ],
   [
    "2026-12-26T11:18:00.000Z",
@@ -1671,14 +1679,6 @@
    false
   ],
   [
-   "2026-12-25T21:28:00.000Z",
-   "Matchstraff för Jack Berglund",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
-   false
-  ],
-  [
    "2026-12-25T18:19:03.000Z",
    "Så tränade Löven inför SHL-återstarten",
    "Västerbotten | Folkbladet",
@@ -1700,9 +1700,7 @@
    "2026-12-25T15:40:45.000Z",
    "Speltips Förjestad - Björklöven 26/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
-   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
-   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
-   false
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFlTR05tV0hUcDNUUF90R3N2c2dCcF81NXo5ejJDLUloMzRvSzRJQ0U4bjBVNlB4ZndPaXptNzNRY21fdjFxYjF4cjloVnY2amtSV0FlM1U2NndUaVh4NTNPUENaSkFXVXZ1MWM3ZzE5alp5d3pJNlFSV1pNaS1kSQ?oc=5"
   ],
   [
    "2026-12-25T13:59:38.000Z",
