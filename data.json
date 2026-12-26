@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T19:56:17.104Z",
- "updatedText": "26 december 2026, kl. 20.56",
+ "updated": "2026-12-26T20:00:00.259Z",
+ "updatedText": "26 december 2026, kl. 21.00",
  "results": [
   [
    "2026-09-19",
@@ -1583,6 +1583,12 @@
  },
  "news": [
   [
+   "2026-12-26T19:56:08.000Z",
+   "Se höjdpunkter mellan Färjestad och Björklöven",
+   "Aftonbladet TV",
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ0pfQXVfRFFETUkxS25uN1JUX2c2bGszV21kUFhid2hkaUJIZU9lOWVmbXBkRlNxQnU2SUFZdWdkRklOUEUyUW1jb1o5VmhwMnNxYUJHRWF4NFpGdk9CcHM0blBmSXhlMFctWjNQR0xWRjgyMWhrc290Z3RKS1ExVDJMTnVaSVo5WFBiZDVR?oc=5"
+  ],
+  [
    "2026-12-26T19:55:06.000Z",
    "Blev straffhjälte – sänkte Björklöven",
    "Hockeysverige",
@@ -1612,8 +1618,8 @@
    "2026-12-26T18:03:45.000Z",
    "SHL: Matchstraff på Jack Berglund i Färjestad",
    "Aftonbladet",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/8PB8MQ/matchstraff-pa-jack-berglund",
+   "Jack Berglund fick matchstraff hemma mot Björklöven. 20-åringen satte in en tackling i ryggen på Björklövens finländare Tarmo Reunanen. Bortaspelaren stod någon meter från sargen och trycktes in i ...",
    false
   ],
   [
@@ -1724,9 +1730,7 @@
    "2026-12-25T15:40:45.000Z",
    "Speltips Förjestad - Björklöven 26/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
-   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
-   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
-   false
+   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFlTR05tV0hUcDNUUF90R3N2c2dCcF81NXo5ejJDLUloMzRvSzRJQ0U4bjBVNlB4ZndPaXptNzNRY21fdjFxYjF4cjloVnY2amtSV0FlM1U2NndUaVh4NTNPUENaSkFXVXZ1MWM3ZzE5alp5d3pJNlFSV1pNaS1kSQ?oc=5"
   ],
   [
    "2026-12-25T13:59:38.000Z",
@@ -1779,12 +1783,6 @@
    "https://hurbra.se/timra-bjorkloven-pa-tv-19-december-2026/",
    "Se Timrå–Björklöven på TV4 Sport Live 2 och TV4 Play från 17.45 den 19 december. Nedsläpp 18.00. Här är lagläget och Lövens sju raka bortaförluster.",
    false
-  ],
-  [
-   "2026-12-23T03:55:39.000Z",
-   "HV71 - IF Björklöven",
-   "TV4 Play",
-   "https://news.google.com/rss/articles/CBMiekFVX3lxTE54MmtwQ2lzZ0E5MTBCdVY3dUZfR1dyMWJRX3JvOF9VMUVaNDlpMXBiQm9GbDZ6cXpWU25tSjhuOFdhcWpURDRudkhqZm9JT0dZdmtjaEFnOXdudXRGSjc4dUJUQmJNWlAzc2d5cE1qNENtOUltT0YzWVZn?oc=5"
   ]
  ],
  "newsBlock": {
