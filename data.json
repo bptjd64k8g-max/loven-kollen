@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:15:15.542Z",
- "updatedText": "26 december 2026, kl. 16.15",
+ "updated": "2026-12-26T18:02:02.303Z",
+ "updatedText": "26 december 2026, kl. 19.02",
  "results": [
   [
    "2026-09-19",
@@ -482,12 +482,12 @@
   ],
   [
    "Skellefteå AIK",
-   24,
+   25,
    14,
    2,
    2,
-   6,
-   22,
+   7,
+   20,
    48
   ],
   [
@@ -502,33 +502,33 @@
   ],
   [
    "Brynäs IF",
-   24,
-   11,
+   25,
+   12,
    2,
    1,
    10,
-   19,
-   38
+   23,
+   41
   ],
   [
    "IF Malmö Redhawks",
-   24,
-   7,
+   25,
+   8,
    5,
    4,
    8,
-   7,
-   35
+   9,
+   38
   ],
   [
    "Luleå HF",
-   24,
-   9,
+   25,
+   10,
    1,
    5,
    9,
-   -4,
-   34
+   -2,
+   37
   ],
   [
    "Växjö Lakers HC",
@@ -562,12 +562,12 @@
   ],
   [
    "Timrå IK",
-   24,
+   25,
    8,
    3,
    2,
-   11,
-   -4,
+   12,
+   -8,
    32
   ],
   [
@@ -582,12 +582,12 @@
   ],
   [
    "Linköping HC",
-   24,
+   25,
    6,
    1,
    4,
-   13,
-   -30,
+   14,
+   -32,
    24
   ],
   [
@@ -1579,9 +1579,27 @@
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7109
+  "league": 7118
  },
  "news": [
+  [
+   "2026-12-26T16:51:53.000Z",
+   "Får chansen igen – så startar Löven",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdjZEa1dGQWtIUHo2N3hhSm5LR0hJZlNNVHZOZnBJUzZEMnVWYUpGTlRiSWVfNDlENWNGUElveWpaYW1NMkk1X2ppbndMUnQ1MFRDd3kydkZuSGtkRUVpX3hTUE1oMERtbmgyM2paeHZzLTU0Y0E?oc=5"
+  ],
+  [
+   "2026-12-26T16:39:52.000Z",
+   "Ishockey: Laguppställningar Färjestad-Björklöven – Senaste nytt från SHL",
+   "SVT Nyheter",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ2RhajRkWU5QTnBhX0VvZkRqZHFGQldPeXdZa21LV3ROeDI5c1JnYjAyaU1MN0VJWkVNUFFGMFNKRnRjM1NIVzJuY1lyRFdpTmJBWWZac2hIdm56ZmI4ZlFockpYN0pDdzRDQ2o1ZkswcHRPR1NFV1RjNk01SktRT0dONk56c2RMZUE1YzliSDU?oc=5"
+  ],
+  [
+   "2026-12-26T16:21:58.000Z",
+   "IF Björklöven - Skellefteå AIK på Lör 02 jan 07:00",
+   "TV.nu",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYmdmY2xHWkVma1pSNEg3cDNjcGtuRV9nZTBEU2F4Mko1ME1DS2JWVlBZaG5ndC1vUmxfWUFzN0RDUURkSndyd1M3V2FPbHp1dEVERl9sLWxseDd2VW1CNVNSOTNMZzVYVEZHNXpGWmVUVUE?oc=5"
+  ],
   [
    "2026-12-26T14:29:58.000Z",
    "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
@@ -1642,7 +1660,9 @@
    "2026-12-25T15:40:45.000Z",
    "Speltips Förjestad - Björklöven 26/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUFlTR05tV0hUcDNUUF90R3N2c2dCcF81NXo5ejJDLUloMzRvSzRJQ0U4bjBVNlB4ZndPaXptNzNRY21fdjFxYjF4cjloVnY2amtSV0FlM1U2NndUaVh4NTNPUENaSkFXVXZ1MWM3ZzE5alp5d3pJNlFSV1pNaS1kSQ?oc=5"
+   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
+   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
+   false
   ],
   [
    "2026-12-25T13:59:38.000Z",
@@ -1654,9 +1674,7 @@
    "2026-12-25T11:15:02.000Z",
    "IF Björklöven - Rögle BK",
    "TV4 Play",
-   "https://hurbra.se/bjorkloven-rogle-pa-tv-17-december-2026/",
-   "Se Björklöven–Rögle på TV den 17 december 2026. Nedsläpp 19.00 på TV12 och TV4 Play. Här finns sändningstid, tabelläge och lagnyheter.",
-   false
+   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YVm5NNnpuaTVOTlg4WWE5T0RHbWRHS2lUMHVYZDRmR2NiQ2NQWWZpejcyU2lYTy1uZWYwMjdIMnRvd3k0eVNUZ3RwOC0zZG4zcjl4RG1CYzRUSXdWYmVyZ3NWQWFIaERsMFhQd2dZbllkb0otWWRKeVF2SGlncHM?oc=5"
   ],
   [
    "2026-12-25T10:05:33.000Z",
@@ -1688,8 +1706,8 @@
    "2026-12-23T09:00:00.000Z",
    "Laguppställning: Timrå IK - IF Björklöven",
    "Timrå IK",
-   "https://www.gp.se/sport/formstarka-bjorkloven-tog-ny-seger-mot-timra-ik.0bf4b9f8-847f-57ee-afeb-c986e273c369",
-   "Björklöven hade sex raka förluster mot Timrå IK inför lördagens match. Dylan McLaughlin gav Timrå IK ledningen efter 7.59 med assist av William Sörbrand och Tim Barkemo. Laget ökade ledningen till 2–0 ...",
+   "https://hurbra.se/timra-bjorkloven-pa-tv-19-december-2026/",
+   "Se Timrå–Björklöven på TV4 Sport Live 2 och TV4 Play från 17.45 den 19 december. Nedsläpp 18.00. Här är lagläget och Lövens sju raka bortaförluster.",
    false
   ],
   [
@@ -1753,24 +1771,6 @@
    "Björklöven-värvningen borta resten av året",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUI3Nk9ELWk5RDlHcVJxMkxOd2ZhbWpIcDY5UmxHcExjaDZEck9ZT291dE5yQUIwalliSTFXTUxQVm9xZFgxaFNyMl9DVmYyVmFDdGk2VDdWV25TVDhnTmVJNDJ2T2dvTkZvSGY4bkJmek5KOE9qb1BURGtsYWxsMlhOY0lYNHlXNG41Uzl1VHVTd3V2N0lwOWhvVzRmMWpXU29RYVNwZFZCNXNsM2hiWA?oc=5"
-  ],
-  [
-   "2026-12-20T20:00:35.000Z",
-   "Genomgång: Så går det för spelarna som lämnade Björklöven",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmxMeDZ0dWlNWG9vSFpXaTJNRF9YQ3RFUkVNZDg3QkFzc0t2emRGX1lsVWJZMm1nN2JBY1NpSW4zMmhWR0FZencwWFVLN1hhU002S05kajVSLVJRMEFHandkeXNhdzNZRkFveExuZDBzYTQxMzR2VEJvZHdjdl9CdVRCeXZRT1QxUEJ6LTZsVHhBS2p6RWc?oc=5"
-  ],
-  [
-   "2026-12-20T19:12:10.000Z",
-   "Så går det för spelarna som lämnade Löven",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZnlHNENKelJpYWljbkU5ZU1UU1hnOXUtUndQWkh1MnR1SDFSMEM5U1E2V1VqZnFVaUs3ZG9uTXBDbnhYRG1TSHdGOVRtamlsUzVWdkNQQTFzbHZkcHlBdGtoa3gtUHZOYkZDZk1WVzhOUkM0ekowVG5aQXJzM0w5TTA1YzU1TjYtMGF6ZGJ0SFZROUhIM0V5LUFsSUtwOXVm?oc=5"
-  ],
-  [
-   "2026-12-20T17:46:25.000Z",
-   "Dubbla segrar över Björklöven",
-   "Leksands IF",
-   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95UVdJV0FxMkVWM1BzQ3NKQWl1LThCZ2s0aFlEY0N6aXI3d1RiWmRVN3R5YWNiSkZGSHQzcWFVMlhSSzBwVW5kQ3dMZVFzdkQ5d3I5aUlIUGZxNmhrT3c1ejdn?oc=5"
   ]
  ],
  "newsBlock": {
