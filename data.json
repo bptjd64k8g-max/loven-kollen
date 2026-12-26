@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T12:14:40.619Z",
- "updatedText": "26 december 2026, kl. 13.14",
+ "updated": "2026-12-26T12:17:45.770Z",
+ "updatedText": "26 december 2026, kl. 13.17",
  "results": [
   [
    "2026-09-19",
@@ -249,7 +249,10 @@
    "18:00",
    "B",
    "Färjestad BK",
-   ""
+   "",
+   {
+    "kanal": "TV4 Sport Live 3 och TV4 Play"
+   }
   ],
   [
    "2026-12-28",
@@ -1697,7 +1700,9 @@
    "2026-12-22T09:16:49.000Z",
    "Björklöven tillbaka i SHL – hockeyn skapar nya relationer i Umeå",
    "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82OWdOcUJhWjlMbGdDbzkzbEJ0N1VfaXl2Vk1oQUVoR0s2QTBfc2dxdTZ0MmxES0pxS3NsT1VqQ0tPZVA1RjNtcmM5WkJLTEZncWM3eTlhV0xsajdYeG5LUVlhdw?oc=5"
+   "https://www.expressen.se/sport/hockey/hockeyallsvenskan/bjorkloven-tillbaka-i-shl-/",
+   "25 års väntan är över. Nu är Björklöven tillbaka i SHL – och lagkapten Axel Ottosson bröt ihop. – Det här kommer jag minnas resten av livet, säger han. 2001 var senast Björklöven spelade tillhörde ...",
+   false
   ],
   [
    "2026-12-22T07:02:03.000Z",
