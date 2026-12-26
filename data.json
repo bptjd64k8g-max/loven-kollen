@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T20:07:26.737Z",
- "updatedText": "26 december 2026, kl. 21.07",
+ "updated": "2026-12-26T20:11:10.581Z",
+ "updatedText": "26 december 2026, kl. 21.11",
  "results": [
   [
    "2026-09-19",
@@ -462,13 +462,13 @@
  "table": [
   [
    "Färjestad BK",
-   24,
+   25,
    17,
-   3,
+   4,
    1,
    3,
-   49,
-   58
+   50,
+   60
   ],
   [
    "Frölunda HC",
@@ -531,6 +531,16 @@
    37
   ],
   [
+   "Rögle BK",
+   26,
+   10,
+   2,
+   2,
+   12,
+   -4,
+   36
+  ],
+  [
    "Växjö Lakers HC",
    25,
    9,
@@ -539,16 +549,6 @@
    12,
    -8,
    34
-  ],
-  [
-   "Rögle BK",
-   25,
-   9,
-   2,
-   2,
-   12,
-   -5,
-   33
   ],
   [
    "Djurgårdens IF",
@@ -572,13 +572,13 @@
   ],
   [
    "IF Björklöven",
-   24,
+   25,
    7,
    4,
-   0,
+   1,
    13,
-   -22,
-   29
+   -23,
+   30
   ],
   [
    "Linköping HC",
@@ -592,12 +592,12 @@
   ],
   [
    "HV 71",
-   24,
+   25,
    4,
    3,
    5,
-   12,
-   -24,
+   13,
+   -25,
    23
   ]
  ],
@@ -1562,7 +1562,7 @@
    ""
   ]
  },
- "statnote": "Efter 24 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
+ "statnote": "Efter 25 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
