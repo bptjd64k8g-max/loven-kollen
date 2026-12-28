@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T12:15:59.543Z",
- "updatedText": "28 december 2026, kl. 13.15",
+ "updated": "2026-12-28T18:14:40.148Z",
+ "updatedText": "28 december 2026, kl. 19.14",
  "results": [
   [
    "2026-09-19",
@@ -610,17 +610,17 @@
   [
    "Robin Kovács",
    "RW",
-   24,
-   9,
+   25,
+   10,
    4,
    12,
    -21,
-   62
+   64
   ],
   [
    "Fredrik Forsberg",
    "RW",
-   24,
+   25,
    5,
    8,
    4,
@@ -630,72 +630,82 @@
   [
    "Chris DiDomenico",
    "RW",
-   24,
+   25,
    4,
    8,
-   20,
+   22,
    -14,
-   23
+   25
   ],
   [
    "Lukas Ekeståhl-Jonsson",
    "B",
-   24,
+   25,
    3,
    9,
-   12,
-   -13,
+   14,
+   -12,
    53
   ],
   [
    "Oscar Tellström",
    "RW",
-   24,
+   25,
    6,
    5,
    2,
    -7,
-   35
-  ],
-  [
-   "Topi Niemelä",
-   "B",
-   24,
-   1,
-   8,
-   10,
-   -11,
-   36
-  ],
-  [
-   "Phil Di Giuseppe",
-   "LW",
-   24,
-   5,
-   3,
-   31,
-   -4,
-   57
+   38
   ],
   [
    "Axel Ottosson",
    "C",
-   24,
+   25,
    4,
-   4,
+   5,
    12,
-   -5,
-   21
+   -4,
+   23
+  ],
+  [
+   "Topi Niemelä",
+   "B",
+   25,
+   1,
+   8,
+   12,
+   -11,
+   38
+  ],
+  [
+   "Phil Di Giuseppe",
+   "LW",
+   25,
+   5,
+   3,
+   31,
+   -4,
+   59
   ],
   [
    "Marcus Nilsson",
    "LW",
-   18,
+   19,
    1,
    7,
    0,
    -3,
-   9
+   10
+  ],
+  [
+   "Tarmo Reunanen",
+   "B",
+   25,
+   0,
+   7,
+   0,
+   1,
+   30
   ],
   [
    "Tristen Robins",
@@ -708,19 +718,9 @@
    26
   ],
   [
-   "Tarmo Reunanen",
-   "B",
-   24,
-   0,
-   6,
-   0,
-   1,
-   29
-  ],
-  [
    "Albin Lundin",
    "C",
-   24,
+   25,
    3,
    2,
    6,
@@ -730,7 +730,7 @@
   [
    "Lenni Killinen",
    "LW",
-   24,
+   25,
    1,
    4,
    6,
@@ -740,27 +740,27 @@
   [
    "Lucas Wallmark",
    "C",
-   4,
+   5,
    2,
    2,
    0,
-   1,
-   6
+   0,
+   11
   ],
   [
    "Gustav Possler",
    "LW",
-   24,
+   25,
    1,
    3,
    0,
    -15,
-   21
+   22
   ],
   [
    "Emil Alba",
    "LW",
-   17,
+   18,
    2,
    1,
    2,
@@ -770,7 +770,7 @@
   [
    "Joel Mustonen",
    "LW",
-   24,
+   25,
    1,
    1,
    6,
@@ -780,7 +780,7 @@
   [
    "Marcus Björk",
    "B",
-   24,
+   25,
    0,
    2,
    14,
@@ -810,12 +810,12 @@
   [
    "Josiah Didier",
    "B",
-   24,
+   25,
    0,
    1,
-   16,
-   -4,
-   21
+   18,
+   -5,
+   23
   ],
   [
    "Douglas Flygt",
@@ -830,17 +830,17 @@
   [
    "Alfred Barklund",
    "B",
-   13,
+   14,
    0,
    0,
    4,
    -1,
-   3
+   4
   ],
   [
    "Linus Cronholm",
    "B",
-   24,
+   25,
    0,
    0,
    12,
@@ -851,9 +851,9 @@
  "goalies": [
   [
    "Frans Tuohimaa",
-   13,
-   "91,35",
-   "2,66"
+   14,
+   "91,86",
+   "2,53"
   ],
   [
    "Lassi Lehtinen",
@@ -864,27 +864,27 @@
  ],
  "nums": [
   [
-   "2,17",
+   "2,12",
    "mål per match",
    13
   ],
   [
-   "3,08",
+   "3,04",
    "insläppta per match",
    12
   ],
   [
-   "21,7 %",
+   "20,8 %",
    "powerplay",
    10
   ],
   [
-   "80,6 %",
+   "81,7 %",
    "boxplay",
-   6
+   4
   ],
   [
-   "90,4 %",
+   "90,6 %",
    "räddningsprocent",
    6
   ],
@@ -894,17 +894,17 @@
    12
   ],
   [
-   "32,0",
+   "32,2",
    "skott emot per match",
    14
   ],
   [
-   "9,2 %",
+   "9,0 %",
    "skotteffektivitet",
    9
   ],
   [
-   "47,7 %",
+   "48,9 %",
    "vunna tekningar",
    11
   ]
@@ -1568,7 +1568,7 @@
    ""
   ]
  },
- "statnote": "Efter 25 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,4 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 9+4.",
+ "statnote": "Efter 25 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,6 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 10+4.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1589,10 +1589,34 @@
  },
  "news": [
   [
+   "2026-12-28T17:58:36.000Z",
+   "Började bråka igen – redan på uppvärmningen",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/Oy3Klq/borjade-braka-igen-redan-pa-uppvarmningen",
+   "Då urartade ett stort bråk på uppvärmningen. Malmös Emil Sylvegård och Björklövens Chris DiDomenico skickar nog inte julkort till varandra. Senast lagen möttes hamnade de båda i luven på varandra och ...",
+   false
+  ],
+  [
+   "2026-12-28T16:42:40.000Z",
+   "Ryker ihop – redan på uppvärmningen",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xyRVRjQVVLLXFJei1pTGJrakVKX2dnY1lKTm5KMmZLMXBpbjUtM3ZKS1dlcmxibTNMMGtPV2NtdVVTcHdVbER6Q2hOcm8yWjdJeFV0ZDJUZ0RpbDZYTkRnNzBYNnA0ZFhoaGhZQXNGekVHMURBeTBJRTFOeGNGZzF5YXdSZw?oc=5"
+  ],
+  [
+   "2026-12-28T15:14:58.000Z",
+   "Analys av första halvan del 2 - Björklöven",
+   "SvenskaFans.com",
+   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
+   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
+   false
+  ],
+  [
    "2026-12-28T09:42:45.000Z",
    "Analys av första halvan del 1 - Björklöven",
    "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXI3TWQtdWJqN0dZWWY2R01FNHZCWWFIUW91c0FpU3FwTF9mbG92cEJwdUpBRGVTMm5IZm9CbE1xeV90QU5EVlhlcUFJZkp4TUU3Q1FPd2JyeXZ6aGRUQjBCTUZoY0FwUnlOdkJibzlaNXpidkZxT2hERmE2V0xUd1RiY0FoSkpkaEstWA?oc=5"
+   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
+   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
+   false
   ],
   [
    "2026-12-28T09:38:45.000Z",
@@ -1611,6 +1635,12 @@
    false
   ],
   [
+   "2026-12-28T02:48:00.000Z",
+   "Lapp på luckan inför kvällen",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORk03UXZuMEJaLWpST2E3dFFxZ3ZEZFB5WEtKbFF5UU1tV0UzV0pDT283cnJTNkhSWXh5WWREeHBaaEdrWVB4bEVTNHFZVnRyYjFjaGVDaVU2V3lTaTFxSjlCendkN0hsR3pSM1Jwcw?oc=5"
+  ],
+  [
    "2026-12-28T00:26:00.000Z",
    "Efter förlusten senast – Björklöven möter Malmö",
    "Göteborgs-Posten",
@@ -1625,18 +1655,18 @@
    "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3UmJENnNFVTFSeThHenAwRkIxNnBCQ0tNcEFOQjNRMVpCajFWVThadklVcjFYVHY3QzFqSFBRanJmUmJ2RUJUcEtUa29IX2Z6TGtkRm1fcDNhYWppellGczM0WDlMbFp5dk5lRlhHZ2ZDeHVu?oc=5"
   ],
   [
-   "2026-12-27T19:39:08.000Z",
-   "Vändningen: ”Har hittat tillbaka”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LYklNM0pKTlBNRDk3RDFKR2drSjN3SkpLNUJ6bmxVaUtJbzZUWHNrdG4tS1VablpZMVRWY29PU29BeGJ6MmNxRXRVZ2pzVmw1ZVJzTFoyck5XOU5GMEFUWWpQSFhKbEkxZVBoUUxPVGlLZjQ?oc=5"
-  ],
-  [
-   "2026-12-27T16:00:00.000Z",
+   "2026-12-27T22:44:00.000Z",
    "Linköping–Luleå på TV 28 december – tid, kanal och förutsättningar",
    "hurbra",
    "https://hurbra.se/linkoping-lulea-pa-tv-28-december-2026/",
    "Linköping–Luleå visas på TV4 Sportkanalen och TV4 Play den 28 december. Se starttid, lagbesked och hur Björklöven–Malmö påverkar tabellen.",
    false
+  ],
+  [
+   "2026-12-27T19:39:08.000Z",
+   "Vändningen: ”Har hittat tillbaka”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LYklNM0pKTlBNRDk3RDFKR2drSjN3SkpLNUJ6bmxVaUtJbzZUWHNrdG4tS1VablpZMVRWY29PU29BeGJ6MmNxRXRVZ2pzVmw1ZVJzTFoyck5XOU5GMEFUWWpQSFhKbEkxZVBoUUxPVGlLZjQ?oc=5"
   ],
   [
    "2026-12-27T12:22:42.000Z",
@@ -1645,16 +1675,16 @@
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TdWhOblZWTmpVXzZheHQyQU9oOHVpcElFRUlYbk45YmRoc1lOcmdyNlRXeEFBc3dYX2VvVWpDMnp2bFJOdGZSa1piblZpVFFtRU5NVmNueUo3R1VmQ19KTzNfanZhVFg4SG83SjcxY0VwYTZJWUNrXzhXOA?oc=5"
   ],
   [
+   "2026-12-27T11:22:22.000Z",
+   "”Går i hundranittio”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFEzNVVTbHdhUjFVV0wyaVZCUHd2Q3BSdEVIZEdKSXMzT19mdnFpSExrZ2dicm5jTTFIRE9kTFFQRnJEeXhRMUhFaE1meXhNbnZ1dlpQNXJGY1EzYm5CWnNaWlc4TkdMRVQ3dkh5Y2dHM3haNGRvS0lsWV9EV2t5ZlEwNkw2aUNudDdLRjRBR0hmMm5y?oc=5"
+  ],
+  [
    "2026-12-27T10:27:43.000Z",
    "Intensiva dagar: ”Går i hundranittio”",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjJReWcwbTI3clZWMzlPVWtEdzY2X2RVZUtWbGRtLUlwWTBHMkZDUklUTUNRVTlBUVdnUUg1aElDZFVPRGM3YjI4Z05KUDNBdmRnZ1hCdHQtdFFHRFlCaExMdEFvcTQwT2V4WjQ3d2lkTnFkUlhYV2FkVndCcHZ3VmVQbEJacXBrYVRsRjNJbTY0RXpJM2VXbHVGUXQtRGs?oc=5"
-  ],
-  [
-   "2026-12-27T10:21:58.000Z",
-   "”Går i hundranittio”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFEzNVVTbHdhUjFVV0wyaVZCUHd2Q3BSdEVIZEdKSXMzT19mdnFpSExrZ2dicm5jTTFIRE9kTFFQRnJEeXhRMUhFaE1meXhNbnZ1dlpQNXJGY1EzYm5CWnNaWlc4TkdMRVQ3dkh5Y2dHM3haNGRvS0lsWV9EV2t5ZlEwNkw2aUNudDdLRjRBR0hmMm5y?oc=5"
   ],
   [
    "2026-12-27T07:51:59.000Z",
@@ -1709,6 +1739,12 @@
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM1IySnZfaHRSMUJMMVM5ck00bkY2WGZGeGUwckNpaG5tQlN4MVJUenE3WUMyMU9NS1NoS2xXbEdyQTN0bXdZRjE3TXJpNWtHb0w0U2dxcWtNTTFIQ3ZrZVA5UWUxSXRQX0tZOGlRMngzVWdMNkx4QzBrNVVWVHJrdmMwX0VkREhacFJSYzJMcEM5djVsTUhOM2dwSGlaUnM?oc=5"
   ],
   [
+   "2026-12-26T20:21:17.000Z",
+   "Presskonferens efter Färjestad-Björklöven",
+   "Färjestad BK",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1BUzhPNUMwbXFCdVNDRUpJYlViMlpJS2VFM2FWODU1Y2ZGU2EzRkVHdjRsSXVpS0FlMjJPVXhyZkZxYVk4YVNBN3VkRWNXSHRGUGxBQzhwZmdPNHJMWmlxY0dkZw?oc=5"
+  ],
+  [
    "2026-12-26T20:20:02.000Z",
    "SHL: Höjdpunkter – Färjestad–Björklöven 26/12",
    "SVT Play",
@@ -1742,9 +1778,7 @@
    "2026-12-26T19:37:24.000Z",
    "Jack Berglund får matchstraff mot Björklöven",
    "SVT Nyheter",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
-   false
+   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZXdiYmpWTGdNRjc4Nk9DZkJ1dU44bEMyN0MxZEtoWDQ4QWUyYmdtdU9GQmxIZmlYR0NDVk9MUzJrS2VmS1VjQ1UwS1dseWZYQXpxV1lmUG9aUm5vNW1CamJYOGM5ZjMxM1YyRl9vYWV5dW9zekZCeG01T20teWlISUlfY2puRnhzYjQyOG1ZSVJSSW9tT2xJMGZEUnlZcDdCRC1WYg?oc=5"
   ],
   [
    "2026-12-26T19:20:05.000Z",
@@ -1759,40 +1793,6 @@
    "Hyllades stort – av förra hemmapubliken",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRXVsRmFpaFN3TV91WmhOVUcza2c0TUtsNnBtYUxhZklKSGRCTks4RzhlYnY2TkxWbWwxeTM5SGZ5N0cyZ1M1MkNlM2YtWDRTSEtDV3NlV1R1VU8zVHUtMTFPLW5YSUR3QW9VSUUzX3RfcGRlQXZjS0ZjcVRNQ1FnRVVhVndpVGZa?oc=5"
-  ],
-  [
-   "2026-12-26T18:32:40.000Z",
-   "Först målskytt – sedan matchstraff",
-   "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMingFBVV95cUxONlFEamxOQV9lTHhFYTF3U2VwWFNfLVA5WGVfY2puUUoyckJoWkdFNmtEUUZoSTQ1SkJmN25vSVZWRmM5dVF5cVhFTDd0Snc3QVdiTEdIN0phZmFCd2xwd0k1c0tKbUtBM3B2X2o3aTFwalZ3Q1BsNkpqeDAwT1BtWG1LelV3T2xKMFRBM1FmWks1M0lmdnVyTHJWbWpNdw?oc=5"
-  ],
-  [
-   "2026-12-26T18:03:45.000Z",
-   "SHL: Matchstraff på Jack Berglund i Färjestad",
-   "Aftonbladet",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
-   false
-  ],
-  [
-   "2026-12-26T16:51:53.000Z",
-   "Får chansen igen – så startar Löven",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdjZEa1dGQWtIUHo2N3hhSm5LR0hJZlNNVHZOZnBJUzZEMnVWYUpGTlRiSWVfNDlENWNGUElveWpaYW1NMkk1X2ppbndMUnQ1MFRDd3kydkZuSGtkRUVpX3hTUE1oMERtbmgyM2paeHZzLTU0Y0E?oc=5"
-  ],
-  [
-   "2026-12-26T16:39:52.000Z",
-   "Ishockey: Laguppställningar Färjestad-Björklöven – Senaste nytt från SHL",
-   "SVT Nyheter",
-   "https://www.svt.se/sport/ishockey/shl-2026-2027?inlagg=fad5589fb9bb5d19ac868cee8db720c9",
-   "SHL-säsongen 2026/27 – här får du senaste nytt från svenska hockeyligan. MÅÅÅÅL! Timrå spräcker nollan i bottenmötet! Jättejubel efter McLaughlins mål. För er som inte får nog av hockey och har missat ...",
-   false
-  ],
-  [
-   "2026-12-26T16:21:58.000Z",
-   "IF Björklöven - Skellefteå AIK på Lör 02 jan 07:00",
-   "TV.nu",
-   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYmdmY2xHWkVma1pSNEg3cDNjcGtuRV9nZTBEU2F4Mko1ME1DS2JWVlBZaG5ndC1vUmxfWUFzN0RDUURkSndyd1M3V2FPbHp1dEVERl9sLWxseDd2VW1CNVNSOTNMZzVYVEZHNXpGWmVUVUE?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1881,6 +1881,196 @@
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblBNbGZ4TkVrWlNIYXMza2k3MkJaSjZYa21KMjVxZUMtSVYwZGRVNEpZNi02UEdFcVU4d2lhNVRQajlhN0V3WWVRVHNMRUl6LVRUeVA5Qm9ZQVlUamdsOEtGMjZGQTJMajhrcXpBSC0zUEdsaFJsbVBFdjI1SXJXX21wMmdUTjgxYUJwUFdEMEt2d1B4Wnc2akZZSEJVeUZnejBiOWlR?oc=5",
    "https://www.nsd.se/sport/ishockey/artikel/forlust-for-kalix-mot-bjorkloven/j825oepj",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ETkJIaFhxUnlpSmVuaFZIZll0UnduRWdmbEszcUhlNnYzOEt4UTBjVzV4X0I3Z0M4YjJXOGhBMkp3cVJFV0t4eUhTdzJTY1B6Zm9LVGQxQnRZU05ydzZSdUw0SQ?oc=5"
+  ]
+ },
+ "lineup": {
+  "date": "2026-12-28",
+  "opp": "IF Malmö Redhawks",
+  "groups": [
+   {
+    "label": "Målvakter",
+    "p": [
+     [
+      30,
+      "Lassi Lehtinen",
+      1,
+      ""
+     ],
+     [
+      50,
+      "Frans Tuohimaa",
+      0,
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "Femma 1",
+    "p": [
+     [
+      7,
+      "Topi Niemelä",
+      0,
+      "F"
+     ],
+     [
+      16,
+      "Lukas Ekeståhl-Jonsson",
+      0,
+      "F"
+     ],
+     [
+      91,
+      "Oscar Tellström",
+      0,
+      "B"
+     ],
+     [
+      32,
+      "Lucas Wallmark",
+      0,
+      "B"
+     ],
+     [
+      86,
+      "Robin Kovács",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 2",
+    "p": [
+     [
+      44,
+      "Josiah Didier",
+      1,
+      "F"
+     ],
+     [
+      57,
+      "Alfred Barklund",
+      0,
+      "F"
+     ],
+     [
+      56,
+      "Fredrik Forsberg",
+      0,
+      "B"
+     ],
+     [
+      88,
+      "Chris DiDomenico",
+      0,
+      "B"
+     ],
+     [
+      34,
+      "Phil Di Giuseppe",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 3",
+    "p": [
+     [
+      47,
+      "Marcus Björk",
+      0,
+      "F"
+     ],
+     [
+      24,
+      "Linus Cronholm",
+      1,
+      "F"
+     ],
+     [
+      71,
+      "Gustav Possler",
+      0,
+      "B"
+     ],
+     [
+      18,
+      "Axel Ottosson",
+      0,
+      "B"
+     ],
+     [
+      10,
+      "Marcus Nilsson",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 4",
+    "p": [
+     [
+      64,
+      "Anton Malmström",
+      0,
+      "F"
+     ],
+     [
+      37,
+      "Lenni Killinen",
+      1,
+      "B"
+     ],
+     [
+      33,
+      "Albin Lundin",
+      1,
+      "B"
+     ],
+     [
+      28,
+      "Emil Alba",
+      1,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Reserver",
+    "p": [
+     [
+      39,
+      "Joel Mustonen",
+      0,
+      ""
+     ]
+    ]
+   }
+  ],
+  "out": [
+   [
+    11,
+    "Tarmo Reunanen",
+    "osäker (smäll mot Färjestad)"
+   ],
+   [
+    77,
+    "Philip Hemmyr",
+    "utlånad till Östersund"
+   ],
+   [
+    93,
+    "Tristen Robins",
+    "lämnat klubben"
+   ],
+   [
+    14,
+    "Douglas Flygt",
+    ""
+   ]
   ]
  }
 }
