@@ -259,10 +259,11 @@
    "19:00",
    "H",
    "IF Malmö Redhawks",
-   "",
+   "Startmålvakt ej klar. Reunanen osäker efter smällen mot Färjestad.",
    {
     "kanal": "TV4 Sport Live 3 och TV4 Play",
-    "start": "18:45"
+    "start": "18:45",
+    "biljetter": "Slutsålt"
    }
   ],
   [
@@ -1248,7 +1249,8 @@
    ],
    [
     11,
-    "Tarmo Reunanen"
+    "Tarmo Reunanen",
+    "osäker (smäll mot Färjestad)"
    ],
    [
     16,
