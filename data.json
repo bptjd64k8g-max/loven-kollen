@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T06:14:41.030Z",
- "updatedText": "28 december 2026, kl. 07.14",
+ "updated": "2026-12-28T11:11:15.448Z",
+ "updatedText": "28 december 2026, kl. 12.11",
  "results": [
   [
    "2026-09-19",
@@ -259,7 +259,11 @@
    "19:00",
    "H",
    "IF Malmö Redhawks",
-   ""
+   "",
+   {
+    "kanal": "TV4 Sport Live 3 och TV4 Play",
+    "start": "18:45"
+   }
   ],
   [
    "2026-12-30",
@@ -1583,6 +1587,36 @@
  },
  "news": [
   [
+   "2026-12-28T09:42:45.000Z",
+   "Analys av första halvan del 1 - Björklöven",
+   "SvenskaFans.com",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXI3TWQtdWJqN0dZWWY2R01FNHZCWWFIUW91c0FpU3FwTF9mbG92cEJwdUpBRGVTMm5IZm9CbE1xeV90QU5EVlhlcUFJZkp4TUU3Q1FPd2JyeXZ6aGRUQjBCTUZoY0FwUnlOdkJibzlaNXpidkZxT2hERmE2V0xUd1RiY0FoSkpkaEstWA?oc=5"
+  ],
+  [
+   "2026-12-28T09:38:45.000Z",
+   "Var kan man se Björklöven – Malmö Redhawks? TV-kanal, streaming och tid",
+   "news.bet365.com",
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
+  ],
+  [
+   "2026-12-28T08:13:26.000Z",
+   "Björklöven – Malmö på TV i kväll – tid, kanal och odds",
+   "TVmatchen.nu",
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
+  ],
+  [
+   "2026-12-28T00:26:00.000Z",
+   "Efter förlusten senast – Björklöven möter Malmö",
+   "Göteborgs-Posten",
+   "https://www.gp.se/sport/efter-forlusten-senast-bjorkloven-moter-malmo.a035376f-4c9e-503d-9173-84b93e6f23e9",
+   "I kommande matcher möter Björklöven Skellefteå AIK (hemma) 30 december, Luleå (borta) 2 januari och Örebro Hockey (hemma) 5 januari i SHL. Malmö spelar mot Växjö (hemma) 30 december, Djurgården (borta ...",
+   false
+  ],
+  [
    "2026-12-27T23:28:06.000Z",
    "Inför Halmstad-Troja",
    "SvenskaFans.com",
@@ -1595,18 +1629,24 @@
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LYklNM0pKTlBNRDk3RDFKR2drSjN3SkpLNUJ6bmxVaUtJbzZUWHNrdG4tS1VablpZMVRWY29PU29BeGJ6MmNxRXRVZ2pzVmw1ZVJzTFoyck5XOU5GMEFUWWpQSFhKbEkxZVBoUUxPVGlLZjQ?oc=5"
   ],
   [
-   "2026-12-27T12:22:42.000Z",
-   "Speltips Björklöven - Malmö 28/12 | Rekar, Betting Tips & Speltips",
-   "Rekatochklart",
-   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
-   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
+   "2026-12-27T16:00:00.000Z",
+   "Linköping–Luleå på TV 28 december – tid, kanal och förutsättningar",
+   "hurbra",
+   "https://hurbra.se/linkoping-lulea-pa-tv-28-december-2026/",
+   "Linköping–Luleå visas på TV4 Sportkanalen och TV4 Play den 28 december. Se starttid, lagbesked och hur Björklöven–Malmö påverkar tabellen.",
    false
   ],
   [
-   "2026-12-27T10:27:43.000Z",
+   "2026-12-27T12:22:42.000Z",
+   "Speltips Björklöven - Malmö 28/12 | Rekar, Betting Tips & Speltips",
+   "Rekatochklart",
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TdWhOblZWTmpVXzZheHQyQU9oOHVpcElFRUlYbk45YmRoc1lOcmdyNlRXeEFBc3dYX2VvVWpDMnp2bFJOdGZSa1piblZpVFFtRU5NVmNueUo3R1VmQ19KTzNfanZhVFg4SG83SjcxY0VwYTZJWUNrXzhXOA?oc=5"
+  ],
+  [
+   "2026-12-27T10:21:58.000Z",
    "Intensiva dagar: ”Går i hundranittio”",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjJReWcwbTI3clZWMzlPVWtEdzY2X2RVZUtWbGRtLUlwWTBHMkZDUklUTUNRVTlBUVdnUUg1aElDZFVPRGM3YjI4Z05KUDNBdmRnZ1hCdHQtdFFHRFlCaExMdEFvcTQwT2V4WjQ3d2lkTnFkUlhYV2FkVndCcHZ3VmVQbEJacXBrYVRsRjNJbTY0RXpJM2VXbHVGUXQtRGs?oc=5"
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFEzNVVTbHdhUjFVV0wyaVZCUHd2Q3BSdEVIZEdKSXMzT19mdnFpSExrZ2dicm5jTTFIRE9kTFFQRnJEeXhRMUhFaE1meXhNbnZ1dlpQNXJGY1EzYm5CWnNaWlc4TkdMRVQ3dkh5Y2dHM3haNGRvS0lsWV9EV2t5ZlEwNkw2aUNudDdLRjRBR0hmMm5y?oc=5"
   ],
   [
    "2026-12-27T10:21:58.000Z",
@@ -1644,7 +1684,9 @@
    "2026-12-26T22:51:59.000Z",
    "IF Björklöven - Malmö Redhawks",
    "TV4 Play",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOR05Obm9nVEpiWUpzX3NKc244YmgwdzEtNlozZHdQVDVJbG1OeUFMN2JIa3JqYnhQN3hHZlpjNWprVjlfcXRPM1hYQ1ZzMTFSMm1iSXZyaE0zazZ5cmpoMTZTMDVWNGRqY3JSenpJNGtiVFl5T2lmcGE3eG9yRXZVT3NiZk9aT00?oc=5"
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
   ],
   [
    "2026-12-26T21:54:35.000Z",
@@ -1684,9 +1726,7 @@
    "2026-12-26T19:48:41.000Z",
    "Strafförlust för Björklöven mot Färjestad",
    "Björklöven",
-   "https://hurbra.se/farjestad-bjorkloven-pa-tv-26-december-2026/",
-   "Färjestad–Björklöven visas på TV4 Sport Live 3 och TV4 Play den 26 december klockan 18.00. Se hemma- och bortafacit, skadeläge och JVM-frånvaro.",
-   false
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FUnJIUmNlMVU3YXYzeUowN0VtV3VVZ1hFaVRGOTVGd0Y4QndMQk8weXEwMzl3Mnhkam1peXl2clRzMkNrcXF4RVo4bUhULW9jLUhjcUxvLW9wMFEwa0RYVk5ISQ?oc=5"
   ],
   [
    "2026-12-26T19:40:47.000Z",
@@ -1731,6 +1771,12 @@
    false
   ],
   [
+   "2026-12-26T16:51:53.000Z",
+   "Får chansen igen – så startar Löven",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GdjZEa1dGQWtIUHo2N3hhSm5LR0hJZlNNVHZOZnBJUzZEMnVWYUpGTlRiSWVfNDlENWNGUElveWpaYW1NMkk1X2ppbndMUnQ1MFRDd3kydkZuSGtkRUVpX3hTUE1oMERtbmgyM2paeHZzLTU0Y0E?oc=5"
+  ],
+  [
    "2026-12-26T16:39:52.000Z",
    "Ishockey: Laguppställningar Färjestad-Björklöven – Senaste nytt från SHL",
    "SVT Nyheter",
@@ -1743,50 +1789,6 @@
    "IF Björklöven - Skellefteå AIK på Lör 02 jan 07:00",
    "TV.nu",
    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KYmdmY2xHWkVma1pSNEg3cDNjcGtuRV9nZTBEU2F4Mko1ME1DS2JWVlBZaG5ndC1vUmxfWUFzN0RDUURkSndyd1M3V2FPbHp1dEVERl9sLWxseDd2VW1CNVNSOTNMZzVYVEZHNXpGWmVUVUE?oc=5"
-  ],
-  [
-   "2026-12-26T11:57:24.000Z",
-   "SHL, Björklöven - Skellefteå på onsdag 19:00",
-   "TV.nu",
-   "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MMGt4bzNNZnBGemJKY0ZycjAwS1dHTmlZdldsaTBJVUhLVkdoYU1mbFNuTGZldEFFTjBLTnVycVlZUGRwZHJoMVBSUE1uNDA?oc=5"
-  ],
-  [
-   "2026-12-26T11:28:00.000Z",
-   "Matchstraff för Jack Berglund",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/matchstraff-for-jack-berglund-mot-bjorkloven-farjestad-aLtY89I67yHK/",
-   "Jack Berglund blev målskytt för Färjestad i den första perioden mot Björklöven. I den andra fick han matchstraff för en boarding. Jack Berglund är fortsatt het i SHL. Mot IF Björklöven kom mål nummer ...",
-   false
-  ],
-  [
-   "2026-12-26T11:18:00.000Z",
-   "Jack Berglund målskytt och fick matchstraff",
-   "Expressen",
-   "https://www.expressen.se/sport/hockey/shl/jack-berglund-aker-ut-far-matchstraff/",
-   "Jack Berglund öppnade målskyttet mot Björklöven. Sen åkte han på ett matchstraff. Han petade in en retur och såg till att Färjestad tog ledningen i början av den första perioden. Det blev Jack ...",
-   false
-  ],
-  [
-   "2026-12-26T11:18:00.000Z",
-   "Jack Berglund åker ut – får matchstraff",
-   "Expressen",
-   "https://www.expressen.se/sport/hockey/shl/jack-berglund-aker-ut-far-matchstraff/",
-   "Jack Berglund öppnade målskyttet mot Björklöven. Sen åkte han på ett matchstraff. Han petade in en retur och såg till att Färjestad tog ledningen i början av den första perioden. Det blev Jack ...",
-   false
-  ],
-  [
-   "2026-12-26T10:03:00.000Z",
-   "Matchstraff på Jack Berglund",
-   "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/8PB8MQ/matchstraff-pa-jack-berglund",
-   "Jack Berglund fick matchstraff hemma mot Björklöven. 20-åringen satte in en tackling i ryggen på Björklövens finländare Tarmo Reunanen. Bortaspelaren stod någon meter från sargen och trycktes in i ...",
-   false
-  ],
-  [
-   "2026-12-26T08:57:21.000Z",
-   "Var kan man se Färjestad – Björklöven? TV-kanal, streaming och tid",
-   "news.bet365.com",
-   "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaUZPWEpVS1BMQWRBUUhOcHhWa19Lb0k5Q1ViZlJReEpDX0t5bC1XUkVmNzRBek96clF2MjlNdXlvLTQwSkVjNmlnLVJlYXNLRUN2OE13SUNOREtCdXgybkV3SHExcGxUbXh2V0NidDVyR2R6SDJpOFJYa0lOQjJUOEMtbmRMbVBvZEpDZTRFTTYzaHViamZDclZjSkJld0NGcS1JTDNUUmdEektqQTcxOGowU1Z3RXM?oc=5"
   ]
  ],
  "newsBlock": {
