@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T21:30:22.123Z",
- "updatedText": "28 december 2026, kl. 22.30",
+ "updated": "2026-12-29T03:54:10.889Z",
+ "updatedText": "29 december 2026, kl. 04.54",
  "results": [
   [
    "2026-09-19",
@@ -909,6 +909,14 @@
  ],
  "feed": [
   [
+   "2026-12-28",
+   "besked",
+   "Bogren: ”Det stör mig enormt mycket”",
+   "",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRWENxOUI3c0RfSElPZkh0YUJXdXhRSWtSdEUtTVF2cEtXbHh0Nnp0Mjkxc3VlSS0tbS0yRGlBS05TQnN5MnpmakRPVlJXNmhKTTdubElranNMLUdqYmUydE1SUmwwRHRpS01xOWNkeWNOSm5kWmRr?oc=5"
+  ],
+  [
    "2026-12-20",
    "besked",
    "Tränaren: ”Propaganda för damhockeyn”",
@@ -1219,14 +1227,6 @@
    "",
    "rakapuckar.com",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcFUzbTNvYzFmZnFjbGJONGNYeHZnQjhUMHFRa0tOdF80bXE3SldJME4ySHpJalF1c0tkSVhyMG5mUTVOazEyLXNmNDNfRTcwQ05QT1dYZ3pPSV9maUlvUFJBV05zOWtIOTNWSVNBZ2Z6V0lSaUFkTTZEZnFiYm5wV1lCc0dlLVlBSzkwUA?oc=5"
-  ],
-  [
-   "2026-11-25",
-   "besked",
-   "Bogren inför HV71: \"Vi behöver vara jobbiga att möta\"",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oOG9fczFSYUZvVnhjMUlWX2RMVG1wLUxaeThyNnhDbFZEbm9ocHBQVmtPMW5oNy1lU3R4MTZjSkh6bloyb2FfdlZNY1hlekQ0cE1uQUxHUy1BdHp0SnJDT3ZZaw?oc=5"
   ]
  ],
  "roster": {
@@ -1587,6 +1587,36 @@
  },
  "news": [
   [
+   "2026-12-29T01:26:35.000Z",
+   "Analys: ”Misstag som blir väldigt kostsamma”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yb1Q2cmhSS0gzQV96MjA5TjNRTGJHaUNzQVZrZU5icGw4SGJ0dlVydGdDaGxZaHVNU3dpVk42d050c3N4NjdmSTdsVkYtZ0E5c2k3V0ozYzl3Vi1odDR6V0dQNEhKZ1A1QUdGbjY0Uk5nQjhWUE5tSQ?oc=5"
+  ],
+  [
+   "2026-12-28T23:12:06.000Z",
+   "Ryker ihop – redan på uppvärmningen",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2xyRVRjQVVLLXFJei1pTGJrakVKX2dnY1lKTm5KMmZLMXBpbjUtM3ZKS1dlcmxibTNMMGtPV2NtdVVTcHdVbER6Q2hOcm8yWjdJeFV0ZDJUZ0RpbDZYTkRnNzBYNnA0ZFhoaGhZQXNGekVHMURBeTBJRTFOeGNGZzF5YXdSZw?oc=5"
+  ],
+  [
+   "2026-12-28T22:01:51.000Z",
+   "Träffades av puck i huvudet: ”Börjar bli ganska van”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeld0cG83X0dWd01sWHByaHRRUXdaVmZ3azVLM2ltRDR2Mi1uazJMNDN0MVIwQ2lQMXpta3FOVVkzLTBYdlJlWDNXTHUzUndTaTcxV1BLU1gxcWtDeXI4ckEwaDcwcjN3di1KT0doRTgxWFpPaWNGbERTZG5SVFJwQWhGN1FqYzRLX0xlRg?oc=5"
+  ],
+  [
+   "2026-12-28T21:39:41.000Z",
+   "Björklöven föll med 3-5 på hemmaplan mot Malmö",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IMEtwU3NKc1Rod2lUUEVnX2hXLTJmRmFnNTZnZ2tJSmQ4MGFWNzJTQkp1UFptZGJNcVUyamF3bU5lNXF5QXFpMGUzbjU3V3F5bjBHeFBmcnRHa3I3TkxDR1ZSaw?oc=5"
+  ],
+  [
+   "2026-12-28T21:12:48.000Z",
+   "Bogren: ”Det stör mig enormt mycket”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRWENxOUI3c0RfSElPZkh0YUJXdXhRSWtSdEUtTVF2cEtXbHh0Nnp0Mjkxc3VlSS0tbS0yRGlBS05TQnN5MnpmakRPVlJXNmhKTTdubElranNMLUdqYmUydE1SUmwwRHRpS01xOWNkeWNOSm5kWmRr?oc=5"
+  ],
+  [
    "2026-12-28T21:11:44.000Z",
    "SHL: Höjdpunkter – Björklöven–Malmö 28/12",
    "SVT Play",
@@ -1598,19 +1628,23 @@
    "2026-12-28T21:10:33.000Z",
    "Slarv fällde Löven",
    "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DTExkMFJFdHE4aWlrdEZoTHNUZlhWZE5NbTVndGt1eGZSWE84OHF6amlWaENiVVZvemZrcnlSeElNTHJNUTgzVHNDYTh2T2paQjRZYWF0UFRlLXZF?oc=5"
+   "https://www.svenskafans.com/ishockey/xxxx-704519",
+   "Ikväll var det dags för match 26 och därmed halvtid i SHL 2026/27. Det blev en målrik historia där Malmö kunde dra nytta av slarv i hemmalaget och säkra trepoängaren ...",
+   false
   ],
   [
-   "2026-12-28T21:02:04.000Z",
+   "2026-12-28T21:02:21.000Z",
    "Vinner stökig match – efter storbråk och matchstraff",
    "Hockeysverige",
    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMm9OeVZLTmZnX29HQWFPeFA2eDlKU21SNmZ0ZXlHbmNnc3BEVkRHR1d5ejNGQlVKa2xyd0ttM3Rsc1VRck9DMGExX2hKMkpCNmZGeFdaTmg0RTc1N01nNjVmZWMtM2VRcEdyTnU0MDAwdWhOVk9SaC1tQkxsSVB6cnJZV1NwbWJWZnVHbFBfalNrTjVfOXB3cV9aN215WExDdE1jc1ltY0xLdERUN2plYThXVkhBVWVZYmJKcjZqSQ?oc=5"
   ],
   [
-   "2026-12-28T20:37:19.000Z",
-   "Analys: ”Misstag som blir väldigt kostsamma”",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdWZfLVp1V2lNR19CN296dXlhWXA4azFxRmduVk1wbVEwdklnZ0tDUDdqZWpYeHRFNnNVeEZwc0w0SjNaelY4OXRWbkV2bExZQnJOa3ptelF1TFFDSUdZUkJhVm56ZkdmbU1ERWZMOEsybW9fbHowMHhTZEpKekhEeGxENA?oc=5"
+   "2026-12-28T21:00:31.000Z",
+   "PRESSKONFERENS: BJÖRKLÖVEN - MALMÖ REDHAWKS | 28 DECEMBER",
+   "Björklöven",
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
   ],
   [
    "2026-12-28T20:34:35.000Z",
@@ -1619,32 +1653,16 @@
    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmdjY3E0dGM2WEswZUJXVXpYT3M1cG1jNGJEMk9GMzY3blZEd3VWbDMydFNGS0ZDNDNHcmNsZlk0ZnhrOFpFTXVQcXpES09uZE5CVDZiUGFXUEthNkRQUHVSbWx1TEt1VHJZNGw1MVpSVDV5M2g4NEVSbHFvRmdjbV9jXzNBbGJlWS1XVUhDbDA?oc=5"
   ],
   [
-   "2026-12-28T18:11:51.000Z",
-   "Ryker ihop – redan på uppvärmningen",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODlNbm1hWHZQYzFNcHp6TE1FcGN0em1GTF9ESC1qclVkNS1VMXFpeTBYTkRxR0d0R1NGemprc1ZINzN4azROWWhXdGliY292dy1nY2xCQlMyNzlIWW1uRUJ2bWFVZHpoQmVEZXBmbHNEZmYwYnM5cEZyTG5MMXNVTjVaNVZ1UWZKWW42Z1FfMDE?oc=5"
-  ],
-  [
    "2026-12-28T17:58:36.000Z",
    "Började bråka igen – redan på uppvärmningen",
    "Aftonbladet",
-   "https://www.aftonbladet.se/sportbladet/hockey/a/Oy3Klq/borjade-braka-igen-redan-pa-uppvarmningen",
-   "Matchen mellan Björklöven och Malmö hade inte ens börjat. Då urartade ett stort bråk på uppvärmningen mellan Emil Sylvegård och Chris DiDomenico. – Han patrullerar rödlinjen som om han vore en slagskä ...",
-   false
+   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0tZMU1fT2VYNUlVQVJrbk5HTHBQMkVHdzFEWVZaT05BQ0ZuVXpjSnNMTFRWejc1WWg0a19heGhfdGJUcWJRQl85aFNqYVFKRW5CYXhzWmk1UUtXR0xVbDhOZlBldWMzSS1JWHBQZERvblFtSHBrdEhiQlBVamdNbnQzNWJGLWY1NlozYzFIR3JFVzZNS0RQX0tqa0c?oc=5"
   ],
   [
-   "2026-12-28T15:53:32.000Z",
+   "2026-12-28T10:12:14.000Z",
    "Lapp på luckan inför kvällen",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ORk03UXZuMEJaLWpST2E3dFFxZ3ZEZFB5WEtKbFF5UU1tV0UzV0pDT283cnJTNkhSWXh5WWREeHBaaEdrWVB4bEVTNHFZVnRyYjFjaGVDaVU2V3lTaTFxSjlCendkN0hsR3pSM1Jwcw?oc=5"
-  ],
-  [
-   "2026-12-28T15:14:58.000Z",
-   "Analys av första halvan del 2 - Björklöven",
-   "SvenskaFans.com",
-   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
-   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
-   false
+   "Västerbotten | Folkbladet",
+   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xaF9JTy00WFYwM1hXeGRVR203VEEwdnNmNGZYTXNlNHJlMm1ZOHZkelhtTjVZM0t1XzI3N0tMN3RKRkRId09laXhTaG5LN041cnBsQndzaUozQnREMzVSdFkzcWZLeUNYbXpPNHU4RmI3d1F4enBxTEV3?oc=5"
   ],
   [
    "2026-12-28T10:12:14.000Z",
@@ -1656,9 +1674,7 @@
    "2026-12-28T09:42:45.000Z",
    "Analys av första halvan del 1 - Björklöven",
    "SvenskaFans.com",
-   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
-   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
-   false
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXI3TWQtdWJqN0dZWWY2R01FNHZCWWFIUW91c0FpU3FwTF9mbG92cEJwdUpBRGVTMm5IZm9CbE1xeV90QU5EVlhlcUFJZkp4TUU3Q1FPd2JyeXZ6aGRUQjBCTUZoY0FwUnlOdkJibzlaNXpidkZxT2hERmE2V0xUd1RiY0FoSkpkaEstWA?oc=5"
   ],
   [
    "2026-12-28T09:38:45.000Z",
@@ -1670,8 +1686,36 @@
   ],
   [
    "2026-12-28T08:13:26.000Z",
+   "Björklöven - Malmö på TV 28 december - tid och odds",
+   "TVmatchen.nu",
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
+  ],
+  [
+   "2026-12-28T08:13:26.000Z",
    "Björklöven – Malmö på TV i kväll – tid, kanal och odds",
    "TVmatchen.nu",
+   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
+   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
+   false
+  ],
+  [
+   "2026-12-28T03:44:35.000Z",
+   "Landslagsbacken efter tuffa matchen – mot gamla laget",
+   "Hockeynews",
+   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUotODhnWm5LMndPVjhOcVJsLThNdms1cnhQUHlUT0ptcF95X2dGNmVJZExHcWxiZEs1dmxKd1VpRVEzZFVYVDh5a3lBcmtYRVMxQUpyUlRSaVZNSXZQZHVuR1J1Tk1qczJ1b1RYOFM3MUw3bjE4TGhrTEFZOGlQMThMdFJCQWEw?oc=5"
+  ],
+  [
+   "2026-12-28T03:13:32.000Z",
+   "Analys av första halvan del 2 - Björklöven",
+   "SvenskaFans.com",
+   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXdieTZKVEE3WERna24tRFdwcVVrRHp6UWVrWXdfY19zZVdlQUlVdEl3Z0RRMHBLb09Rd1REMU5NZW50aklzdjJ0RkZYWkJYSFp1T1pWcy1vRHpmaGRWd25iYjZjV1hncEJfZUJIVEluZ040OXIzcHNnaDAwVlBZblZ4Q180LW5GSmkxUg?oc=5"
+  ],
+  [
+   "2026-12-28T02:39:38.000Z",
+   "IF Björklöven 3–5 Malmö Redhawks – SHL",
+   "Hockeynews",
    "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
    "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
    false
@@ -1730,9 +1774,7 @@
    "2026-12-27T12:22:42.000Z",
    "Speltips Björklöven - Malmö 28/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
-   "https://www.rekatochklart.com/speltips/ishockey/forjestad-bjorkloven-69989/",
-   "Speltips Förjestad - Björklöven. Gratis rekar och betting tips på SHL. Sveriges bästa tipsexperter, odds och bonusar för ishockey hos Rekatochklart.",
-   false
+   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TdWhOblZWTmpVXzZheHQyQU9oOHVpcElFRUlYbk45YmRoc1lOcmdyNlRXeEFBc3dYX2VvVWpDMnp2bFJOdGZSa1piblZpVFFtRU5NVmNueUo3R1VmQ19KTzNfanZhVFg4SG83SjcxY0VwYTZJWUNrXzhXOA?oc=5"
   ],
   [
    "2026-12-27T11:22:22.000Z",
@@ -1745,52 +1787,6 @@
    "Intensiva dagar: ”Går i hundranittio”",
    "Västerbotten | Folkbladet",
    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjJReWcwbTI3clZWMzlPVWtEdzY2X2RVZUtWbGRtLUlwWTBHMkZDUklUTUNRVTlBUVdnUUg1aElDZFVPRGM3YjI4Z05KUDNBdmRnZ1hCdHQtdFFHRFlCaExMdEFvcTQwT2V4WjQ3d2lkTnFkUlhYV2FkVndCcHZ3VmVQbEJacXBrYVRsRjNJbTY0RXpJM2VXbHVGUXQtRGs?oc=5"
-  ],
-  [
-   "2026-12-27T08:39:29.000Z",
-   "En SHL/event-arena för Umeå och Björklöven",
-   "MittSkifte",
-   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWE5GWURkWjRLYlJCUF9IdGptS1ZhV2RGd3U2cHZvTmV5UTM3TGJlRTlOVVpZS0RLVllIalNndm5zV1dXRVhnUWppVy1tRWxTVXNIVk15Z1VnU3ZSemxsTkFBLVpJQ3BXbVFWN1ZvNnBxSE42bWZLSVIxVXQyUkVaUQ?oc=5"
-  ],
-  [
-   "2026-12-27T07:51:59.000Z",
-   "Intensivt: ”Går i hundranittio”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFEzNVVTbHdhUjFVV0wyaVZCUHd2Q3BSdEVIZEdKSXMzT19mdnFpSExrZ2dicm5jTTFIRE9kTFFQRnJEeXhRMUhFaE1meXhNbnZ1dlpQNXJGY1EzYm5CWnNaWlc4TkdMRVQ3dkh5Y2dHM3haNGRvS0lsWV9EV2t5ZlEwNkw2aUNudDdLRjRBR0hmMm5y?oc=5"
-  ],
-  [
-   "2026-12-27T04:30:00.000Z",
-   "IF Björklöven - Skellefteå AIK på torsdag 14:30",
-   "TV.nu",
-   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kRFEyUENBdEZuc2EycndFY3R1Yk0zRzQtcXhCaUpFdTgzaXJVNnNzNV8yQjdwcVVmbElkT1ZiSjNWNnNUamk3UXpVd2NScTFFZ1hfRUxFaFc?oc=5"
-  ],
-  [
-   "2026-12-27T03:28:00.000Z",
-   "Jack Berglund stängs av i två matcher efter tacklingen mot Björklöven",
-   "hurbra",
-   "https://hurbra.se/jack-berglund-avstangd-27-december-2026/",
-   "Jack Berglund missar Rögle och Linköping efter tacklingen på Tarmo Reunanen. Så motiverar disciplinnämnden straffet och då kan han spela igen.",
-   false
-  ],
-  [
-   "2026-12-26T22:51:59.000Z",
-   "IF Björklöven - Malmö Redhawks",
-   "TV4 Play",
-   "https://hurbra.se/bjorkloven-malmo-pa-tv-28-december-2026/",
-   "Se Björklöven–Malmö på TV4 Sport Live 3 och TV4 Play den 28 december. Nedsläpp 19.00 i Umeå. Här är tabelläget, lagnyheterna och Malmös bortafacit.",
-   false
-  ],
-  [
-   "2026-12-26T21:54:35.000Z",
-   "Tvingades lämna efter satsningen",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRl9Vdk1kVHdjNlktU05LaU5ienMwanhXVVNBLVlIMWlTRHh6Y3VRQlFpVEFyeGFnc1FiSHlTQnhmbFYzLWRlLUF2RWZPNWpXUS1QcWhNRGd4T1dsRUJVbVhqeElhaFA2U05HY0QtaHo1QXpyMXZCV3k0LXc3elprRS1FNHRMS1U?oc=5"
-  ],
-  [
-   "2026-12-26T21:14:29.000Z",
-   "Poäng mot succélaget: ”Ändå nöjd”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWVVM1ljLWxlc0xIdzBTbEJOcGptenc2bENKVHN4eEtjY2pCOTNMcXpOVkNobzBfMVVMdzlTX1pKSUtKX2lWM1lPTTQ1OWVySk43YTJiUGpLQ0VRaFZUSWpvZENWbWpDXzNtdlkxdlM1bGtIN0U1c3JLTzlSUXdScEN5S2tjX012WUE?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1878,197 +1874,8 @@
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOE1yeVhHQThGcjNTNC13WnJpYkVOLUREUUw0YmpNRFZqNmNCOWhIbFpmMVhwUU53M3F2VEVRXzFrUGZWelFNTVMwelBRa2tuNlctTGp0WlZfOFJEeUNLaExyb0FuVTM3RG9BNXdXakVtRW5oTmF0Q1o3MmJkb2l5a2dLYw?oc=5",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblBNbGZ4TkVrWlNIYXMza2k3MkJaSjZYa21KMjVxZUMtSVYwZGRVNEpZNi02UEdFcVU4d2lhNVRQajlhN0V3WWVRVHNMRUl6LVRUeVA5Qm9ZQVlUamdsOEtGMjZGQTJMajhrcXpBSC0zUEdsaFJsbVBFdjI1SXJXX21wMmdUTjgxYUJwUFdEMEt2d1B4Wnc2akZZSEJVeUZnejBiOWlR?oc=5",
    "https://www.nsd.se/sport/ishockey/artikel/forlust-for-kalix-mot-bjorkloven/j825oepj",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ETkJIaFhxUnlpSmVuaFZIZll0UnduRWdmbEszcUhlNnYzOEt4UTBjVzV4X0I3Z0M4YjJXOGhBMkp3cVJFV0t4eUhTdzJTY1B6Zm9LVGQxQnRZU05ydzZSdUw0SQ?oc=5"
-  ]
- },
- "lineup": {
-  "date": "2026-12-28",
-  "opp": "IF Malmö Redhawks",
-  "groups": [
-   {
-    "label": "Målvakter",
-    "p": [
-     [
-      30,
-      "Lassi Lehtinen",
-      1,
-      ""
-     ],
-     [
-      50,
-      "Frans Tuohimaa",
-      0,
-      ""
-     ]
-    ]
-   },
-   {
-    "label": "Femma 1",
-    "p": [
-     [
-      7,
-      "Topi Niemelä",
-      0,
-      "F"
-     ],
-     [
-      16,
-      "Lukas Ekeståhl-Jonsson",
-      0,
-      "F"
-     ],
-     [
-      91,
-      "Oscar Tellström",
-      0,
-      "B"
-     ],
-     [
-      32,
-      "Lucas Wallmark",
-      0,
-      "B"
-     ],
-     [
-      86,
-      "Robin Kovács",
-      0,
-      "B"
-     ]
-    ]
-   },
-   {
-    "label": "Femma 2",
-    "p": [
-     [
-      44,
-      "Josiah Didier",
-      1,
-      "F"
-     ],
-     [
-      57,
-      "Alfred Barklund",
-      0,
-      "F"
-     ],
-     [
-      56,
-      "Fredrik Forsberg",
-      0,
-      "B"
-     ],
-     [
-      88,
-      "Chris DiDomenico",
-      0,
-      "B"
-     ],
-     [
-      34,
-      "Phil Di Giuseppe",
-      0,
-      "B"
-     ]
-    ]
-   },
-   {
-    "label": "Femma 3",
-    "p": [
-     [
-      47,
-      "Marcus Björk",
-      0,
-      "F"
-     ],
-     [
-      24,
-      "Linus Cronholm",
-      1,
-      "F"
-     ],
-     [
-      71,
-      "Gustav Possler",
-      0,
-      "B"
-     ],
-     [
-      18,
-      "Axel Ottosson",
-      0,
-      "B"
-     ],
-     [
-      10,
-      "Marcus Nilsson",
-      0,
-      "B"
-     ]
-    ]
-   },
-   {
-    "label": "Femma 4",
-    "p": [
-     [
-      64,
-      "Anton Malmström",
-      0,
-      "F"
-     ],
-     [
-      37,
-      "Lenni Killinen",
-      1,
-      "B"
-     ],
-     [
-      33,
-      "Albin Lundin",
-      1,
-      "B"
-     ],
-     [
-      28,
-      "Emil Alba",
-      1,
-      "B"
-     ]
-    ]
-   },
-   {
-    "label": "Reserver",
-    "p": [
-     [
-      39,
-      "Joel Mustonen",
-      0,
-      ""
-     ]
-    ]
-   }
-  ],
-  "out": [
-   [
-    11,
-    "Tarmo Reunanen",
-    "osäker (smäll mot Färjestad)"
-   ],
-   [
-    77,
-    "Philip Hemmyr",
-    "utlånad till Östersund"
-   ],
-   [
-    93,
-    "Tristen Robins",
-    "lämnat klubben"
-   ],
-   [
-    14,
-    "Douglas Flygt",
-    ""
-   ]
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ETkJIaFhxUnlpSmVuaFZIZll0UnduRWdmbEszcUhlNnYzOEt4UTBjVzV4X0I3Z0M4YjJXOGhBMkp3cVJFV0t4eUhTdzJTY1B6Zm9LVGQxQnRZU05ydzZSdUw0SQ?oc=5",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10bjZfeUV1SjAxamdYb21xdFl5dUp0SEJxRE5fZjVoVHdDVUFIX1AyQWpHS0NtV3J0TUJJOVNqRWhpY3AyU3BIZzF5cmhnZ1VfREcwQ2o2QWdRaTdUaGNQTXRISQ?oc=5"
   ]
  }
 }
