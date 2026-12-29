@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T03:54:10.889Z",
- "updatedText": "29 december 2026, kl. 04.54",
+ "updated": "2026-12-29T11:47:13.465Z",
+ "updatedText": "29 december 2026, kl. 12.47",
  "results": [
   [
    "2026-09-19",
@@ -269,7 +269,11 @@
    "19:00",
    "H",
    "Skellefteå AIK",
-   ""
+   "",
+   {
+    "kanal": "TV4 Sport Live 1 och TV4 Play",
+    "start": "18:45"
+   }
   ],
   [
    "2027-01-02",
@@ -1587,6 +1591,18 @@
  },
  "news": [
   [
+   "2026-12-29T10:33:42.000Z",
+   "Live: Stjärnan saknades på träningen",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WeEJTaHRFamlacFp3bWxKaXY4cFNfcHpMdG52YkZsUEltQmJLeFRjTkd5aTZlTUdWbm55MUV2RE5Nd09aQmFNN0VVRm9idDFoclAwdnBISm8yUUNsTll6Zzc4S0FrcFo4UmY5UThja1lGb1AzSnc?oc=5"
+  ],
+  [
+   "2026-12-29T08:33:13.000Z",
+   "Björklöven jagar första derbysegern mot Skellefteå på onsdag",
+   "Sveriges Radio",
+   "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJiQTVnT3VNbmRoRUw3SUlBcjBHVjdLaWI0V08yNWEtWFU4LVRUdmZYZkVtWEZGRmppaTJUVjA0Z2lXZGtUM2N5TmxLaDVvMVNsdUl4SkdiWGo4eDlYcV9nQ1M4VjlQWExMbGU4OGc2dGpLYmszQ2FacGo3b3FLUW0wUHhZcjFhOFpTVm4xWXRQc21sYVJ6Z0RWM1ZXUQ?oc=5"
+  ],
+  [
    "2026-12-29T01:26:35.000Z",
    "Analys: ”Misstag som blir väldigt kostsamma”",
    "Västerbottens-Kuriren",
@@ -1628,9 +1644,7 @@
    "2026-12-28T21:10:33.000Z",
    "Slarv fällde Löven",
    "SvenskaFans.com",
-   "https://www.svenskafans.com/ishockey/xxxx-704519",
-   "Ikväll var det dags för match 26 och därmed halvtid i SHL 2026/27. Det blev en målrik historia där Malmö kunde dra nytta av slarv i hemmalaget och säkra trepoängaren ...",
-   false
+   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DTExkMFJFdHE4aWlrdEZoTHNUZlhWZE5NbTVndGt1eGZSWE84OHF6amlWaENiVVZvemZrcnlSeElNTHJNUTgzVHNDYTh2T2paQjRZYWF0UFRlLXZF?oc=5"
   ],
   [
    "2026-12-28T21:02:21.000Z",
@@ -1656,7 +1670,17 @@
    "2026-12-28T17:58:36.000Z",
    "Började bråka igen – redan på uppvärmningen",
    "Aftonbladet",
-   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0tZMU1fT2VYNUlVQVJrbk5HTHBQMkVHdzFEWVZaT05BQ0ZuVXpjSnNMTFRWejc1WWg0a19heGhfdGJUcWJRQl85aFNqYVFKRW5CYXhzWmk1UUtXR0xVbDhOZlBldWMzSS1JWHBQZERvblFtSHBrdEhiQlBVamdNbnQzNWJGLWY1NlozYzFIR3JFVzZNS0RQX0tqa0c?oc=5"
+   "https://www.aftonbladet.se/sportbladet/hockey/a/Oy3Klq/borjade-braka-igen-redan-pa-uppvarmningen",
+   "Matchen mellan Björklöven och Malmö hade inte ens börjat. Då urartade ett stort bråk på uppvärmningen mellan Emil Sylvegård och Chris DiDomenico. – Han patrullerar rödlinjen som om han vore en slagskä ...",
+   false
+  ],
+  [
+   "2026-12-28T14:01:00.000Z",
+   "Sylvegård i centrum – storbråk och målskytt mot Björklöven",
+   "Hockeysverige",
+   "https://hockeysverige.se/shl/emil-sylvegard-malskytt-stort-brak-malmo-bjorkloven-barton-matchstraff-wallmark-aNiYd7O3bppw/",
+   "Det blev en stökig match i Umeå med ett stort bråk på uppvärmningen samt ett matchstraff. Sedan kunde Malmö vinna med 5–3 sedan Emil Sylvegård återigen blivit målskytt mot Björklöven.",
+   false
   ],
   [
    "2026-12-28T10:12:14.000Z",
@@ -1674,7 +1698,9 @@
    "2026-12-28T09:42:45.000Z",
    "Analys av första halvan del 1 - Björklöven",
    "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXI3TWQtdWJqN0dZWWY2R01FNHZCWWFIUW91c0FpU3FwTF9mbG92cEJwdUpBRGVTMm5IZm9CbE1xeV90QU5EVlhlcUFJZkp4TUU3Q1FPd2JyeXZ6aGRUQjBCTUZoY0FwUnlOdkJibzlaNXpidkZxT2hERmE2V0xUd1RiY0FoSkpkaEstWA?oc=5"
+   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
+   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
+   false
   ],
   [
    "2026-12-28T09:38:45.000Z",
@@ -1710,7 +1736,9 @@
    "2026-12-28T03:13:32.000Z",
    "Analys av första halvan del 2 - Björklöven",
    "SvenskaFans.com",
-   "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOXdieTZKVEE3WERna24tRFdwcVVrRHp6UWVrWXdfY19zZVdlQUlVdEl3Z0RRMHBLb09Rd1REMU5NZW50aklzdjJ0RkZYWkJYSFp1T1pWcy1vRHpmaGRWd25iYjZjV1hncEJfZUJIVEluZ040OXIzcHNnaDAwVlBZblZ4Q180LW5GSmkxUg?oc=5"
+   "https://www.svenskafans.com/ishockey/analys-av-forsta-halvan-del-2-bjorkloven-704512",
+   "I den första artikeln som publicerades i morse var fokus på de mer övergripande siffrorna för att så smått ta ner de på enskilda spelare och dess betydelse för de olika delarna av säsongen. I den här ...",
+   false
   ],
   [
    "2026-12-28T02:39:38.000Z",
@@ -1734,14 +1762,6 @@
    "Göteborgs-Posten",
    "https://www.gp.se/sport/efter-forlusten-senast-bjorkloven-moter-malmo.a035376f-4c9e-503d-9173-84b93e6f23e9",
    "I kommande matcher möter Björklöven Skellefteå AIK (hemma) 30 december, Luleå (borta) 2 januari och Örebro Hockey (hemma) 5 januari i SHL. Malmö spelar mot Växjö (hemma) 30 december, Djurgården (borta ...",
-   false
-  ],
-  [
-   "2026-12-28T00:01:00.000Z",
-   "Sylvegård i centrum – storbråk och målskytt mot Björklöven",
-   "Hockeysverige",
-   "https://hockeysverige.se/shl/emil-sylvegard-malskytt-stort-brak-malmo-bjorkloven-barton-matchstraff-wallmark-aNiYd7O3bppw/",
-   "Det blev en stökig match i Umeå med ett stort bråk på uppvärmningen samt ett matchstraff. Sedan kunde Malmö vinna med 5–3 sedan Emil Sylvegård återigen blivit målskytt mot Björklöven.",
    false
   ],
   [
@@ -1775,18 +1795,6 @@
    "Speltips Björklöven - Malmö 28/12 | Rekar, Betting Tips & Speltips",
    "Rekatochklart",
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TdWhOblZWTmpVXzZheHQyQU9oOHVpcElFRUlYbk45YmRoc1lOcmdyNlRXeEFBc3dYX2VvVWpDMnp2bFJOdGZSa1piblZpVFFtRU5NVmNueUo3R1VmQ19KTzNfanZhVFg4SG83SjcxY0VwYTZJWUNrXzhXOA?oc=5"
-  ],
-  [
-   "2026-12-27T11:22:22.000Z",
-   "”Går i hundranittio”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFEzNVVTbHdhUjFVV0wyaVZCUHd2Q3BSdEVIZEdKSXMzT19mdnFpSExrZ2dicm5jTTFIRE9kTFFQRnJEeXhRMUhFaE1meXhNbnZ1dlpQNXJGY1EzYm5CWnNaWlc4TkdMRVQ3dkh5Y2dHM3haNGRvS0lsWV9EV2t5ZlEwNkw2aUNudDdLRjRBR0hmMm5y?oc=5"
-  ],
-  [
-   "2026-12-27T10:27:43.000Z",
-   "Intensiva dagar: ”Går i hundranittio”",
-   "Västerbotten | Folkbladet",
-   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSjJReWcwbTI3clZWMzlPVWtEdzY2X2RVZUtWbGRtLUlwWTBHMkZDUklUTUNRVTlBUVdnUUg1aElDZFVPRGM3YjI4Z05KUDNBdmRnZ1hCdHQtdFFHRFlCaExMdEFvcTQwT2V4WjQ3d2lkTnFkUlhYV2FkVndCcHZ3VmVQbEJacXBrYVRsRjNJbTY0RXpJM2VXbHVGUXQtRGs?oc=5"
   ]
  ],
  "newsBlock": {
