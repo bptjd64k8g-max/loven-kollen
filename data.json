@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T20:50:41.146Z",
- "updatedText": "30 december 2026, kl. 21.50",
+ "updated": "2026-12-30T20:53:49.817Z",
+ "updatedText": "30 december 2026, kl. 21.53",
  "results": [
   [
    "2026-09-19",
@@ -930,18 +930,18 @@
   [
    "2026-12-30",
    "skada",
-   "Björklövens smäll - Wallmark skadad",
-   "",
-   "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDl4X2ZUaF9LZWhhQ2Q5eER6Q3N1dXBnMlZSdWNSVUk3Nlhfc3d4MTYwQzh0MF80ektmaUQ1Uk5CYXRfcEZuWEJGcnBzaTRKX1JVS29CN2lBZ3JaTFB2SVByMnZZZ0JxQ3IxRndBakJpQ296b0lFOHd1ekloS0k2Qll3?oc=5"
-  ],
-  [
-   "2026-12-30",
-   "skada",
    "Wallmark skadad",
    "Björklöven räknar med ett par veckor utan Lucas Wallmark. Chris DiDomenico tar över i förstakedjan. Här är matcherna Wallmark riskerar att missa.",
    "Björklöven",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
+  ],
+  [
+   "2026-12-30",
+   "skada",
+   "Björklövens smäll - Wallmark skadad",
+   "",
+   "Hockeysverige",
+   "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdDl4X2ZUaF9LZWhhQ2Q5eER6Q3N1dXBnMlZSdWNSVUk3Nlhfc3d4MTYwQzh0MF80ektmaUQ1Uk5CYXRfcEZuWEJGcnBzaTRKX1JVS29CN2lBZ3JaTFB2SVByMnZZZ0JxQ3IxRndBakJpQ296b0lFOHd1ekloS0k2Qll3?oc=5"
   ],
   [
    "2026-12-30",
@@ -1616,14 +1616,6 @@
    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekhhZ28yRktpVWJfM2VfNXJMbDhNTWhFbGhHVVN5OUp3VDlqWlJ3dTN2QkFDWFBsb09xZWVYRWk5cFROY3JKYk54SGhlenhmYVppbjhaeURBbk9BRmZPeVVYbmFLTHdrUzFzN1Q0b25YaTUtR0hycnlNQ3EwTVZSdjJmaWk?oc=5"
   ],
   [
-   "2026-12-30T18:47:03.000Z",
-   "Sektionen töms mellan Björklöven-Skellefteå",
-   "Expressen",
-   "https://www.expressen.se/sport/hockey/shl/sektionen-toms-mellan-bjorkloven-skelleftea/",
-   "Matchen hann inte starta i Umeå. Men bortalagets sektion tvingades till tömning. Anledningen var pyrotektiska pjäser från Skellefteåklacken.",
-   false
-  ],
-  [
    "2026-12-30T18:35:40.000Z",
    "IF Björklöven - Skellefteå AIK på TV4 Play ikväll 18:45",
    "TV.nu",
@@ -1697,6 +1689,14 @@
    "hurbra",
    "https://hurbra.se/bjorkloven-skelleftea-speltips-30-december-2026/",
    "Björklöven har vunnit tre av fyra hemma i december. Vi jämför derbyresultat, form och odds inför mötet med Skellefteå och väljer tvåan till 1,60.",
+   false
+  ],
+  [
+   "2026-12-30T11:00:00.000Z",
+   "Sektionen töms mellan Björklöven-Skellefteå",
+   "Expressen",
+   "https://www.expressen.se/sport/hockey/shl/sektionen-toms-mellan-bjorkloven-skelleftea/",
+   "Matchen hann inte starta i Umeå. Men bortalagets sektion tvingades till tömning. Anledningen var pyrotektiska pjäser från Skellefteåklacken.",
    false
   ],
   [
@@ -1790,7 +1790,8 @@
    "katy mckennas",
    "oliwer sjostrom",
    "iris grini",
-   "alex kristiansson"
+   "alex kristiansson",
+   "hjalmar nilsen"
   ],
   "links": [
    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MQ0JUd2NETk5SQ2dDYThSMS0tNTRpQVN2SHcwM3gtLVlsclB6MHRHek02RW5hQzBCeWRJckR3Y0x0RTZVNEU3cUhHZDdVTmQ5U2MxeTJpTE1vVTBfZE1mWHpZVlpNYVVEUTgwRVJ0ODlQajFhVEVVa3lFTQ?oc=5",
@@ -1870,7 +1871,8 @@
    "https://www.nsd.se/sport/ishockey/artikel/forlust-for-kalix-mot-bjorkloven/j825oepj",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ETkJIaFhxUnlpSmVuaFZIZll0UnduRWdmbEszcUhlNnYzOEt4UTBjVzV4X0I3Z0M4YjJXOGhBMkp3cVJFV0t4eUhTdzJTY1B6Zm9LVGQxQnRZU05ydzZSdUw0SQ?oc=5",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10bjZfeUV1SjAxamdYb21xdFl5dUp0SEJxRE5fZjVoVHdDVUFIX1AyQWpHS0NtV3J0TUJJOVNqRWhpY3AyU3BIZzF5cmhnZ1VfREcwQ2o2QWdRaTdUaGNQTXRISQ?oc=5",
-   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1Q2YTREWk1mYWptQU9aSms5VnQ4cGxWMGxNTUt2MUgwUjBRMHZtU1M5SnBhRDFRVzFkYWt5SlM4eWdkNG8wLWVkVm9uZ0dwS0p5UkFnNkVjQzBITVZEaGZzMEs3OTNCSmNueEJlMk43eUlrVVlqaVp3bHl0ZDNpUVFxOA?oc=5"
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1Q2YTREWk1mYWptQU9aSms5VnQ4cGxWMGxNTUt2MUgwUjBRMHZtU1M5SnBhRDFRVzFkYWt5SlM4eWdkNG8wLWVkVm9uZ0dwS0p5UkFnNkVjQzBITVZEaGZzMEs3OTNCSmNueEJlMk43eUlrVVlqaVp3bHl0ZDNpUVFxOA?oc=5",
+   "https://hurbra.se/hjalmar-nilsen-shl-debut-30-december-2026/"
   ]
  },
  "lineup": {
