@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T20:31:52.959Z",
- "updatedText": "30 december 2026, kl. 21.31",
+ "updated": "2026-12-30T20:35:01.505Z",
+ "updatedText": "30 december 2026, kl. 21.35",
  "results": [
   [
    "2026-09-19",
@@ -261,20 +261,19 @@
    false,
    5400,
    "19:00"
+  ],
+  [
+   "2026-12-30",
+   "H",
+   "Skellefteå AIK",
+   1,
+   4,
+   false,
+   5400,
+   "19:00"
   ]
  ],
  "upcoming": [
-  [
-   "2026-12-30",
-   "19:00",
-   "H",
-   "Skellefteå AIK",
-   "",
-   {
-    "kanal": "TV4 Sport Live 1 och TV4 Play",
-    "start": "18:45"
-   }
-  ],
   [
    "2027-01-02",
    "15:15",
@@ -1582,12 +1581,12 @@
   "uppställning": "ok"
  },
  "attendance": {
-  "avg": 5285,
-  "games": 14,
+  "avg": 5292,
+  "games": 15,
   "rank": 12,
   "of": 14,
   "max": 5400,
-  "league": 7160
+  "league": 7158
  },
  "news": [
   [
@@ -1603,6 +1602,12 @@
    "https://hurbra.se/lucas-wallmark-skadad-bjorkloven-december-2026/",
    "Björklöven räknar med ett par veckor utan Lucas Wallmark. Chris DiDomenico tar över i förstakedjan. Här är matcherna Wallmark riskerar att missa.",
    false
+  ],
+  [
+   "2026-12-30T19:17:05.000Z",
+   "”Hur bra klarar sig Löven utan honom?”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekhhZ28yRktpVWJfM2VfNXJMbDhNTWhFbGhHVVN5OUp3VDlqWlJ3dTN2QkFDWFBsb09xZWVYRWk5cFROY3JKYk54SGhlenhmYVppbjhaeURBbk9BRmZPeVVYbmFLTHdrUzFzN1Q0b25YaTUtR0hycnlNQ3EwTVZSdjJmaWk?oc=5"
   ],
   [
    "2026-12-30T18:47:03.000Z",
@@ -1776,12 +1781,6 @@
   [
    "2026-12-29T14:53:30.000Z",
    "Live: Stjärnan saknas efter smällen",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WeEJTaHRFamlacFp3bWxKaXY4cFNfcHpMdG52YkZsUEltQmJLeFRjTkd5aTZlTUdWbm55MUV2RE5Nd09aQmFNN0VVRm9idDFoclAwdnBISm8yUUNsTll6Zzc4S0FrcFo4UmY5UThja1lGb1AzSnc?oc=5"
-  ],
-  [
-   "2026-12-29T14:53:30.000Z",
-   "Live: Stjärnan saknades på träningen",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WeEJTaHRFamlacFp3bWxKaXY4cFNfcHpMdG52YkZsUEltQmJLeFRjTkd5aTZlTUdWbm55MUV2RE5Nd09aQmFNN0VVRm9idDFoclAwdnBISm8yUUNsTll6Zzc4S0FrcFo4UmY5UThja1lGb1AzSnc?oc=5"
   ]
