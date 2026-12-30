@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:09:30.250Z",
- "updatedText": "30 december 2026, kl. 22.09",
+ "updated": "2026-12-30T21:12:39.213Z",
+ "updatedText": "30 december 2026, kl. 22.12",
  "results": [
   [
    "2026-09-19",
@@ -468,23 +468,23 @@
  "table": [
   [
    "Färjestad BK",
-   26,
-   17,
+   27,
+   18,
    4,
    2,
    3,
-   49,
-   61
+   52,
+   64
   ],
   [
    "Skellefteå AIK",
-   26,
-   15,
+   27,
+   16,
    2,
    2,
    7,
-   23,
-   51
+   26,
+   54
   ],
   [
    "Frölunda HC",
@@ -498,43 +498,43 @@
   ],
   [
    "Örebro HK",
-   26,
+   27,
    13,
    2,
    3,
-   8,
-   -5,
+   9,
+   -8,
    46
   ],
   [
    "Brynäs IF",
-   26,
+   27,
    13,
    2,
-   1,
+   2,
    10,
-   24,
-   44
+   23,
+   45
   ],
   [
    "IF Malmö Redhawks",
-   26,
-   9,
+   27,
+   10,
    5,
    4,
    8,
-   11,
-   41
+   15,
+   44
   ],
   [
    "Luleå HF",
-   26,
-   11,
+   27,
+   12,
    1,
    5,
    9,
-   1,
-   40
+   3,
+   43
   ],
   [
    "Rögle BK",
@@ -548,63 +548,63 @@
   ],
   [
    "Djurgårdens IF",
-   26,
+   27,
    9,
-   3,
+   4,
    3,
    11,
-   -14,
-   36
+   -13,
+   38
   ],
   [
    "Växjö Lakers HC",
-   26,
+   27,
    9,
    3,
    1,
-   13,
-   -9,
+   14,
+   -13,
    34
   ],
   [
    "Timrå IK",
-   26,
+   27,
    8,
    3,
    2,
-   13,
-   -11,
+   14,
+   -13,
    32
   ],
   [
    "IF Björklöven",
-   26,
+   27,
    7,
    4,
    1,
-   14,
-   -25,
+   15,
+   -28,
    30
   ],
   [
-   "Linköping HC",
-   26,
-   6,
-   1,
-   4,
-   15,
-   -35,
-   24
-  ],
-  [
    "HV 71",
-   26,
-   4,
+   27,
+   5,
    3,
    5,
    14,
-   -29,
-   23
+   -26,
+   26
+  ],
+  [
+   "Linköping HC",
+   27,
+   6,
+   1,
+   4,
+   16,
+   -38,
+   24
   ]
  ],
  "players": [
@@ -1569,7 +1569,7 @@
    ""
   ]
  },
- "statnote": "Efter 26 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 11+4.",
+ "statnote": "Efter 27 omgångar. Björklöven är 13:a i SHL på gjorda mål per match och 12:a på insläppta, med 90,3 % i räddningsprocent. Poängbäst i laget är Robin Kovács med 11+4.",
  "sources": {
   "tabell": "ok",
   "schema": "ok",
@@ -1589,6 +1589,12 @@
   "league": 7158
  },
  "news": [
+  [
+   "2026-12-30T21:09:12.000Z",
+   "Ännu en förlust mot de svartgula",
+   "SvenskaFans.com",
+   "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2gyVERUOHBoNUNLakMzVTRGbVgtSlNWX1NRTzJ0QkVGZnVrOXE4a1IwS2ZwSG5HcGdqS2tRQy1TZ2NtR2RMOUVvM3MxMHU0NGRibjZyYjRiRlZIN0lVRHlVVjNYUTJrMzBkLUFzelhaR1VTakV2Sm9WMXBGMXg2QTZkeGs?oc=5"
+  ],
   [
    "2026-12-30T21:06:18.000Z",
    "Förklarar hånet: ”Blir förbannad”",
@@ -1775,12 +1781,6 @@
    "BIK avslutade 2026 som vinnare",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYjg3eks1MnBlc3hoMnoyT3FaVWtadUpoa0hRYlJmNzNyYXFfSW9MRXVvMlYybE5lR2lYd0RHY21DenRtSWpQYWMzQ0pPN1l3REdsemxxV003VndKN1pTUG9wX2Y2MVI5LVBrQnNVREVXbkpEN3hJWGd3Rm4zWDBaWXFn?oc=5"
-  ],
-  [
-   "2026-12-29T20:46:09.000Z",
-   "Se alla höjdpunkter från Björklöven-Skellefteå",
-   "Aftonbladet TV",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzhKclJXOXZuVGVyRUlfeWI3ZkV1dDUtczJFc21QVk14NTRwTUo0NFo0UEVHVWV4UUp4QWV4OWhsWU9EVDdnU1pTa1ZpRGVudWhIeVdfMEVkd2JoV0ZDVE5HaGlyV05IeXNZSnBGbXpDSWVIVFp3c015M0lfMDJFMmpDdDdvcmhCc0h4Q0EtOUVSQQ?oc=5"
   ]
  ],
  "newsBlock": {
