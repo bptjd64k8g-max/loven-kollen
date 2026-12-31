@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T12:14:31.319Z",
- "updatedText": "31 december 2026, kl. 13.14",
+ "updated": "2026-12-31T16:43:31.743Z",
+ "updatedText": "31 december 2026, kl. 17.43",
  "results": [
   [
    "2026-09-19",
@@ -930,14 +930,6 @@
   [
    "2026-12-30",
    "skada",
-   "Wallmark skadad",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
-  ],
-  [
-   "2026-12-30",
-   "skada",
    "Björklövens smäll - Wallmark skadad",
    "",
    "Hockeysverige",
@@ -958,6 +950,14 @@
    "",
    "Norran",
    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTlUxbGxabUhpdXZ1OU9xd05PNGpwbXZ5MUdFWVlGTS10UG8xdk14TzdyZkY3N0pjUXFaYWRfSXNuTGZpODJwVzdJTUZBSV9iWWlNSDFBNTlLaF9yVDR2UC0wOEJMQ19oZUttTmVOVDdFdnRCV2F3MXRHcFNDd1loTTM5cmxvN25kemJpdHZJdFpfNzRoUjYzRHdxLUppSlJYZEtHTnd3?oc=5"
+  ],
+  [
+   "2026-12-28",
+   "skada",
+   "Wallmark skadad",
+   "",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
   ],
   [
    "2026-12-28",
@@ -1596,12 +1596,6 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW10b3JRSDVILWVfZHgwRnVKT3gyR0phS1FMaElMT2pKeFRxWmlaeVphTWhuS2hlUkhnX1YyZnJNa3pidFl0ZlJiVWc5bGJQeHFVR1JXcVNXRXBZYTJvSGJlRVo5YlFRZ0h5QzdaSHQwTDFSQmJPa1ZfS1VlVDhkMjktcllEY3NMb2dyM2tpSXg2UmZuMkphaQ?oc=5"
   ],
   [
-   "2026-12-31T09:29:24.000Z",
-   "Sundström: ”Björklöven har nacksvingats in i en oviss framtid”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzFrOEM0SWVTeDlZTnItUUx2NTRBelJyVVFlaEMwYmVCQlVncUQyTlBxWUVBZ0FLN0xTdnhIQXVCeUdpMkI5UEpPaVB1c25fb3hLZ1FEUjRMYVN1Z21HbUxtR2FUYms3Undlb0hQUWZTSURZNVRSazNLUDZON3UxTmxiRU95dVVaWGgtczgwS3NtSk9ZMUZCTnpn?oc=5"
-  ],
-  [
    "2026-12-30T22:04:17.000Z",
    "Ishockey: Strauss Mann rök ihop med Björklöven-fansen: ”Gay-gester”",
    "SVT Nyheter",
@@ -1637,9 +1631,7 @@
    "2026-12-30T21:42:07.000Z",
    "Matchen försenad - klacken töms",
    "Hockeysverige",
-   "https://hockeysverige.se/shl/matchen-forsenad-klacken-toms-aYbGr0n4G1VB/",
-   "Björklöven gästas av Skellefteå i ett glödhett rivalmöte. Då sköts matchstarten upp på grund av pyroteknik. Skellefteå-klacken töms på supportrar. Foto: TV4/skärmklipp IF Björklöven tar emot för andra ...",
-   false
+   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kdzBTazNkNTFxYzkzLTZLQ0hPbmZnU0hGbE8zd3BvYkhxZFV3YVF4SUVTQlFPSHJyVFJUOXZCUXptWG1ybWxIRjYxTjBZaHc5bkVmOVN6eFdCaFI1NHZhTy1sUk1abXA4cm56ZEZEaHVOUFV3Yi1MZk9Xd2g?oc=5"
   ],
   [
    "2026-12-30T21:39:00.000Z",
@@ -1661,16 +1653,15 @@
   ],
   [
    "2026-12-30T21:15:15.000Z",
-   "Björklöven–Skellefteå 30/12",
-   "SVT Nyheter",
-   "https://www.expressen.se/sport/hockey/shl/sektionen-toms-mellan-bjorkloven-skelleftea/",
-   "Matchen hann inte starta i Umeå. Men bortalagets sektion tvingades till tömning. Anledningen var pyrotektiska pjäser från Skellefteåklacken.",
-   false
+   "SHL: Höjdpunkter – Björklöven–Skellefteå 30/12",
+   "SVT Play",
+   "https://www.sportal.se/speltips/bjorkloven-skelleftea-20261230/",
+   "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ],
   [
    "2026-12-30T21:15:15.000Z",
-   "SHL: Höjdpunkter – Björklöven–Skellefteå 30/12",
-   "SVT Play",
+   "Björklöven–Skellefteå 30/12",
+   "SVT Nyheter",
    "https://www.expressen.se/sport/hockey/shl/sektionen-toms-mellan-bjorkloven-skelleftea/",
    "Matchen hann inte starta i Umeå. Men bortalagets sektion tvingades till tömning. Anledningen var pyrotektiska pjäser från Skellefteåklacken.",
    false
@@ -1700,12 +1691,17 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzhKclJXOXZuVGVyRUlfeWI3ZkV1dDUtczJFc21QVk14NTRwTUo0NFo0UEVHVWV4UUp4QWV4OWhsWU9EVDdnU1pTa1ZpRGVudWhIeVdfMEVkd2JoV0ZDVE5HaGlyV05IeXNZSnBGbXpDSWVIVFp3c015M0lfMDJFMmpDdDdvcmhCc0h4Q0EtOUVSQQ?oc=5"
   ],
   [
+   "2026-12-30T20:40:42.000Z",
+   "Björklöven föll hemma mot Skellefteå",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DMkJTN2dsSmg2QWVOcldNc3dlRkF1WGV5ZVo2ZUQ4VW5qQVROblFqLVBuYTZuamk5bnNseWRtRkNJLUZkQ2pIQUM0WkdmOHdOUmFTcmZCVHhXMEFjcVdwQXM2VQ?oc=5"
+  ],
+  [
    "2026-12-30T20:38:26.000Z",
    "Skellefteå segrade mot Björklöven i SHL",
    "Skellefteå AIK",
-   "https://www.expressen.se/sport/hockey/shl/sektionen-toms-mellan-bjorkloven-skelleftea/",
-   "Matchen hann inte starta i Umeå. Men bortalagets sektion tvingades till tömning. Anledningen var pyrotektiska pjäser från Skellefteåklacken.",
-   false
+   "https://www.sportal.se/speltips/bjorkloven-skelleftea-20261230/",
+   "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ],
   [
    "2026-12-30T20:38:07.000Z",
@@ -1764,12 +1760,6 @@
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBjRnNqbC1RcUFfNjN5aFhiMnFxSl9ocGg4c294ckdNX1VNVUJEX2NVTm9FdzVRV1YxOXBlSzkwby1jMXFTOGx5RkFfUDR4U2VRemttdm8xOVBEQlFyOEk3NFRqVDVSWkJUbnI3WXZ3VUNwSmtFdFlobHlWWjNoQUN3S1VWZlJRRC1SOTBMRFMzODhfZ1o4?oc=5"
   ],
   [
-   "2026-12-30T19:24:29.000Z",
-   "Wallmark skadad",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
-  ],
-  [
    "2026-12-30T19:17:05.000Z",
    "”Hur bra klarar sig Löven utan honom?”",
    "Västerbottens-Kuriren",
@@ -1780,6 +1770,14 @@
    "Skellefteåklacken tömdes – Björklövens match försenades",
    "Hockeyresultat.se",
    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSU9mWTBLdGw4THN0UnMxVmlyX0QtT2w0ckZFTG1oMThfMkk0NGZKVlU5UXhYekUwa1YzT1Y5QkU0b0g0dzA5aEw0cmJXeEJqdk1ucWVnZndjd1drZUhRZ0xZTG1mdUxTX0VxV2JaQjJBVmhJWGRSNWtwWnlycGlyTElENVROUmM?oc=5"
+  ],
+  [
+   "2026-12-30T18:54:01.000Z",
+   "Nätade sju sekunder in i debuten – mot värsta rivalen",
+   "Aftonbladet",
+   "https://www.aftonbladet.se/sportbladet/hockey/a/KLp0QE/natade-sju-sekunder-in-i-debuten-mot-varsta-rivalen",
+   "Hjalmar Nilsén, 18, hade varit på SHL-is i sju sekunder. Då satte han dit debutmålet – mot värsta rivalen. – Det är häftigt att få göra det mot Löven, säger målskytten till TV4.",
+   false
   ]
  ],
  "newsBlock": {
