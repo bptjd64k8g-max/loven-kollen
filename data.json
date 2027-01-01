@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T06:14:39.256Z",
- "updatedText": "1 januari 2027, kl. 07.14",
+ "updated": "2027-01-01T10:18:24.759Z",
+ "updatedText": "1 januari 2027, kl. 11.18",
  "results": [
   [
    "2026-09-19",
@@ -1724,6 +1724,12 @@
    "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzhKclJXOXZuVGVyRUlfeWI3ZkV1dDUtczJFc21QVk14NTRwTUo0NFo0UEVHVWV4UUp4QWV4OWhsWU9EVDdnU1pTa1ZpRGVudWhIeVdfMEVkd2JoV0ZDVE5HaGlyV05IeXNZSnBGbXpDSWVIVFp3c015M0lfMDJFMmpDdDdvcmhCc0h4Q0EtOUVSQQ?oc=5"
   ],
   [
+   "2026-12-30T20:40:42.000Z",
+   "Björklöven föll hemma mot Skellefteå",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DMkJTN2dsSmg2QWVOcldNc3dlRkF1WGV5ZVo2ZUQ4VW5qQVROblFqLVBuYTZuamk5bnNseWRtRkNJLUZkQ2pIQUM0WkdmOHdOUmFTcmZCVHhXMEFjcVdwQXM2VQ?oc=5"
+  ],
+  [
    "2026-12-30T20:38:26.000Z",
    "Skellefteå segrade mot Björklöven i SHL",
    "Skellefteå AIK",
@@ -1773,12 +1779,6 @@
    "Ny derbyförlust: ”Arg och förbannad”",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNWVNaENMS3ZPQmlfek4tNnN0eG5RcmRDcE9BUTVBWnNWRUpoSm93Z1RqOW1UVGUzMkdfUjVKUDdEWGVRWW45OF9UNHdMSk5kYzM5cmx2QWNodXRBcjRUWGlEVHh6WW9COXBJTHBrTnd1di1XZGpmZU1ETHJFOXFJSjln?oc=5"
-  ],
-  [
-   "2026-12-30T20:01:59.000Z",
-   "Stökigt slut: ”Hör inte hemma någonstans”",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iQ2VYQ1dNdWo5QjJHdnVKM0xybTRKSkJUVmE4OXVoM0hDRE9qdjY4QVlLZ3JUX01pa0hKOUhxWDIzM0ljVUpYQ2theW8yRnJRS29haHBESGFXU3hDaTYyV2szNGdvZjRmRlhuVVdrQUFteloxdl9EWHFyeXZIUQ?oc=5"
   ]
  ],
  "newsBlock": {
@@ -1872,7 +1872,8 @@
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa1Q2YTREWk1mYWptQU9aSms5VnQ4cGxWMGxNTUt2MUgwUjBRMHZtU1M5SnBhRDFRVzFkYWt5SlM4eWdkNG8wLWVkVm9uZ0dwS0p5UkFnNkVjQzBITVZEaGZzMEs3OTNCSmNueEJlMk43eUlrVVlqaVp3bHl0ZDNpUVFxOA?oc=5",
    "https://hurbra.se/hjalmar-nilsen-shl-debut-30-december-2026/",
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Ump3VTl3NFJRQmJhQmtrdl8zUzNpOEtLcmRDZDNkOEtGaWxaLW1tSWVmRnBQS1ROc2l5azRkYXNxWjlsQVZ2aUhQQ2lNZTBSMVFUZW1uck5hanRMR1lRT3JrNA?oc=5",
-   "https://www.vk.se/2025-10-08/bjorkloven-dam-vann-hemma-mot-modo-hockey-94218"
+   "https://www.vk.se/2025-10-08/bjorkloven-dam-vann-hemma-mot-modo-hockey-94218",
+   "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXNObFhzSy1QcjFXN2s4MUdLYVpqQVRhQmdKTE5VRTVudTZJS0VOb0F2NGZmWVYwT2JtRHdiWmxDS2RYVlBoX2ZEM0dKSW05TWhIUG1WM2lMcTN3eFJfRzdBNHJtWXFwNktZd0xVQmhrLU42N2YydWFkS1pNMXBpRUlmQQ?oc=5"
   ]
  }
 }
