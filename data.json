@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T03:41:11.036Z",
- "updatedText": "2 januari 2027, kl. 04.41",
+ "updated": "2027-01-02T10:51:52.446Z",
+ "updatedText": "2 januari 2027, kl. 11.51",
  "results": [
   [
    "2026-09-19",
@@ -279,7 +279,11 @@
    "15:15",
    "B",
    "Luleå HF",
-   ""
+   "",
+   {
+    "kanal": "TV4 Sport Live 1 och TV4 Play",
+    "start": "15:00"
+   }
   ],
   [
    "2027-01-05",
@@ -930,18 +934,18 @@
   [
    "2026-12-30",
    "skada",
-   "Lucas Wallmark missar ett par veckor efter skadan mot Malmö",
-   "",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBjRnNqbC1RcUFfNjN5aFhiMnFxSl9ocGg4c294ckdNX1VNVUJEX2NVTm9FdzVRV1YxOXBlSzkwby1jMXFTOGx5RkFfUDR4U2VRemttdm8xOVBEQlFyOEk3NFRqVDVSWkJUbnI3WXZ3VUNwSmtFdFlobHlWWjNoQUN3S1VWZlJRRC1SOTBMRFMzODhfZ1o4?oc=5"
-  ],
-  [
-   "2026-12-30",
-   "skada",
    "Björklövens bakslag – stjärnan skadad igen",
    "",
    "Aftonbladet",
    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0xCcjZWbGxydThkVHBJcFBOR2Vta2phd1hwNDlzVVhObl9CQ29TRVhDb0pORE8tdDZrSkYyNEp6aFFSLVJLajRVWjFUU09SZ2Z5RkdWSlF2WG52bk5VSHJmR21QelNmaWxaX1o1S2o4YUpQS3lreFVRT05xVTBrOWp2N1FFak9oVWZ4WlBYZ3FjSHRwUTJwS3hJZw?oc=5"
+  ],
+  [
+   "2026-12-30",
+   "skada",
+   "Lucas Wallmark missar ett par veckor efter skadan mot Malmö",
+   "",
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBjRnNqbC1RcUFfNjN5aFhiMnFxSl9ocGg4c294ckdNX1VNVUJEX2NVTm9FdzVRV1YxOXBlSzkwby1jMXFTOGx5RkFfUDR4U2VRemttdm8xOVBEQlFyOEk3NFRqVDVSWkJUbnI3WXZ3VUNwSmtFdFlobHlWWjNoQUN3S1VWZlJRRC1SOTBMRFMzODhfZ1o4?oc=5"
   ],
   [
    "2026-12-30",
@@ -1598,6 +1602,19 @@
  },
  "news": [
   [
+   "2027-01-02T09:00:00.000Z",
+   "Matchdag! Luleå Hockey - Björklöven",
+   "Luleå Hockey",
+   "https://www.sportal.se/speltips/lulea-hockey-bjorkloven-20270102/",
+   "Ta del av speltips & betting odds till Luleå - Björklöven i Premier League lördag 2 januari. Se hur ni kan live streama matchen online på nätet."
+  ],
+  [
+   "2027-01-02T06:30:26.000Z",
+   "Blixtinkallades till derbyt: ”Jättemäktigt”",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0RUYWs3ZmY4MmFDdk91SE10Q3E5dHZLXzZWejd4UWNzNkRPaWtzRVhReFZJR3M5aXczaFBWNkk2R0NRai1wVUpCdE9mUnljcEhuZ0RpZ3ktZWF4anExbDVXaG9sb2trdl83U0hLMG5zdEEtd0JuMGZ4LVpmTzNkcnNtZ3o5WWdTR3daVGgzcHY?oc=5"
+  ],
+  [
    "2027-01-02T00:35:55.000Z",
    "Live: Ryktats till Löven – klar för ny klubb",
    "Västerbottens-Kuriren",
@@ -1610,6 +1627,13 @@
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmlrdmQtd3NFOXhWV09sRmlhVTBGX2tDX3lmUXd0bExheUZ1OFAwR1loSjI2RUoyUy1sUFJtdjdHSVg5SkFNbi16U1dyOGRtRWNia2RnemtfZnh2Y19US3AzSVhid2F1cEVJVkZod05YdGk3OE1TX2NYMG5sN20xcXVVaHU2MDIyYWttYw?oc=5"
   ],
   [
+   "2027-01-01T16:48:56.000Z",
+   "Luleå Hockey - Björklöven Speltips 2/1: Odds & Stream",
+   "Sportal.se",
+   "https://www.sportal.se/speltips/lulea-hockey-bjorkloven-20270102/",
+   "Ta del av speltips & betting odds till Luleå - Björklöven i Premier League lördag 2 januari. Se hur ni kan live streama matchen online på nätet."
+  ],
+  [
    "2027-01-01T16:42:50.000Z",
    "Detaljen som Löven ändrat: ”Föredömligt”",
    "Västerbottens-Kuriren",
@@ -1620,6 +1644,13 @@
    "Kvartetten saknades – men backen tillbaka",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUxaVHpyV09HLThJejFLdm5ITVNNa2ZNekF1Z0xMOEh2UzRiNW5YblRXZlM2aUM5Q3ByRjRKWXc4aFc0bWJ1Mm9JczNwVlgxVEtWSjJ1R0VsMFF3UjdIYUlid0hfdXk5c0F6UzNaMWtSSGZOeWlub3BQSEF0S1pDLU1TOEs2Zw?oc=5"
+  ],
+  [
+   "2027-01-01T13:15:52.000Z",
+   "IF Björklöven - Skellefteå AIK på imorgon 07:00",
+   "TV.nu",
+   "https://www.sportal.se/speltips/bjorkloven-skelleftea-20261230/",
+   "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ],
   [
    "2027-01-01T04:17:06.000Z",
@@ -1635,17 +1666,17 @@
    "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ],
   [
-   "2026-12-31T20:48:52.000Z",
-   "Historiskt avtal för Björklöven – det största någonsin",
-   "Hockeynews",
+   "2026-12-31T18:13:47.000Z",
+   "Björklöven tecknar klubbens största kommersiella avtal någonsin",
+   "Hockeyresultat.se",
    "https://hockeynews.se/nyheter/historiskt-avtal-for-bjorkloven-det-storsta-nagonsin",
    "Björklöven avslutar 2026 med ett ekonomiskt glädjebesked. SHL-nykomlingen har tecknat ett femårsavtal med IT-företaget Visionite – det största ...",
    false
   ],
   [
-   "2026-12-31T18:13:47.000Z",
-   "Björklöven tecknar klubbens största kommersiella avtal någonsin",
-   "Hockeyresultat.se",
+   "2026-12-31T17:32:56.000Z",
+   "Historiskt avtal för Björklöven – det största någonsin",
+   "Hockeynews",
    "https://hockeynews.se/nyheter/historiskt-avtal-for-bjorkloven-det-storsta-nagonsin",
    "Björklöven avslutar 2026 med ett ekonomiskt glädjebesked. SHL-nykomlingen har tecknat ett femårsavtal med IT-företaget Visionite – det största ...",
    false
@@ -1760,31 +1791,6 @@
    "Tvingades lämna efter pyrotekniken",
    "Expressen",
    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYTJ5ZFhZdlpadkdVN3dQOEJoc3laeGhzbUhxVzhCS1cwaVo5LUdxNkJZbXJBbHJ2d2hwTDRpYTFwX2JRenIxOEVuemhxV0VQakVsdkJzQTRHbTZWanRtbzdRdVV5S2ljNUJlTFpqaWltMzlxeFdUX2Qyb3Z1SUpPSGRRdFE0R1J3cWVNMG51OA?oc=5"
-  ],
-  [
-   "2026-12-30T20:47:37.000Z",
-   "Hånet – mitt i rivalmatchen",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYTk3azlHMWVBYlB5eS1TRXhBMFVNTmFRVkE4YzVPZkptd0ZpZExPd0prYUg1a1gzSzVzU2xOaWJnQU5lc0FneWt6LXFpNDdSZk9veUNVQXJtNjBhazMzX2hvWXpXVHhYOEFqNkltaHRYbFdGQU9EYTR1OEdKd1MzZUhHWnhCRzh2ZndGbXctYnU?oc=5"
-  ],
-  [
-   "2026-12-30T20:46:09.000Z",
-   "Se alla höjdpunkter från Björklöven-Skellefteå",
-   "Aftonbladet TV",
-   "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzhKclJXOXZuVGVyRUlfeWI3ZkV1dDUtczJFc21QVk14NTRwTUo0NFo0UEVHVWV4UUp4QWV4OWhsWU9EVDdnU1pTa1ZpRGVudWhIeVdfMEVkd2JoV0ZDVE5HaGlyV05IeXNZSnBGbXpDSWVIVFp3c015M0lfMDJFMmpDdDdvcmhCc0h4Q0EtOUVSQQ?oc=5"
-  ],
-  [
-   "2026-12-30T20:40:42.000Z",
-   "Björklöven föll hemma mot Skellefteå",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DMkJTN2dsSmg2QWVOcldNc3dlRkF1WGV5ZVo2ZUQ4VW5qQVROblFqLVBuYTZuamk5bnNseWRtRkNJLUZkQ2pIQUM0WkdmOHdOUmFTcmZCVHhXMEFjcVdwQXM2VQ?oc=5"
-  ],
-  [
-   "2026-12-30T20:38:26.000Z",
-   "Skellefteå segrade mot Björklöven i SHL",
-   "Skellefteå AIK",
-   "https://www.sportal.se/speltips/bjorkloven-skelleftea-20261230/",
-   "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ]
  ],
  "newsBlock": {
