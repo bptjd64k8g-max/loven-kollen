@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T10:51:52.446Z",
- "updatedText": "2 januari 2027, kl. 11.51",
+ "updated": "2027-01-02T12:15:59.428Z",
+ "updatedText": "2 januari 2027, kl. 13.15",
  "results": [
   [
    "2026-09-19",
@@ -934,6 +934,14 @@
   [
    "2026-12-30",
    "skada",
+   "Wallmark skadad",
+   "",
+   "Björklöven",
+   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
+  ],
+  [
+   "2026-12-30",
+   "skada",
    "Björklövens bakslag – stjärnan skadad igen",
    "",
    "Aftonbladet",
@@ -946,14 +954,6 @@
    "",
    "Expressen",
    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZzBjRnNqbC1RcUFfNjN5aFhiMnFxSl9ocGg4c294ckdNX1VNVUJEX2NVTm9FdzVRV1YxOXBlSzkwby1jMXFTOGx5RkFfUDR4U2VRemttdm8xOVBEQlFyOEk3NFRqVDVSWkJUbnI3WXZ3VUNwSmtFdFlobHlWWjNoQUN3S1VWZlJRRC1SOTBMRFMzODhfZ1o4?oc=5"
-  ],
-  [
-   "2026-12-30",
-   "skada",
-   "Wallmark skadad",
-   "",
-   "Björklöven",
-   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53U1hLRkRDTk96X3kycGpsYTJGRnc4Sk1TbDF4YjNud1Z4TG5lemtzRDNLdDZPTTlHWWc4TUJnRnpRVjFCdGtxYnpfM2ptaGhBcWs2RGlUY0p3QlZlNG10TFphNA?oc=5"
   ],
   [
    "2026-12-30",
@@ -1739,7 +1739,9 @@
    "2026-12-30T21:42:07.000Z",
    "Matchen försenad - klacken töms",
    "Hockeysverige",
-   "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kdzBTazNkNTFxYzkzLTZLQ0hPbmZnU0hGbE8zd3BvYkhxZFV3YVF4SUVTQlFPSHJyVFJUOXZCUXptWG1ybWxIRjYxTjBZaHc5bkVmOVN6eFdCaFI1NHZhTy1sUk1abXA4cm56ZEZEaHVOUFV3Yi1MZk9Xd2g?oc=5"
+   "https://hockeysverige.se/shl/matchen-forsenad-klacken-toms-aYbGr0n4G1VB/",
+   "Björklöven gästas av Skellefteå i ett glödhett rivalmöte. Då sköts matchstarten upp på grund av pyroteknik. Skellefteå-klacken töms på supportrar. Foto: TV4/skärmklipp IF Björklöven tar emot för andra ...",
+   false
   ],
   [
    "2026-12-30T21:39:00.000Z",
@@ -1886,6 +1888,206 @@
    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93Ump3VTl3NFJRQmJhQmtrdl8zUzNpOEtLcmRDZDNkOEtGaWxaLW1tSWVmRnBQS1ROc2l5azRkYXNxWjlsQVZ2aUhQQ2lNZTBSMVFUZW1uck5hanRMR1lRT3JrNA?oc=5",
    "https://www.vk.se/2025-10-08/bjorkloven-dam-vann-hemma-mot-modo-hockey-94218",
    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTXNObFhzSy1QcjFXN2s4MUdLYVpqQVRhQmdKTE5VRTVudTZJS0VOb0F2NGZmWVYwT2JtRHdiWmxDS2RYVlBoX2ZEM0dKSW05TWhIUG1WM2lMcTN3eFJfRzdBNHJtWXFwNktZd0xVQmhrLU42N2YydWFkS1pNMXBpRUlmQQ?oc=5"
+  ]
+ },
+ "lineup": {
+  "date": "2027-01-02",
+  "opp": "Luleå HF",
+  "groups": [
+   {
+    "label": "Målvakter",
+    "p": [
+     [
+      30,
+      "Lassi Lehtinen",
+      0,
+      ""
+     ],
+     [
+      35,
+      "Fabian Salasca Nääs",
+      0,
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "Femma 1",
+    "p": [
+     [
+      86,
+      "Robin Kovács",
+      0,
+      "F"
+     ],
+     [
+      88,
+      "Chris DiDomenico",
+      0,
+      "F"
+     ],
+     [
+      34,
+      "Phil Di Giuseppe",
+      0,
+      "F"
+     ],
+     [
+      16,
+      "Lukas Ekeståhl-Jonsson",
+      0,
+      "B"
+     ],
+     [
+      7,
+      "Topi Niemelä",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 2",
+    "p": [
+     [
+      91,
+      "Oscar Tellström",
+      0,
+      "F"
+     ],
+     [
+      18,
+      "Axel Ottosson",
+      0,
+      "F"
+     ],
+     [
+      21,
+      "Bruno Osmanis",
+      0,
+      "F"
+     ],
+     [
+      11,
+      "Tarmo Reunanen",
+      0,
+      "B"
+     ],
+     [
+      44,
+      "Josiah Didier",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 3",
+    "p": [
+     [
+      71,
+      "Gustav Possler",
+      0,
+      "F"
+     ],
+     [
+      77,
+      "Philip Hemmyr",
+      0,
+      "F"
+     ],
+     [
+      56,
+      "Fredrik Forsberg",
+      0,
+      "F"
+     ],
+     [
+      57,
+      "Alfred Barklund",
+      0,
+      "B"
+     ],
+     [
+      47,
+      "Marcus Björk",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Femma 4",
+    "p": [
+     [
+      28,
+      "Emil Alba",
+      0,
+      "F"
+     ],
+     [
+      39,
+      "Joel Mustonen",
+      0,
+      "F"
+     ],
+     [
+      37,
+      "Lenni Killinen",
+      0,
+      "F"
+     ],
+     [
+      64,
+      "Anton Malmström",
+      0,
+      "B"
+     ]
+    ]
+   },
+   {
+    "label": "Reserver",
+    "p": [
+     [
+      14,
+      "Douglas Flygt",
+      0,
+      ""
+     ]
+    ]
+   }
+  ],
+  "out": [
+   [
+    50,
+    "Frans Tuohimaa",
+    ""
+   ],
+   [
+    24,
+    "Linus Cronholm",
+    ""
+   ],
+   [
+    32,
+    "Lucas Wallmark",
+    "skadad – borta ett par veckor"
+   ],
+   [
+    33,
+    "Albin Lundin",
+    ""
+   ],
+   [
+    93,
+    "Tristen Robins",
+    "lämnat klubben"
+   ],
+   [
+    10,
+    "Marcus Nilsson",
+    ""
+   ]
   ]
  }
 }
