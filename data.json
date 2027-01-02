@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T23:38:09.689Z",
- "updatedText": "2 januari 2027, kl. 00.38",
+ "updated": "2027-01-02T03:41:11.036Z",
+ "updatedText": "2 januari 2027, kl. 04.41",
  "results": [
   [
    "2026-09-19",
@@ -912,7 +912,7 @@
  ],
  "feed": [
   [
-   "2027-01-01",
+   "2027-01-02",
    "klart",
    "Live: Ryktats till Löven – klar för ny klubb",
    "",
@@ -1598,16 +1598,22 @@
  },
  "news": [
   [
+   "2027-01-02T00:35:55.000Z",
+   "Live: Ryktats till Löven – klar för ny klubb",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CVFFDdHplNEN4dmtwVVRvQU5xanY3QWVOdHZ6T1dvRnhac0EzN1pVTTVlbmlmOVE1QjJEZjVvUzJIOHVOODZ6OEw3Uk1oajhhZURHRFJsVlE2VEFEbGlsYXpCQ0hmYXI4cGVwZExiOA?oc=5"
+  ],
+  [
    "2027-01-01T21:38:42.000Z",
    "Kan den nya förstakedjan vara räddningen?",
    "SvenskaFans.com",
    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmlrdmQtd3NFOXhWV09sRmlhVTBGX2tDX3lmUXd0bExheUZ1OFAwR1loSjI2RUoyUy1sUFJtdjdHSVg5SkFNbi16U1dyOGRtRWNia2RnemtfZnh2Y19US3AzSVhid2F1cEVJVkZod05YdGk3OE1TX2NYMG5sN20xcXVVaHU2MDIyYWttYw?oc=5"
   ],
   [
-   "2027-01-01T18:00:50.000Z",
-   "Live: Ryktats till Löven – klar för ny klubb",
+   "2027-01-01T16:42:50.000Z",
+   "Detaljen som Löven ändrat: ”Föredömligt”",
    "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CVFFDdHplNEN4dmtwVVRvQU5xanY3QWVOdHZ6T1dvRnhac0EzN1pVTTVlbmlmOVE1QjJEZjVvUzJIOHVOODZ6OEw3Uk1oajhhZURHRFJsVlE2VEFEbGlsYXpCQ0hmYXI4cGVwZExiOA?oc=5"
+   "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNmRYUVpmTnhybmkyajRCYjNlUFFRaUZOQ1VVWGJHTHZJSkxyQ2pORjZHcGpPRU5JTG0tSjZ5NFcxMTlrc0FvTjhKUXFmN1BJcjBld3N6VnczNU5lU1pobGZ5N19iS3hvelp2dWZMLXhuWExqUGl2dzhRUWJGbzkySDlCVEdRU0JlbmlheXZR?oc=5"
   ],
   [
    "2027-01-01T14:56:12.000Z",
@@ -1629,6 +1635,14 @@
    "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
   ],
   [
+   "2026-12-31T20:48:52.000Z",
+   "Historiskt avtal för Björklöven – det största någonsin",
+   "Hockeynews",
+   "https://hockeynews.se/nyheter/historiskt-avtal-for-bjorkloven-det-storsta-nagonsin",
+   "Björklöven avslutar 2026 med ett ekonomiskt glädjebesked. SHL-nykomlingen har tecknat ett femårsavtal med IT-företaget Visionite – det största ...",
+   false
+  ],
+  [
    "2026-12-31T18:13:47.000Z",
    "Björklöven tecknar klubbens största kommersiella avtal någonsin",
    "Hockeyresultat.se",
@@ -1637,12 +1651,10 @@
    false
   ],
   [
-   "2026-12-31T17:32:56.000Z",
-   "Historiskt avtal för Björklöven – det största någonsin",
-   "Hockeynews",
-   "https://hockeynews.se/nyheter/historiskt-avtal-for-bjorkloven-det-storsta-nagonsin",
-   "Björklöven avslutar 2026 med ett ekonomiskt glädjebesked. SHL-nykomlingen har tecknat ett femårsavtal med IT-företaget Visionite – det största ...",
-   false
+   "2026-12-31T09:51:15.000Z",
+   "Jonathan Pudas plan håller: ”Ska ta den fjärde också”",
+   "Expressen",
+   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW10b3JRSDVILWVfZHgwRnVKT3gyR0phS1FMaElMT2pKeFRxWmlaeVphTWhuS2hlUkhnX1YyZnJNa3pidFl0ZlJiVWc5bGJQeHFVR1JXcVNXRXBZYTJvSGJlRVo5YlFRZ0h5QzdaSHQwTDFSQmJPa1ZfS1VlVDhkMjktcllEY3NMb2dyM2tpSXg2UmZuMkphaQ?oc=5"
   ],
   [
    "2026-12-31T09:51:15.000Z",
@@ -1651,16 +1663,16 @@
    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW10b3JRSDVILWVfZHgwRnVKT3gyR0phS1FMaElMT2pKeFRxWmlaeVphTWhuS2hlUkhnX1YyZnJNa3pidFl0ZlJiVWc5bGJQeHFVR1JXcVNXRXBZYTJvSGJlRVo5YlFRZ0h5QzdaSHQwTDFSQmJPa1ZfS1VlVDhkMjktcllEY3NMb2dyM2tpSXg2UmZuMkphaQ?oc=5"
   ],
   [
-   "2026-12-31T09:51:15.000Z",
-   "Jonathan Pudas plan håller: ”Ska ta den fjärde också”",
-   "Expressen",
-   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUW10b3JRSDVILWVfZHgwRnVKT3gyR0phS1FMaElMT2pKeFRxWmlaeVphTWhuS2hlUkhnX1YyZnJNa3pidFl0ZlJiVWc5bGJQeHFVR1JXcVNXRXBZYTJvSGJlRVo5YlFRZ0h5QzdaSHQwTDFSQmJPa1ZfS1VlVDhkMjktcllEY3NMb2dyM2tpSXg2UmZuMkphaQ?oc=5"
-  ],
-  [
    "2026-12-31T09:29:24.000Z",
    "Sundström: ”Björklöven har nacksvingats in i en oviss framtid”",
    "Västerbottens-Kuriren",
    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzFrOEM0SWVTeDlZTnItUUx2NTRBelJyVVFlaEMwYmVCQlVncUQyTlBxWUVBZ0FLN0xTdnhIQXVCeUdpMkI5UEpPaVB1c25fb3hLZ1FEUjRMYVN1Z21HbUxtR2FUYms3Undlb0hQUWZTSURZNVRSazNLUDZON3UxTmxiRU95dVVaWGgtczgwS3NtSk9ZMUZCTnpn?oc=5"
+  ],
+  [
+   "2026-12-31T04:13:50.000Z",
+   "Live: Kvitterat i derbyt",
+   "Västerbottens-Kuriren",
+   "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LaVhMM0tkUFQ2NUtBY1F3SnhZcXZRQldwQjBBQndfS1o5eDhzc1F5MHcyd2RNVWVlQnI3aUNBUWF1VTZocjhmeTdvTkdDZkxfaFJnRXZSSi13Z2tUcmRZdTJmLWtQX3JpZ0NXQUwxRWtqVTdJc1E?oc=5"
   ],
   [
    "2026-12-30T22:04:17.000Z",
@@ -1773,20 +1785,6 @@
    "Skellefteå AIK",
    "https://www.sportal.se/speltips/bjorkloven-skelleftea-20261230/",
    "Speltips Björklöven Skellefteå AIK i SHL. Läs vår analys, jämför odds och se bästa spelet till 1,72 inför Västerbottensderbyt 30/12."
-  ],
-  [
-   "2026-12-30T20:38:07.000Z",
-   "Osannolika debuten – mål efter sju sekunder",
-   "Västerbottens-Kuriren",
-   "https://www.gp.se/sport/osannolika-debuten-mal-efter-sju-sekunder.b6473f21-6e2e-5c47-ae25-82ae55d062fe",
-   "Det vill sig inte för Björklöven i rivalmötet med Skellefteå. Tre matcher – tre förluster. SHL-debutanten Hjalmar Nilsén, som hade varit på isen i sju sekunder, nätade direkt.",
-   false
-  ],
-  [
-   "2026-12-30T20:38:07.000Z",
-   "Bortaklacken utrymdes – efter pyroteknik",
-   "Västerbottens-Kuriren",
-   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2VnMEVxY0JwY3lqUUpVOHlENlpxdXZoRnhXdUFFV3ljSXNjZk9CWnNRelpCRFRySWtkMVFjZ1h2S1RwV0taSDRsTlE0ZS1iTUdQeXJLMHFSYUIzMWhucDZ2TnZKc2RCb3Q5MkZxR1g3amktSFZ3QzZRY0gwdzgxd1ptenc?oc=5"
   ]
  ],
  "newsBlock": {
